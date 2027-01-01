@@ -1,0 +1,8 @@
+.trace{margin:14px 0;padding:14px 16px;background:#f1f7fa;border-left:4px solid #327285;color:#163f4f;overflow-wrap:anywhere}
+.trace small{display:block;color:#316779;font-size:11px;margin:4px 0}
+.trace p{margin:7px 0 0}
+.trace details{padding:10px;margin:10px 0 0}
+.trace ol{list-style:none;padding:0;margin:0}
+.trace li{border-top:1px solid #dae6e7;padding:7px 0;font-size:14px}
+.trace li span{font-variant-numeric:tabular-nums;display:inline-block;min-width:74px;font-size:12px;color:#416976}
+.trace details p{font-size:12px}

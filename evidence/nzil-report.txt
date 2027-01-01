@@ -1,0 +1,280 @@
+                      SEO REPORT
+
+                      Rafael Mercado
+                      Last 28 days ago
+
+                                         Google Search Engine Performance
+
+Understand your website's presence in search results by analyzing clicks, impressions, and top-performing pages to refine your strategies.
+
+    Glossary
+     Impressions:The number of times a web page from your website appeared in the search results to users.
+     Clicks:The number of times users have clicked on a link to your website from the search result page.
+     CTR (Click-through Rate):The percentage of impressions that led to a click to your website, calculated by dividing clicks by impressions and
+    multiplying by 100.
+     Avg. Position:The average ranking position of your website's pages in the search results.
+
+GSC Performance                                   Clicks                                                     Site CTR                                                                     Average Position
+
+      Impressions                        333.0                                                         0.2%                                                                              26.5
+
+192.8K                                     -20.9%                                                        -29.1%                                                                            15.1%
+
+   11.6%
+
+Query Performance                                                                         Page Performance
+
+Query                     Impressions    Clicks        Site CTR            Average                     Landing                                             Impressions         Url Clicks            URL CTR              Average
+                                                                           Position                    Page                                                                                                               Position
+                                                24         72.73%                                                                                                                               80         0.18%
+new zealand                   33                11         25.58%                13.36                 https://www.nzil.                                           45,494                       48         0.25%                22.55
+family visa                                                                      25.74                 co.nz/                                                                                   39         0.26%                33.17
+                                                11         15.71%                                                                                                                               31         4.67%                25.48
+new zealand                   43                 8         21.05%                  6.49                https://www.nzil.                                           19,368                       15         0.78%                18.82
+family                                                                           22.32                 co.nz/visas                                                                              15         0.39%
+immigration                                      6         18.18%                                                                                                                                                                 4.64
+                                                 6         54.55%                  4.67                                                                                                        334         0.16%                23.44
+new zealand                   70                                                 14.09                 https://www.nzil.                                           15,090
+                                                 5         16.13%                                      co.nz/visas/gen                                                                                DESKTOP                   28.42
+immigration law                               333            0.17%                     1               eral-visitor-visa                                                                              MOBILE
+                                                                                 26.51                                                                                                                TABLET
+family                        38                                                                       https://www.nzil.                                                  664
+immigration to                                                                                         co.nz/team/aaro
+new zealand                                                                                            n-martin
+
+aaron martin                  33                                                                       https://nzil.co.nz                                          1,925
+                                                                                                       /
+
+how to choose                 11                                                                       https://www.nzil.                                              3,865
+a immigration                                                                                          co.nz/resources                                             208,666
+lawyer                                                                                                 -case-
+                                                                                                       studies/proof-
+aaron martin nz               31                                                                       of-relationship-
+                                                                                                       guide
+Grand total                   192,845                                                                  Grand total
+
+Clicks by Country/Territory                                                               Clicks by Device
+
+        Clicks
+
+    New                                                                                                                          0.3%
+Zealand                                                             171
+
+India                     37
+
+United Kingd... 14                                                                                     48.9%                                                                      50.8%
+  United States 12
+
+Austr... 9
+
+South Africa 8
+
+Denm... 5
+
+Israel 4
+
+Nl
+
+GSC Performance (12 Months)                                                               Site CTR over time
+
+Clicks over time                                                                                  Site CTR
+                                                                                               1.25%
+        Clicks
+         60
+
+                                                                                                                                                       1%
+
+                  40
+                                                                                                                                                  0.75%
+                                                                                          Site CTR
+Clicks                                                                                                                                              0.5%
+                  20
+
+                                                                                                                                                  0.25%
+
+                  0       Feb 22 Apr 15  Jun 6 Jul 28  Sep 18       Nov 9  Dec 31                      0%                                                  Feb 22 Apr 15       Jun 6         Jul 28  Sep 18        Nov 9   Dec 31
+                   Jan 1                        Date                                                     Jan 1
+
+                                                                                                                                                                                      Date
+
+Average Position over time                                                                Impressions over time
+
+        Average Position                                                                          Impressions
+         40                                                                                      20K
+
+                  30                                                                                   15K
+
+Average Position  20                                                                      Impressions  10K
+
+                  10                                                                                   5K
+
+                  0       Feb 22 Apr 15  Jun 6 Jul 28  Sep 18       Nov 9  Dec 31                      0                                                           Apr 3              Jul 4                 Oct 4
+                   Jan 1                        Date                                                   Jan 1                                                                          Date
+
+                                                                                                                                                           Feb 16         May 19                    Aug 19         Nov 19
+                                                                    Website Overview
+
+Tracks website traffic and user behavior, including sessions, engagements, and conversion, to help understand how visitors discover and interact with your
+site.
+
+Glossary
+
+ New Users: The number of users who visited the website for the first time during the selected date range.
+· Landing Page: The first page a visitor viewed when starting a session on the website.
+ Sessions: The total number of visits or browsing sessions started by users during the selected period.
+ Sessions per User: The average number of sessions generated by each user.
+ Engaged Sessions: Sessions that lasted longer than 10 seconds, included a key event or conversion, or had at least two page or screen views.
+ Engagement Rate: The percentage of total sessions that were classified as engaged sessions.
+· Total Users: The total number of unique users who visited the website, including both new and returning users.
+ Bounce Rate: The percentage of sessions that were not engaged. It is the inverse of the engagement rate.
+ Average Session Duration: The average amount of time users spent actively engaged with the website during each session.
+· Key Events: Important user actions marked as key events in GA4, such as submitting a form, making a purchase, booking a call, or completing another desired action.
+
+GA4 Performance
+
+   New users                                    Engagement rate                                       Sessions                              Sessions per user
+
+4,629                                          40.44%                                           5,111                                  1.08
+
+  -30.8%                                         2.4%                                             -33.6%                                      -3.5%
+
+         Bounce rate                                             Average session duration                                               Engaged sessions
+
+59.56%                                                         00:03:13                                                            2,067
+
+  -1.6%                                                          -3.5%                                                               -32.0%
+
+Landing page path performance (New users)
+
+Landing page                   Sessions        Total users          New users                   Engaged        Engagement          Average               Key events         Sessions per
+                                                                                                sessions                   rate    session                                              user
+/introductory-call                     1,366           1,252                  1,200                                                duration                              0
+/                                        774             725                    686                       684            50.07%                                          0                  1.11
+/contact-us                              700             672                    648                       327            42.25%      00:03:02                            0                  1.08
+/visas                                   364             364                    359                       389            55.57%      00:03:04                            0                  1.05
+/resources                               218             217                    211                                      16.48%      00:04:33                            0
+/team/aaron-ma...                          86              79                     75                       60            10.09%      00:01:01                            0                      1
+/visas/general-vi...                       76              73                     73                       22            46.51%      00:00:22                            0                      1
+/about                                     69              67                     61                       40            39.47%      00:02:47                            0                  1.09
+/visas/section-6...                        54              49                     49                       30            33.33%      00:01:31                            0                  1.04
+/visas/straight-to...                      50              50                     47                       23            35.19%      00:03:14                            0                  1.05
+                                                                                                           19                        00:02:16                            0                   1.1
+Grand total                            4,652           4,457                  4,343                        17                 34%    00:01:47                                               1.02
+
+                                                                                                       1,829             39.32%      00:02:57                                               1.05
+
+GA4 Performance (12 Months)
+
+Users & New Users by month
+
+   Total users                 New users
+
+4K
+
+3K
+
+2K
+
+1K
+
+0                Jan 27        Feb 22          Mar 20  Apr 15  May 11         Jun 6             Jul 2          Jul 28  Aug 23      Sep 18  Oct 14        Nov 9              Dec 5  Dec 31
+ Jan 1                                                                                          Date
+
+New Users & Key Events by First User Source / Medium
+
+      New users                Key events
+
+100K                                                                                                                                                                               1.5K
+
+75K
+                                                                                                                                                                                                                                                         1K
+
+50K
+
+                                                                                                                                                                                                                                                         500
+25K
+
+0                                                   google                            (direct)                 m.facebook.com              lm.facebook.com                         0
+                 ig
+
+                                       fb                      facebook                                an                          (data not available)         Others
+
+Key Events by Region                                                                            Key Events by Device Category
+
+        Key events
+
+    Auckland                                                                  312                                      00.4%%
+
+      Punjab                       74
+
+Canterbury R...                60                                                                      32.5%
+
+      (not set)            46                                                                                                                            mobile
+                                                                                                                                                         desktop
+Wellington R...            38                                                                                                                            tablet
+                                                                                                                                                         smart tv
+    California         34
+
+      Victoria         33                                                                                                          67.1%
+
+Dhaka Division         29
+
+Telangana              25
+
+      Sindh            24
+
+        0                  50          100     150     200     250       300          350
+                                             Website Overview
+
+Tracks paid advertising performance, including spend, clicks, conversions, and return on ad spend, to help understand how efficiently Google Ads campaigns
+are driving traffic and results.
+
+Glossary
+
+ Impressions: The number of times your ads were shown.
+ Clicks: The number of times users clicked your ads.
+ CTR: The percentage of ad impressions that resulted in a click.
+ Cost: The total amount spent on Google Ads during the selected period.
+ Average CPC: The average amount paid for each ad click.
+ Conversions: The number of valuable actions attributed to Google Ads, such as form submissions, calls, bookings, or purchases.
+ Cost per Conversion: The average amount spent to generate one conversion.
+ Conversion Rate: The percentage of ad interactions that resulted in a conversion.
+ Conversion Value: The total value assigned to conversions generated by Google Ads.
+ ROAS: Return on ad spend, calculated by dividing conversion value by advertising cost.
+
+Google Ads Performance
+
+     Impressions             Clicks                                CTR                     Cost                         Avg. CPC
+
+    346,231             6,047                                1.75%                 $5,682.45                           $0.94
+
+      52.9%               -22.4%                               -49.3%                26.0%                               62.5%
+
+     Conversions         Cost / conv.                        Click conve...        Total conv. value                   Target R...
+
+    504.01              $38.08                               1.62%                  20.34                              3.66%
+
+      20.9%               59.0%                                -13.6%                256.4%                            0.0%
+
+     Campaign                                Clicks          Impressions               Cost      Conversions                        Cost / conv.
+
+1.   NZIL | Search | NZ | Immigration Leads         1,170               16,297     $3,659.86                 142.97                                $25.6
+                                                       306                7,369        $76.16                       0                                  $0
+2.   PMAX | SA | Leads                                 181                  966        $50.18                       0                                  $0
+                                                       169                                                          4
+3.   Healthcare Study Pathway | Fiji                   167              19,197       $423.71                        9                          $105.93
+                                                       152                1,192      $374.52                                                     $41.61
+4.   PMAX | NZ | Leads                                  93                1,334    $1,095.65                       46                            $23.82
+                                                        46                3,297                                     0                                  $0
+5.   NZIL | Search | SA | Immigration Leads             19                2,520        $65.79                       0                                  $0
+                                                          0               3,242        $67.07                       4                            $30.95
+6.   NZIL | Search | AU | Immigration Leads                                     0    $123.79                        0                                  $0
+
+7.   Healthcare Study Pathway | SA                                                           $0                         1 - 23 / 23 < >
+
+8.   Healthcare Study Pathway | DB
+
+9.   PMAX | AU | Leads
+
+10.  AIPV- Search - US
+

@@ -1,0 +1,262 @@
+               SEO REPORT
+
+               Rafael Mercado
+               Last 28 days ago
+
+                                    Google Search Engine Performance
+
+Understand your website's presence in search results by analyzing clicks, impressions, and top-performing pages to refine your strategies.
+
+    Glossary
+     Impressions:The number of times a web page from your website appeared in the search results to users.
+     Clicks:The number of times users have clicked on a link to your website from the search result page.
+     CTR (Click-through Rate):The percentage of impressions that led to a click to your website, calculated by dividing clicks by impressions and
+    multiplying by 100.
+     Avg. Position:The average ranking position of your website's pages in the search results.
+
+GSC Performance                      Average Position                                                                                                                     Url Clicks                                 URL CTR
+
+      Impressions                   6.7                                                                                                                             3.0                                        2.5%
+
+119.0                                 7.0%                                                                                                                            -70.0%                                     -51.8%
+
+   -37.7%
+
+Query Performance                                                                                                                                 Page Performance
+
+Query                Impressions    Url Clicks       URL CTR               Average                                                                                  Landing           Impressions         Url Clicks         URL CTR               Average
+                                                                           Position                                                                                 Page                                                                           Position
+                                                  0             0%                                                                                                                                                      1          1.64%
+business too         1                                          0%                   26                                                                             https://darrylmo              61                    0               0%                 3.67
+dependent on                                      0             0%                  6.5                                                                             ntgomery.com/                                       1                                  9.76
+me                                                              0%                 3.06                                                                                                                                 1          6.25%
+                                                  0             0%                                                                                                                                                      0         14.29%                       8
+                                                  0                                    8                                                                            https://darrylmo              17                    0                                  5.29
+business too         2                            0        2.52%                    9.5                                                                             ntgomery.com/v                                                      0%                 17.2
+dependent on                                                                                                                                                        ideo                                                3               0%                 10.4
+owner                                                                              6.66
+
+                                                                                                                                                                    https://darrylmo              16
+darryl               36                                                                                                                                             ntgomery.com/a
+montgomery                                                                                                                                                          bout
+
+daryl                9                                                                                                                                              https://darrylmo              7
+montgomery                                                                                                                                                          ntgomery.com/c
+                                                                                                                                                                    oaching
+
+storyworld           2                                                                                                                                              https://darrylmo              5
+commerce
+                                                                                                                                                                    ntgomery.com/b
+                                                                                                                                                                    log
+
+                                                                                                                                                                    https://darrylmo              5
+                                                                                                                                                                    ntgomery.com/p
+                                                                                                                                                                    ost/is-your-
+                                                                                                                                                                    business-too-
+                                                                                                                                                                    dependent on
+Grand total          119            3                                                                                                                               Grand total                   119                              2.52%            6.66
+
+Clicks by Country/Territory                                                                                                                       Clicks by Device
+
+        Impressions
+
+   darryl                                                                                                                 13%
+montg...                                                            36
+
+daryl montg... 9                                                                                                                                                          25%                                                      United States
+                                                                                                                                                                                                                                   Canada
+                                                                                                                                                                                                                                   New Zealand
+
+busin... 2                                                                                                                                                                                                62%
+
+story... 2
+
+GSC Performance (12 Months)                                                               Impressions over time
+
+Url Clicks over time                                                                              Impressions
+                                                                                                 100
+        Url Clicks
+           6
+
+                                                                                                                                                                          80
+
+            4                                                                                                                                     Impressions
+
+Url Clicks                                                                                                                                                                60
+
+                                                                                                                                                                          40
+
+            2
+
+                                                                                                                                                                          20
+
+            0        Feb 22 Apr 15  Jun 6 Jul 28     Sep 18         Nov 9  Dec 31                                                                                         0           Feb 22 Apr 15    Jun 6         Jul 28  Sep 18         Nov 9   Dec 31
+             Jan 1                         Date                                                                                                                           Jan 1
+
+                                                                                                                                                                                                              Date
+
+URL CTR over time                                                                         Average Position over time
+
+        URL CTR                                                                                   Average Position
+      100%                                                                                       200
+
+URL CTR     80%                                                                                                                                   Average Position
+                                                                                                                                               150
+
+            60%
+                                                                                                                                               100
+
+            40%
+
+                                                                                                                                                50
+            20%
+
+            0%       Feb 22 Apr 15  Jun 6 Jul 28     Sep 18         Nov 9  Dec 31                                                                                         0                Apr 3              Jul 4                Oct 4
+              Jan 1                        Date                                                                                                                           Jan 1                               Date
+
+                                                                                                                                                                                   Feb 16         May 19                   Aug 19           Nov 19
+                                                                Website Overview
+
+Tracks website traffic and user behavior, including sessions, engagements, and conversion, to help understand how visitors discover and interact with your
+site.
+
+Glossary
+
+ New Users: The number of users who visited the website for the first time during the selected date range.
+· Landing Page: The first page a visitor viewed when starting a session on the website.
+ Sessions: The total number of visits or browsing sessions started by users during the selected period.
+ Sessions per User: The average number of sessions generated by each user.
+ Engaged Sessions: Sessions that lasted longer than 10 seconds, included a key event or conversion, or had at least two page or screen views.
+ Engagement Rate: The percentage of total sessions that were classified as engaged sessions.
+· Total Users: The total number of unique users who visited the website, including both new and returning users.
+ Bounce Rate: The percentage of sessions that were not engaged. It is the inverse of the engagement rate.
+ Average Session Duration: The average amount of time users spent actively engaged with the website during each session.
+· Key Events: Important user actions marked as key events in GA4, such as submitting a form, making a purchase, booking a call, or completing another desired action.
+
+GA4 Performance
+
+   New users                                    Engagement rate                                        Sessions                   Sessions per user
+
+177                                            30.29%                                            208                         1.19
+
+  29.2%                                          -10.6%                                            10.1%                            -10.7%
+
+         Bounce rate                                              Average session duration                                    Engaged sessions
+
+69.71%                                                          00:00:42                                                 63
+
+  5.4%                                                            -61.3%                                                   -1.6%
+
+Landing page path performance (New users)
+
+Landing page               Sessions            Total users      New users         Engaged            Engagement          Average                Key events         Sessions per
+                                                                                  sessions                       rate    session                                               user
+/coaching                       199               178                       177                                          duration                               0
+                                                                               0             61                30.65%                                           0                  1.14
+/coaching-questi...                2              1                                            2                  100%     00:00:39                                                    2
+
+                                                                                                                           00:08:03
+
+Grand total                     201               178                   177                      63          31.34%      00:00:43                            0            1.16
+
+GA4 Performance (12 Months)
+
+Users & New Users by month
+
+   Total users             New users
+
+40
+
+30
+
+20
+
+10
+
+0                  Jan 27  Feb 22         Mar 20  Apr 15        May 11  Jun 6     Jul 2              Jul 28  Aug 23      Sep 18         Oct 14  Nov 9              Dec 5  Dec 31
+ Jan 1                                                                            Date
+
+New Users & Key Events by First User Source / Medium
+
+      New users            Key events
+
+1.5K                                                                                                                                                                      1
+
+                                                                                                                                                                                                                                                         0.5
+ 1K
+
+                                                                                                                                                                                                                                                         0
+
+500
+                                                                                                                                                                                                                                                         -0.5
+
+0                                         (data not available)        adclick.g.doubleclick.net              free3d.com                 inventorysource.com               -1
+              google
+
+                                (direct)                        bing              facebook.com                           googleadservices.com                Others
+
+Key Events by Region                                                                      Key Events by Device Category
+
+        Key events                                                                                                                  0%
+
+      (not set) 0                                                                 1
+
+      Alabama 0
+
+      Alaska 0
+
+Alba County 0                                                                                                                                   desktop
+                                                                                                                                                mobile
+Andalusia 0                                                                                                                                     smart tv
+                                                                                                                                                tablet
+           Arad 0
+
+      Aragua 0
+
+      Arizona 0
+
+Aseer Province 0
+
+Auckland 0
+
+             0             0.2            0.4     0.6           0.8
+                                         Website Overview
+
+Tracks paid advertising performance, including spend, clicks, conversions, and return on ad spend, to help understand how efficiently Google Ads campaigns
+are driving traffic and results.
+
+Glossary
+
+ Impressions: The number of times your ads were shown.
+ Clicks: The number of times users clicked your ads.
+ CTR: The percentage of ad impressions that resulted in a click.
+ Cost: The total amount spent on Google Ads during the selected period.
+ Average CPC: The average amount paid for each ad click.
+ Conversions: The number of valuable actions attributed to Google Ads, such as form submissions, calls, bookings, or purchases.
+ Cost per Conversion: The average amount spent to generate one conversion.
+ Conversion Rate: The percentage of ad interactions that resulted in a conversion.
+ Conversion Value: The total value assigned to conversions generated by Google Ads.
+ ROAS: Return on ad spend, calculated by dividing conversion value by advertising cost.
+
+Google Ads Performance
+
+     Impressions               Clicks                       CTR                  Cost                     Avg. CPC
+
+    12,687                300                         2.36%               $139.09                        $0.46
+
+      2.7%                  82.9%                       78.1%              2.0%                            -44.3%
+
+     Conversions           Cost / conv.               Click conve...      Total conv. value              Target R...
+
+    4                     $34.77                      0.13%                   4                          No data
+
+      -76.5%                333.3%                      -74.8%              -76.5%                       No data
+
+    Campaign                           Clicks         Impressions           Cost   Conversions                        Cost / conv.
+
+1.  NZ Coaching Campaign                         386             40,378   $143.67                     0                                  $0
+                                                 219               9,851  $129.03                     0
+2.  NZ Coaching Search' Campaign                                                                                                         $0
+
+                                                                                                         1-2/2 < >
+

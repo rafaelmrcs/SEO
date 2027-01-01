@@ -1,0 +1,108 @@
+﻿<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NZIL · Page comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#172f39;font:15px/1.5 "Segoe UI",sans-serif}header,.bar,.row,nav,.sidehead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{padding:13px 3vw;background:#103442;color:white}header strong{font:24px Georgia;letter-spacing:2px}header span{color:#d2e6e9;border-left:1px solid #748e95;padding-left:16px}header a{color:#bdf3df;margin-left:auto}button,select,input,textarea{font:inherit;border:1px solid #c5d2d5;border-radius:7px;background:white;color:inherit;padding:8px 11px;min-width:0}button,select{cursor:pointer}button:hover,button.on{background:#146959;color:white;border-color:#146959}button{font-size:14px;font-weight:600}a{color:#066956;overflow-wrap:anywhere}header button{background:#d1f4e5;color:#103442;border:none}main{max-width:1800px;margin:auto;padding:14px 3vw}#pick{flex:1;max-width:100%;font-weight:600}#search{width:170px}h1{font:normal clamp(24px,2.3vw,34px) Georgia;margin:0}h2,h3,p{margin:0 0 9px}.row{margin:14px 0 6px;justify-content:space-between}.muted,small{color:#506778;font-size:13px}.hint{background:#e0eee9;border-left:4px solid #19715d;padding:10px 13px;border-radius:5px;margin:9px 0}.warn{background:#fff0d8;border-color:#d58828}nav{gap:6px;margin:13px 0 7px}#sync{margin-left:auto;font-size:14px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 14px}.side{background:white;border:1px solid #d1dddb;min-width:0;border-radius:11px;overflow:hidden}.sidehead{justify-content:space-between;padding:12px 16px;background:#e5edf5;border-top:4px solid #406489}.side:last-child .sidehead{background:#ddf1e9;border-color:#10715d}.sidehead b{font-size:17px}.sidehead a{font-weight:600;font-size:14px}.stats{padding:7px 16px;border-bottom:1px solid #dee5e5;color:#4a646c;font-size:13px}.pane{height:clamp(355px,54vh,950px);overflow:auto;padding:17px 20px;overflow-wrap:anywhere;scrollbar-gutter:stable}.pane h2{font:25px Georgia}.pane h3{font-size:18px;margin-top:18px}.pane p{margin-bottom:13px}.pane div{margin:0 0 10px}.meta{border-bottom:1px solid #e0e7e4;padding:6px 0 13px}.meta small{display:block;letter-spacing:1px;text-transform:uppercase;font-weight:bold;margin-bottom:5px}.block{padding:9px 12px;border-left:3px solid #d5dfe2;background:#f5f8f9}.diff{background:#fff3dd;border-color:#d79834}.same{background:#e0f5ec;border-color:#288162}.block small{display:block;font-weight:600}.bodytitle{font:bold 14px "Segoe UI";color:#526977}details{background:white;border:1px solid #d1dddb;border-radius:8px;padding:10px 14px;margin:12px 0}summary{cursor:pointer;font-weight:600}textarea{flex:1;min-height:58px}iframe{width:100%;height:100%;border:none}.preview{padding:0;scrollbar-gutter:auto}#help li{margin:8px 0}#explain{margin:5px 0;color:#526572;font-size:14px}#notice{font-weight:600}label{cursor:pointer}.review{background:#fff;border-radius:10px;border:1px solid #d1dddb;padding:13px}.review .bar{margin-top:8px}button:disabled{opacity:.45;cursor:default}mark{background:#ffe6b3}
+@media(max-width:850px){.cols{grid-template-columns:1fr}.bar>*{max-width:100%}#pick,textarea{flex-basis:100%}header a,#sync{margin-left:0}.pane{height:390px}.review select{width:100%}header{font-size:13px}#search{flex:1}}
+</style>
+<header><strong>NZIL</strong><span>Webflow &nbsp;→&nbsp; GoHighLevel</span><a href="GHL-page-previews.html">Preview gallery ↗</a><button id="export">Export review CSV</button></header>
+<main><details id="help"><summary>How to use this comparison</summary><ol>
+<li>Choose a page by name or ID. Start with General Visitor Visa. Use the filter to work through critical pages or the 18 proposed moves.</li>
+<li>Read <b>Page text</b> on the left and right. Use <b>Headings</b> and <b>Questions</b> to find possible gaps. Amber means the same wording was not found in the other saved copy. Check for an answer written differently before deciding to restore it.</li>
+<li>Compare <b>SEO fields</b> and <b>Links</b>. The Webflow column uses saved HTML from 31 Dec 2026. The GHL column uses local draft sections and any matched metadata files. Shared navigation, embedded players and dynamic content can differ. Counts cover the extracted text shown here.</li>
+<li>Choose <b>Live pages</b> to load both websites online, or click either external link. If an embedded page is blocked, open each link in its own window and use Windows + Left Arrow and Windows + Right Arrow. Check forms visually without submitting them.</li>
+<li>Write down what to keep or fix. Choose a review status and move to the next page. Notes are local to this browser and file. Use <b>Export review CSV</b> to save a separate record before moving files. This tool cannot publish changes.</li>
+</ol></details>
+<div class="bar"><input id="search" type="search" placeholder="Find name or ID" aria-label="Find a page"><select id="filter" aria-label="Filter"><option>All pages</option><option>Critical</option><option>Proposed 301</option><option>Missing or shared</option><option>Not reviewed</option><option>Needs changes</option></select><select id="pick" aria-label="Choose page"></select><button id="prev">← Previous</button><button id="next">Next →</button></div>
+<div class="row"><h1 id="title"></h1><span id="metrics" class="muted"></span></div>
+<div id="action" class="hint"></div><div id="notice" class="hint warn" hidden></div>
+<nav><label id="sync"><input id="lock" type="checkbox"> Scroll together</label></nav>
+<p id="explain"></p><div class="cols"></div>
+<div class="review"><b>Page review</b> &nbsp; <span id="saved" class="muted"></span><div class="bar"><select id="state" aria-label="Review status"><option>Not reviewed</option><option>Needs changes</option><option>Needs verification</option><option>Reviewed</option></select><textarea aria-label="Review notes" id="notes" rows="2" placeholder="Which answer, link or section needs to be kept?"></textarea><button id="forward">Next page →</button></div></div>
+</main>
+<script>
+const pages=__DATA__, $=s=>document.querySelector(s), pick=$('#pick'), cols=$('.cols'),state=$('#state'),notes=$('#notes'),key='NZILreview20270101'
+let reviews={},persist=true,mode=0,current,filtered=[],cache=new Map()
+try{reviews=JSON.parse(localStorage.getItem(key)||'{}')}catch{persist=false}
+const tabs=['Page text','Headings','Questions','SEO fields','Links','Live pages']
+const explain=['Compare the saved body copy. Check whether visitors can find the same answers without playing a video.','Amber indicates a heading with no exact wording match. Green indicates the same words in both heading lists.','Questions extracted from headings. Check the draft text for equivalent answers before marking a gap.','Review the current metadata against the draft. Verify the final GHL settings and canonical after deployment.','Distinct body links only. Amber means the destination is different or absent. Check moved paths, anchors and external links.','These frames load the current websites online. If blank or blocked, use Open Webflow and Open GHL above each panel.']
+function el(p,t,v='',cls=''){let n=document.createElement(t);n.textContent=v;if(cls)n.className=cls;p.append(n);return n}
+function link(p,t,u){if(!/^https?:\/\//i.test(u))return el(p,'span',t);let a=el(p,'a',t);a.href=u;a.target='_blank';a.rel='noopener noreferrer';return a}
+const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+function parse(html){
+let t=document.createElement('template');t.innerHTML=html
+let b=[],links=new Map(),buf=''
+function flush(tag=''){let text=buf.replace(/\s+/g,' ').trim();buf='';if(text&&text!=='No items found.'&&text!==b.at(-1)?.text)b.push({text,tag})}
+function walk(n){
+if(n.nodeType===3){buf+=n.data;return}
+let tag=n.nodeName
+if(tag==='A'){let raw=n.getAttribute('href')||'';if(raw&&raw!=='#'&&!/^javascript:/i.test(raw)){let dest=raw.replace(/^https?:\/\/(www\.)?nzil\.co\.nz(?=\/|$)/i,'')||'/';links.set(dest,n.textContent.trim()||'Unlabelled link')}}
+if(/^H[1-6]$/.test(tag)){flush();buf=n.textContent;flush(tag);return}
+let block=/^(P|LI|DIV|SECTION|ARTICLE|BR|BLOCKQUOTE|TD|TR|SUMMARY|MAIN)$/.test(tag)
+if(block)flush();if(['A','SPAN','STRONG'].includes(tag))buf+=' ';n.childNodes.forEach(walk);if(['A','SPAN','STRONG'].includes(tag))buf+=' ';if(block)flush()
+}
+walk(t.content);flush()
+let heads=b.filter(x=>x.tag),qs=heads.filter(x=>x.text.endsWith('?'))
+return {b,heads,qs,links,count:b.reduce((sum,x)=>sum+x.text.split(/\s+/).length,0)}
+}
+function parts(p){if(!cache.has(p.id))cache.set(p.id,[parse(p.oldHtml),parse(p.newHtml)]);return cache.get(p.id)}
+function warn(p){return ({'VIS-011':'This GHL link is also assigned to Entrepreneur Visa. Confirm the correct Business Investor page.','VIS-012':'This GHL link is also assigned to Business Investor Visa. Confirm the correct Entrepreneur page.','STA-008':'Webinars is live on Webflow but missing from the latest 89-row tracker. No matched draft.','STA-010':'The Details Form has no matched GHL draft. Verify the actual form and confirmation flow.','EMP-003':'The old URL redirects to the homepage. No matching GHL draft is available.','STA-012':'New hub matched to the gallery by name. No equivalent Webflow snapshot was found.'})[p.id]||''}
+function metadata(p,n,fields){
+let vals=n?[p.target,p.newTitle,p.newDesc,fields.heads.filter(h=>h.tag==='H1').map(h=>h.text).join(' / '),null,null,p.file]:[p.old,p.oldTitle,p.oldDesc,fields.heads.filter(h=>h.tag==='H1').map(h=>h.text).join(' / '),p.canonical,p.indexable,p.words]
+return [''+(n?'Proposed live URL':'Original URL'),'SEO title','Meta description','H1','Canonical','Indexability',n?'Local draft file':'Screaming Frog words'].map((label,i)=>[label,vals[i]||'Unverified · check in editor'])
+}
+function render(){
+let p=current,arr=parts(p)
+cols.replaceChildren();$('#explain').textContent=explain[mode];$('#sync').hidden=mode===5
+document.querySelectorAll('nav button').forEach((b,i)=>{b.classList.toggle('on',i===mode);b.setAttribute('aria-pressed',i===mode)})
+arr.forEach((a,n)=>{
+let other=arr[1-n],s=el(cols,'div','','side'),top=el(s,'div','','sidehead'),u=n?p.preview:p.old
+el(top,'b',n?'GHL · '+(mode===5?'Preview':'Draft'):'Webflow · '+(mode===5?'Live URL':'Original'))
+if(u)link(top,n?'Open GHL ↗':'Open Webflow ↗',u)
+else el(top,'small','No matching URL')
+el(s,'div',mode===5?(u||'No preview available'):a.b.length?a.count.toLocaleString()+' words · '+a.heads.length+' headings · '+a.qs.length+' questions · '+a.links.size+' links':'No saved body text','stats')
+let pane=el(s,'div','','pane')
+if(mode===5&&u){let f=el(pane,'iframe');f.title=n?'GHL preview':'Webflow live';f.referrerPolicy='no-referrer';f.sandbox='allow-scripts allow-same-origin allow-popups';f.src=u;pane.classList.add('preview');return}
+if(mode===3){for(let [label,v] of metadata(p,n,a)){let d=el(pane,'div','','meta');el(d,'small',label);d.append(v)}return}
+if(!a.b.length||mode===5){el(pane,'p',warn(p)||'No text captured. Open the page to check its content.');return}
+if(mode===0){a.b.forEach(x=>{if(x.tag)el(pane,'small',x.tag,'bodytitle');el(pane,x.tag==='H1'?'h2':x.tag?'h3':'p',x.text)});return}
+if(mode===4){for(let [href,name] of a.links){let d=el(pane,'div','','block '+(other.links.has(href)?'same':'diff'));el(d,'small',name);if(href.startsWith('/'))d.append(href);else link(d,href,href)}if(!a.links.size)el(pane,'p','No body links extracted. Check buttons in the preview.');return}
+let list=mode===1?a.heads:a.qs
+let set=new Set(other.heads.map(x=>norm(x.text)))
+if(!list.length)el(pane,'p','No '+(mode===1?'headings':'question headings')+' extracted. Check the body text and rendered page.')
+list.forEach(x=>{let match=set.has(norm(x.text)),d=el(pane,'div','','block '+(match?'same':'diff'));el(d,'small',x.tag+' · '+(match?'Same wording':other.b.length?'Check wording':'No comparison available'));d.append(x.text)})
+})
+let panes=[...document.querySelectorAll('.pane')],busy=false
+panes.forEach((a,i)=>a.onscroll=()=>{if(!$('#lock').checked||busy)return;busy=true;let b=panes[1-i];b.scrollTop=(b.scrollHeight-b.clientHeight)*a.scrollTop/Math.max(1,a.scrollHeight-a.clientHeight);requestAnimationFrame(()=>requestAnimationFrame(()=>busy=false))})
+}
+function progress(){$('#saved').textContent=Object.values(reviews).filter(r=>r.state==='Reviewed').length+' of 90 reviewed · '+(persist?'Saved in this browser':'Storage unavailable. Export before closing.')}
+function save(){reviews[current.id]={state:state.value,notes:notes.value};try{localStorage.setItem(key,JSON.stringify(reviews))}catch{persist=false}progress()}
+function select(p){
+current=p;pick.value=p.id;location.hash=p.id
+let idx=filtered.indexOf(p);$('#prev').disabled=idx<=0;$('#next').disabled=$('#forward').disabled=idx<0||idx===filtered.length-1
+$('#title').textContent=p.name
+$('#metrics').textContent=[p.id,p.risk+' priority',p.clicks&&p.clicks+' clicks',p.organic&&p.organic+' organic sessions',p.backlinks&&p.backlinks+' incoming links'].filter(Boolean).join('  ·  ')
+$('#action').textContent=p.action;$('#notice').hidden=!warn(p);$('#notice').textContent=warn(p)
+state.value=reviews[p.id]?.state||'Not reviewed';notes.value=reviews[p.id]?.notes||'';progress();render()
+}
+function filter(){
+let q=$('#search').value.toLowerCase().trim(),f=$('#filter').value
+filtered=pages.filter(p=>(p.id+' '+p.name+' '+p.target).toLowerCase().includes(q)&&(f==='All pages'||p.risk===f||p.decision===f||f==='Missing or shared'&&warn(p)||(reviews[p.id]?.state||'Not reviewed')===f))
+pick.replaceChildren()
+filtered.forEach(p=>el(pick,'option',p.id+'  ·  '+p.name).value=p.id)
+if(filtered.length)select(filtered.includes(current)?current:filtered[0])
+else{el(pick,'option','No results · clear the search');$('#prev').disabled=$('#next').disabled=$('#forward').disabled=true}
+}
+tabs.forEach((label,i)=>{let b=document.createElement('button');b.textContent=label;b.onclick=()=>{mode=i;render()};$('nav').insertBefore(b,$('#sync'))})
+pick.onchange=()=>select(filtered.find(p=>p.id===pick.value))
+$('#search').oninput=$('#filter').onchange=filter
+$('#prev').onclick=()=>select(filtered[filtered.indexOf(current)-1])
+$('#next').onclick=$('#forward').onclick=()=>{select(filtered[filtered.indexOf(current)+1]);window.scrollTo(0,0)}
+state.onchange=notes.oninput=save
+$('#export').onclick=()=>{
+let lines=[['Page ID','Page','Original URL','Proposed URL','GHL preview','Review status','Notes','Webflow extracted words','GHL extracted words','Webflow question headings to check','Exception']]
+pages.forEach(p=>{let [a,b]=parts(p);lines.push([p.id,p.name,p.old,p.target,p.preview,reviews[p.id]?.state||'Not reviewed',reviews[p.id]?.notes,a.count||'',b.count||'',a.qs.filter(x=>!b.heads.some(y=>norm(y.text)===norm(x.text))).map(x=>x.text).join(' / '),warn(p)])})
+let csv=lines.map(row=>row.map(v=>'"'+String(v||'').replace(/^([\s]*[=+@-])/,"'$1").replaceAll('"','""')+'"').join(',')).join('\r\n')
+let a=document.createElement('a');a.download='NZIL-comparison-review.csv';a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+current=pages.find(p=>p.id===location.hash.slice(1))||pages.find(p=>p.id==='VIS-016');filter()
+window.onhashchange=()=>{let p=pages.find(p=>p.id===location.hash.slice(1));if(p&&p!==current){current=p;$('#search').value='';$('#filter').selectedIndex=0;filter()}}
+</script></html>
+

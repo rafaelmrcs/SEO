@@ -1,0 +1,190 @@
+NZIL / SEARCH                                                         Migration review · 1 January 2027
+
+01 PROJECT OVERVIEW
+
+SEO migration &
+content preservation
+
+New Zealand Immigration Law is moving from Webflow to GoHighLevel (GHL). The new design leads with
+video. Visitors should still be able to find the right visa, assess the team's experience and book a
+consultation without playing a video.
+
+    Recommendation · Hold launch approval. First confirm the missing destinations, review critical
+    written content and test the booking journey through to analytics. Design completion alone cannot
+    establish readiness.
+
+02 Migration status
+
+Measure           Reported Evidence available for review
+Page records
+Design completed  89         89 rows in the saved migration tracker.
+
+SEO configured    88         88 desktop, tablet and mobile QA flags. Only the Consultation Details Form
+
+URL changes                  (STA-010) is outstanding.
+Recovered URLs
+                  88         88 marked complete. Of 87 local drafts, 67 have metadata pairs. Check the
+Content audits
+pending                      remaining 20 in GHL.
+
+                  18         All 18 match the separate story redirect list. Deployment remains unverified.
+
+                  5          Five existing paths recovered from Webflow. Proposed retention is
+
+                             recorded.
+
+                  89         87 drafts matched. Review intent alongside finished videos. No approval or
+
+                             publication flags.
+
+What to decide first
+
+Webinars and Consultation Details Form have no matched preview. Confirm the final destinations and
+test entry from existing links. Recruitment Services currently redirects to the homepage. Decide whether a
+relevant replacement exists.
+
+STA-012 is the new hub for 18 stories. Partner links and the Special directions link are reported fixed in
+GHL. Check both at launch.
+
+NZIL / Webflow  GoHighLevel                                                                     01 / 04
+NZIL / SEARCH                                       Evidence and measurement
+
+03 DATA COLLECTED
+
+What the baseline covers
+
+Source           Coverage and limits
+
+Screaming Frog 119 crawl records, including 118 HTML pages and one script. 118 responses were HTTP 200.
+
+Search Console   91 daily rows, 131 URL rows and 1,000 exported queries. Daily totals verified. URL and query
+                 reports use different groupings.
+
+Google           226 landing paths per segment. Verified all-user and organic totals. Confirm hostnames
+Analytics 4      before treating paths as migration routes.
+
+Migration files  89 tracker rows, 87 draft pages and 85 distinct preview links. GHL blocked automated
+                 access.
+
+Backlinks        447 incoming links across 19 destinations. All 19 returned HTTP 200. Retest after launch.
+
+04 Existing SEO baseline
+
+30 September-29 December 2026 inclusive · 91 days
+
+1,379                 584,642                       0.24%
+
+Google Search clicks  Search impressions            Search click-through rate
+
+34,796                2,876                         8.27%
+
+All sessions          Organic sessions              Organic share
+
+Indexability The crawl includes 105 indexable records, of which 104 are HTML. An indexable URL still
+needs verification in Search Console.
+
+Check attribution before launch. GA4 recorded 152 key events across all users and zero in the
+organic segment. Of the 152 events, 22 were assigned to an unspecified landing page. This does not
+establish that organic search generated no enquiries.
+
+Follow a consented test booking from the landing page through the scheduling host and confirmation.
+Check session source, referral handling and duplicate events. Compare completed bookings with CRM
+records.
+
+Source totals verified against GSC and GA4 exports                             02 / 04
+NZIL / SEARCH                                                    Editorial review
+
+05 IDENTIFIED MIGRATION RISKS
+
+Protect the pages visitors use
+
+Start with the 23 critical records. The next 60 are high priority, with six standard reviews. These working
+priorities reflect search visibility, organic visits, conversion routes, content sensitivity and missing
+destinations.
+
+Page             Clicks Organic What to check in the new design
+                            sessions
+
+Homepage         286 703  Firm name, credentials, service pathways, FAQs and consultation links.
+
+Introductory Call 0  682  Check hostname and referral scope. Complete the calendar and
+
+                          confirmation flow.
+
+General Visitor  139 175  Application steps, supporting evidence, common questions and links
+Visa                      to current guidance.
+
+Aaron Martin     135 160  Role, credentials, experience and a direct route to book with the right
+                          person.
+
+Proof of         91  144  Examples of evidence, timelines, periods apart and routes to related
+Relationship              advice.
+
+Visas directory  85  33   Keep the subject explicit in the H1. Test every category link and
+                          mobile menu.
+
+Clicks use exact www URLs. GA4 uses landing paths across the exported property. The non-www homepage had an
+additional 92 GSC clicks. These measures should be interpreted separately.
+
+06 Content and video strategy
+
+Shorter written copy is expected. Keep the design. Review the combined page and recording against
+important search questions. Add concise text for gaps and make key facts and next steps easy to find.
+
+Example · General Visitor Visa. The old page includes questions about study, work, extensions and
+length of stay. The local draft focuses on travel plans and supporting evidence. Locate each answer
+on the rendered page or add a reviewed written answer and source beside the video.
+
+Give each guide a plain-language summary, descriptive heading, readable steps and a next action. Preserve
+named reviewers, professional credentials and review dates. A qualified NZIL reviewer should verify current
+immigration claims before release.
+
+WEB-003 and three Resources videos await production. Check the two temporary employer films, captions,
+keyboard controls, transcripts and mobile playback when approved recordings arrive.
+
+Review the Content review, Questions and Video checks tabs       03 / 04
+NZIL / SEARCH                                               Release and monitoring
+
+07 NEXT STEPS
+
+Release plan and ownership
+
+1 SEO lead and NZIL owner / Reconcile the inventory
+
+Confirm the five recovered paths below. Review the additional GSC and GA4 rows for older hostnames,
+parameters, campaign pages and booking routes. Use the collected crawl and backlink data before retiring
+URLs.
+
+Tracker ID     Existing path to retain if approved
+
+TEAM-004       /team/elsa-bi
+TEAM-005       /team/gayatri-kansara
+TEAM-006       /team/sanchi-atwal
+VIS-003        /visas/post-study-work-visa
+
+VIS-012        /visas/entrepreneur-visas
+
+2 GHL developer / Preserve URLs and navigation
+Keep paths where possible. For the 18 proposed redirects, confirm each move from /resources-case-
+studies/ to /customer-success-stories/. Implement approved changes as direct 301 redirects to matching
+200 pages. Update internal links and maintain redirects for at least a year.
+
+Seven old bookmarks cover six visa categories. For example, #visitor-visas becomes #nzil-category-
+visitor. Preserve old fragments with working aliases and test bookmarked links. A server redirect alone
+cannot select a section from a fragment.
+
+3 QA and analytics leads / Release checks
+Confirm content approval, contact forms, accessibility, mobile navigation, canonical URLs, indexing rules
+and analytics. Archive the current site and prepare rollback. At launch, crawl old and new URLs, remove
+unintended public indexing blocks and submit the production sitemap.
+
+4 SEO lead / Monitor and respond
+Check forms and tracking on day 1. Inspect index coverage and redirect errors on day 7. On day 28
+compare equal, complete pre- and post-launch windows, combining old and new URLs for each move.
+Separate brand and lawyer searches from service terms. Reassess unresolved losses on day 90.
+
+Rankings can fluctuate during migration. Document defects, owners and retest dates. Guidance from Google on site
+moves, Google on video SEO and W3C on media accessibility.
+
+Approval remains pending · 18 redirects await live testing  04 / 04
+

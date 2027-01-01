@@ -1,0 +1,89 @@
+[
+ [
+  "Replace the refreshed-morning feature",
+  "<h2>What’s inside SereniQ?</h2><p>SereniQ combines vitamins, minerals and amino acids in a capsule. Check the label for the full ingredient list, serving size and directions.</p><p><a href=\"/pages/our-clinical-trial\">Explore the ingredients and research</a></p>",
+  "Verify the current label. Publish the new research page first. Review every implied outcome in testimonials and recurring banners."
+ ],
+ [
+  "Replace the outcome graph section pending evidence",
+  "<h2>Ingredient research and the finished formula</h2><p>Research on a single nutrient answers a different question from a study of the complete SereniQ formula. The amount used, the people studied and the outcomes measured all matter.</p><p><a href=\"/products/sereniq\">View the SereniQ formula</a></p>",
+  "Hold unverified results and graph captions. Review the Claims sheet with the product owner before publishing. Retain the URL and update the menu label to Ingredients & Research."
+ ],
+ [
+  "Replace the hero paragraph and CTA",
+  "<p>Explore the vitamins, minerals and amino acids in SereniQ. Check the ingredients and directions, then choose a pack size.</p><a href=\"/products/sereniq\">Explore SereniQ</a>",
+  "Check desktop and mobile banners for duplicated outcome claims."
+ ],
+ [
+  "Replace the commercial sign-off after the NIAAA reference",
+  "<p>For a broader look at the next day, read <a href=\"/blogs/news/how-to-support-recovery-after-drinking\">our guide to recovery after drinking</a>.</p><h2>Product information</h2><p><a href=\"/products/sereniq\">View the ingredients in SereniQ</a>.</p>",
+  "Keep the NIAAA citation beside the corresponding statement. Replace existing links once. Keep the current title."
+ ],
+ [
+  "Related reading at the end",
+  "<p>Wondering where electrolytes fit in? Read <a href=\"/blogs/news/electrolytes-and-hydration-after-alcohol\">how alcohol affects hydration and electrolytes</a>.</p>",
+  "Retain the existing safety information. Obtain qualified review and sources before updating it."
+ ],
+ [
+  "Replace shop introduction",
+  "<p>Try a <a href=\"/products/fetched-co-one-off-box\">one-off box</a> or <a href=\"/pages/subscribe-page\">plan regular deliveries</a> of kangaroo and lamb kibble.</p>"
+ ],
+ [
+  "Above purchase options",
+  "<p>This 7.82 kg box contains 46 pre-portioned PawPacks. Order once, or <a href=\"/products/fetched-co-box-subscription\">compare the subscription box</a> for regular deliveries.</p>"
+ ],
+ [
+  "Beside the feeding calculator",
+  "<p>Use the calculator to estimate how long a box will last. Prefer to try the food first? <a href=\"/products/fetched-co-one-off-box\">Order a single box</a>.</p>"
+ ],
+ [
+  "Beside the primary CTA",
+  "<p><a href=\"/pages/shop\">Compare one-off and recurring orders</a> for pre-portioned kangaroo and lamb kibble.</p>"
+ ],
+ [
+  "Before subscription selection",
+  "<p>Choose how often you want a 7.82 kg box delivered. For a single delivery, <a href=\"/products/fetched-co-one-off-box\">choose the one-off box</a>.</p>",
+  "Verify available delivery frequencies and renewal price against checkout."
+ ],
+ [
+  "Replace hero body and strategy CTA",
+  "<p>Which pages should bring people to your business? We match real customer searches to your products and services, then prioritise changes to page content, internal links and technical SEO.</p><p><a href=\"/qualification\">Discuss your SEO priorities</a></p>",
+  "Update the shared form heading to “What would you like to achieve?” Add “Which service interests you?” with SEO, AI video, performance marketing, social media and unsure options. Preserve existing field mappings and test lead routing before release."
+ ],
+ [
+  "Above Featured Worlds",
+  "<p>Watch how an immigration law firm, a pet food brand and an ecommerce business tell their stories through recurring characters and episodes. Choose a project below to explore the series.</p><p><a href=\"/seo\">Explore SEO services for your brand</a></p>",
+  "Verify the examples match the published videos. Keep this page focused on portfolio examples."
+ ],
+ [
+  "Within the distribution section",
+  "<p>Give each episode a home on your website. Our <a href=\"/seo\">SEO services</a> help connect the questions your customers ask with the pages that answer them.</p><a href=\"/our-worlds\">Watch AI video projects</a>"
+ ],
+ [
+  "Fallback until the player works",
+  "<p>Explore Darryl’s approach to <a href=\"/coaching\">business coaching</a> or <a href=\"/appointment\">book a 15-minute call</a> to talk through a decision.</p>"
+ ],
+ [
+  "Above booking CTA",
+  "<h2>What decision are you facing?</h2><p>Perhaps you’re weighing up an acquisition, working out how to grow without taking on every decision yourself, or preparing your business for sale. Bring one question to a <a href=\"/appointment\">15-minute introductory call</a>.</p>"
+ ],
+ [
+  "Replace introductory paragraph under the H1",
+  "<p>Choose a pre-built Shopify store or work with Dropship Australia on a custom build for your brand. Start by comparing the products you want to sell, where suppliers ship from and how much time you can spend on marketing.</p><p><a href=\"/pre-built-stores/\">Compare pre-built Shopify stores</a> or <a href=\"/how-it-works/\">see how dropshipping works</a>.</p>"
+ ],
+ [
+  "Replace the opening revenue promise",
+  "<p>Browse stores by product niche and target market. If you already have a product or brand in mind, explore a custom Shopify build.</p><h2>Which store fits your plans?</h2><ul><li><a href=\"/australian-stores/\">Australian stores</a> — explore options for selling to Australian customers.</li><li><a href=\"/global-stores/\">International stores</a> — compare options for reaching other markets.</li><li>Custom build — discuss your product range, branding and marketing needs.</li></ul><p>Check what’s included in the setup fee, which costs recur and who manages marketing after launch. <a href=\"/faq/\">Read the store setup FAQs</a>.</p>",
+  "Keep the store cards. Verify pricing, exclusions and handover timing before adding amounts."
+ ],
+ [
+  "Insert after Summary, before FAQs",
+  "<h2>From supplier shortlist to Shopify store</h2><p>Before choosing a supplier, request a sample, check delivery times to your target postcodes and confirm who handles returns. Then compare the cost of building your own storefront with the options in our <a href=\"/pre-built-stores/\">pre-built Shopify store range</a>.</p>",
+  "Remove the existing store link from the Modalyst sentence while retaining its text. The guide names 17 entries across suppliers, platforms and directories. Keep the URL and drop the fixed count."
+ ],
+ [
+  "Before the benefits section",
+  "<h2>How much does each meal cost?</h2><p>Add delivery to the price of a box, then divide by the number of meals it provides for your dog. Use the regular renewal price for subscriptions so a first-order discount doesn’t skew the comparison.</p><p><a href=\"/pages/subscribe-page\">Estimate your delivery schedule</a> and compare it with the <a href=\"/products/fetched-co-one-off-box\">one-off box</a>.</p>",
+  "Add an example only after checking serving guidance and prices. Protect the existing accessory pages. Test the article title separately from other edits."
+ ]
+]

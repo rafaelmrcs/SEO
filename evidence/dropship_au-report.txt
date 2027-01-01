@@ -1,0 +1,271 @@
+                      SEO REPORT
+
+                      Rafael Mercado
+                      Last 28 days ago
+
+                                         Google Search Engine Performance
+
+Understand your website's presence in search results by analyzing clicks, impressions, and top-performing pages to refine your strategies.
+
+    Glossary
+     Impressions:The number of times a web page from your website appeared in the search results to users.
+     Clicks:The number of times users have clicked on a link to your website from the search result page.
+     CTR (Click-through Rate):The percentage of impressions that led to a click to your website, calculated by dividing clicks by impressions and
+    multiplying by 100.
+     Avg. Position:The average ranking position of your website's pages in the search results.
+
+GSC Performance                                   Clicks                                                    Site CTR                                                                                           Average Position
+
+      Impressions                        245.0                                                        0.8%                                                                                                    22.3
+
+29.2K                                      -19.4%                                                       -33.1%                                                                                                  -0.5%
+
+   20.4%
+
+Query Performance                                                                        Page Performance
+
+Query                     Impressions    Clicks        Site CTR            Average                    Landing                                            Impressions                             Url Clicks             URL CTR               Average
+                                                                           Position                   Page                                                                                                                                    Position
+                                                               10%                                                                                                                                           88               1.05%
+                                                             0.62%               16.88                                                                                                                       28               0.95%                 15.43
+dropship                  100            10                                      10.74                https://www.dro                                            8,379                                                                              16.38
+australia                                                      75%                                    pship.net.au/                                                                                            0                   0%               59.31
+                                                             0.87%                  1.5
+dropshipping              809            5                                       32.71                https://www.dro                                            2,937                                         0                   0%               41.15
+australia                                                    2.78%                                    pship.net.au/be                                                                                       247               0.79%                     23
+                                                           14.29%                  8.14               st-dropshipping-
+pre built shopify         4              3                                       33.71                suppliers-
+store                                                      14.29%                                     australia/
+                                                             0.84%                 7.71
+dropshipping              229            2                                       22.26                https://www.dro                                            2,810
+business for                                                                                          pship.net.au/wh
+sale                                                                                                  at-is-3pl-
+                                                                                                      complete-guide-
+dropshipping              72             2                                                            to-
+stores for sale                                                                                       understanding-
+                                                                                                      third-party-
+dropshipping              7              1                                                            logistics-
+australia                                                                                             warehousing/
+suppliers
+                                                                                                      https://www.dro                                             1,882
+turnkey                   7              1                                                            pship.net.au/wh                                            31,072
+dropshipping                                                                                          ite-label-vs-
+                                                                                                      private-label-
+Grand total               29,246         245
+                                                                                                        hi h i th
+                                                                                                      Grand total
+
+Clicks by Country/Territory                                                              Clicks by Device
+
+                  Clicks
+
+ Austr...                                                                                                                           0.8%
+  United States 8                                              210
+
+    India 6                                                                                           48.2%                                                                                              51%              DESKTOP
+                                                                                                                                                                                                                          MOBILE
+Pakist... 6                                                                                                                                                                                                               TABLET
+
+Bangl... 2
+
+Nethe... 2
+New Zealand 2
+
+   Brazil 1
+
+   Chi
+
+GSC Performance (12 Months)                                                              Site CTR over time
+
+Clicks over time                                                                                 Site CTR
+                                                                                                 5%
+        Clicks
+         30
+
+                                                                                                                                                     4%
+
+                  20
+                                                                                                                                                     3%
+                                                                                         Site CTR
+Clicks                                                                                                                                               2%
+                  10
+
+                                                                                                                                                     1%
+
+                  0       Feb 22 Apr 15  Jun 6 Jul 28  Sep 18       Nov 9  Dec 31                     0%                                                 Feb 22 Apr 15                           Jun 6          Jul 28  Sep 18         Nov 9   Dec 31
+                   Jan 1                        Date                                                     Jan 1
+
+                                                                                                                                                                                                         Date
+
+Average Position over time                                                               Impressions over time
+
+        Average Position                                                                         Impressions
+         40                                                                                       2K
+
+                  30                                                                                  1.5K
+
+Average Position  20                                                                     Impressions  1K
+
+                  10                                                                                  500
+
+                  0       Feb 22 Apr 15  Jun 6 Jul 28  Sep 18       Nov 9  Dec 31                     0                                                          Apr 3                                   Jul 4            Oct 4
+                   Jan 1                        Date                                                  Jan 1                                                                                              Date
+
+                                                                                                                                                         Feb 16                                  May 19           Aug 19               Nov 19
+                                                                               Website Overview
+
+Tracks website traffic and user behavior, including sessions, engagements, and conversion, to help understand how visitors discover and interact with your
+site.
+
+Glossary
+
+ New Users: The number of users who visited the website for the first time during the selected date range.
+· Landing Page: The first page a visitor viewed when starting a session on the website.
+ Sessions: The total number of visits or browsing sessions started by users during the selected period.
+ Sessions per User: The average number of sessions generated by each user.
+ Engaged Sessions: Sessions that lasted longer than 10 seconds, included a key event or conversion, or had at least two page or screen views.
+ Engagement Rate: The percentage of total sessions that were classified as engaged sessions.
+· Total Users: The total number of unique users who visited the website, including both new and returning users.
+ Bounce Rate: The percentage of sessions that were not engaged. It is the inverse of the engagement rate.
+ Average Session Duration: The average amount of time users spent actively engaged with the website during each session.
+· Key Events: Important user actions marked as key events in GA4, such as submitting a form, making a purchase, booking a call, or completing another desired action.
+
+GA4 Performance
+
+      New users                                        Engagement rate                                        Sessions                           Sessions per acti...
+
+   23                                                 22.58%                                            695                                  1.28
+
+     35.3%                                              -22.6%                                            -47.7%                                    5.2%
+
+            Bounce rate                                                     Average session duration                                          Engaged sessions
+
+   55.11%                                                                 00:01:43                                                       7
+
+     -13.2%                                                                 -1.0%                                                        0.0%
+
+Landing page path performance (New users)
+
+Landing page                    Sessions              Total users              New users             Engaged         Engagement          Average                                Key events         Sessions per
+                                                                                                     sessions                    rate    session                                                      active user
+/                                       8                         8                           8                                          duration                                               0
+                                                                                              3                   1              12.5%                                                          0                      1
+/vsl                                    5                         4                           3                   0                  0%    00:00:01                                             0                  1.67
+                                                                                              2                   0                  0%    00:00:00                                             2                  1.33
+/dropship-discov...                     4                         4                           1                   2                        00:00:00                                             1
+                                                                                                                  1               100%     00:00:00                                                                    1
+/discovery-sessi...                     2                         2                                                               100%     00:00:00                                                                    1
+
+/checkout-gtml                          1                         1
+
+Grand total                             20                        19                  17                    4                20%         00:00:00                                             3           1.18
+
+GA4 Performance (12 Months)
+
+Users & New Users by month
+
+       Total users              New users
+
+   400
+
+   300
+
+   200
+
+   100
+
+      0                 Jan 27  Feb 22                Mar 20      Apr 15  May 11      Jun 6          Jul 2           Jul 28  Aug 23      Sep 18                         Oct 14         Nov 9       Dec 5  Dec 31
+       Jan 1                                                                                         Date
+
+New Users & Key Events by First User Source / Medium
+
+          New users             Key events
+
+      8K                                                                                                                                                                                                  150
+
+      6K
+                                                                                                                                                                                                                                                              100
+
+      4K
+
+                                                                                                                                                                                                                                                              50
+      2K
+
+      0                                               facebook                    (data not available)                l.facebook.com                                            email                               0
+                    google                                                                                                                                                                    Others
+
+                                (direct)                              m.facebook.com                    facebook.com                     chatgpt.com
+
+Key Events by Region                                                                                    Key Events by Device Category
+
+        Key events                                                                                                                   6.9%
+                                                                                                                23.8%
+         Auckland                                                                             20                                                                                       mobile
+            Punjab                                                                      18                                                                       69.4%                 desktop
+                                                                                   17                                                                                                  tablet
+New South W...                                                                 16
+     Queensland
+           Victoria                                                        14
+                                                                      13
+Canterbury R...                                                   12
+Western Aust...
+Federal Capit...                                   7          10          15                     20
+                                    4
+             Lagos              3
+            Rivers
+                                        5
+                     0
+                                                     Website Overview
+
+Tracks paid advertising performance, including spend, clicks, conversions, and return on ad spend, to help understand how efficiently Google Ads campaigns
+are driving traffic and results.
+
+Glossary
+
+ Impressions: The number of times your ads were shown.
+ Clicks: The number of times users clicked your ads.
+ CTR: The percentage of ad impressions that resulted in a click.
+ Cost: The total amount spent on Google Ads during the selected period.
+ Average CPC: The average amount paid for each ad click.
+ Conversions: The number of valuable actions attributed to Google Ads, such as form submissions, calls, bookings, or purchases.
+ Cost per Conversion: The average amount spent to generate one conversion.
+ Conversion Rate: The percentage of ad interactions that resulted in a conversion.
+ Conversion Value: The total value assigned to conversions generated by Google Ads.
+ ROAS: Return on ad spend, calculated by dividing conversion value by advertising cost.
+
+Google Ads Performance
+
+     Impressions       Clicks                                       CTR                     Cost                   Avg. CPC
+
+    No data       2,819                                       0.40%                 $1,897.32                     $0.67
+
+    No data         24.8%                                       -46.4%                -42.3%                        -53.7%
+
+     Conversions   Cost / conv.                               Click conve...        Total conv. value             Target R...
+
+    56            $33.88                                      1.17%                      0                        No data
+
+      -4.0%         -39.9%                                      284.9%              N/A                           No data
+
+     Campaign                                        Clicks   Impressions           Cost    Conversions                        Cost / conv.
+
+1.   AU | Search | High Intent + Opportunity | L...  0                           0      $0                     0                                  $0
+                                                                                 0      $0                     0                                  $0
+2.   AU | Search | High Intent + Opportunity | L...  0                           0      $0                     0                                  $0
+                                                                                 0      $0                     0                                  $0
+3.   AU | Search | High Intent + Opportunity | L...  0                           0      $0                     0                                  $0
+                                                                                 0      $0                     0                                  $0
+4.   After_Shopify_Exclusion_GTWS_Campai...          0                           0      $0                     0                                  $0
+                                                                                 0      $0                     0                                  $0
+5.   After_Shopify_Exclusion_PMAX_Campai...          0                           0      $0                     0                                  $0
+                                                                                 0      $0                     0                                  $0
+6.   After_Shopify_Exclusion_SUBS_Campaig...         0
+                                                                                                                   1 - 45 / 45 < >
+7.   After_Shopify_Exclusion_SUBS_Campaig...         0
+
+8.   After_Shopify_Exclusion_SUBS_Campaig...         0
+
+9.   After_Shopify_Exclusion_SUBS_Campaig...         0
+
+10.  After_Shopify_Exclusion_SUBS_Campaig...         0
+

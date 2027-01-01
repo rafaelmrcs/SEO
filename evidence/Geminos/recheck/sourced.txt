@@ -1,0 +1,242 @@
+GEMINOS                                                                Storefront review / 1 January 2027
+
+MANAGEMENT REPORT / GEMINOS.STORE
+
+Storefront consistency
+and SEO review
+
+SereniQ customers see conflicting instructions about when to take the supplement. Several pages also refer to
+trial results without a linked report, and two articles contain writing instructions intended for the marketing
+team.
+
+6                                 9                                    2
+
+Priority pages                    Follow-up pages                      Access checks
+
+Decisions requested
+
+ 1. Confirm the current US product label. Assign a qualified reviewer to check serving information and warnings.
+     Remove competing promotional instructions in the meantime.
+
+ 2. Confirm what the evidence supports. Request the study report for the finished product and current
+     manufacturing documentation. Pause claims that cannot be substantiated.
+
+ 3. Approve the editorial corrections. Remove internal instructions, verify author identities and link readers directly
+     to sources. Keep the existing design and URLs.
+
+    Progress to date. Compared with the 31 December snapshot, four of five priority titles changed, along with all
+    five main headings and descriptions. The remaining priority work is in the page content and shared templates.
+
+December search performance
+
+226             1                                  0.44%               37.39
+
+Impressions     Click                              Click-through rate  Average position
+
+The supplied December Search Console report covers 28 days and predates this review. It shows limited search traffic. It cannot establish
+a Google penalty, explain the cause or measure the effect of the latest changes.
+
+How to trace a finding. Click the page name. The page column identifies the section or code field. File and line references (L) refer to the
+1 January crawl with normalised line breaks. Source HTML can include collapsed or hidden text. Metadata progress uses the 31
+December and 1 January snapshots.
+
+Status Recommendations for approval. No storefront changes were made as part of this review.
+
+Geminos.store / Proposed changes                                                         01 / 04
+GEMINOS                                                                                 Storefront review / 1 January 2027
+
+01 / PRODUCT OWNER, EDITOR AND QUALIFIED REVIEWER
+
+Priority changes
+
+Start with the product directions. Remove internal editorial notes and hold unsupported claims while the evidence is
+reviewed.
+
+PAGE AND SOURCE                               WHAT WE FOUND                             RECOMMENDED CHANGE
+
+SereniQ product                               "Convenient Before You Drink"             Remove the timing promotion and unfeature the
+                                              conflicts with directions that say        conflicting review. Keep warnings visible. Verify
+Collapsed page text / Open "SereniQ           "preferably after socialising". A         all serving instructions against the current US
+Supplement Benefits". Look below              featured review mentions three            label and show a readable Supplement Facts
+"Premium Science-Led Formula" and             capsules while "How to Take               panel. Replace "Six Better Mornings" with
+above "Quality You Can Trust". Compare        SereniQ?" lists five. See the             verified pack details.
+the next accordion, "How to Take              testimonial and "One Bottle. Six
+SereniQ?".                                    Better Mornings." banner further
+                                              down.
+1.html · L4951, 4968, 4995, 5012, 5368, 7876
+
+Ingredients and research                      The menu says "Our Clinical Trial".       Rename the menu "Ingredients & Research"
+                                              The page shows blood ethanol charts       and keep the URL. Hold the charts and claims
+Menu, page text and chart / Header            and "Observed under controlled            about next-day effects until a qualified reviewer
+menu  research page  "Observed                conditions", but no study report was      checks the finished product study, methods,
+under controlled conditions". See the         linked in the main content.               outcomes, funding and limitations.
+chart description and formulation partner
+credit.
+
+5.html · L2645, 3285, 5366, 5419, 5800
+
+Homepage                                      "Wake Up Ready" promises a                Remove the promise and unfeature the
+                                              refreshed morning. The three-capsule      testimonial without rewriting it. Review the
+Page text / Announcement bar                  testimonial also appears here.            announcement bar and "Recovery While You
+scrolling benefits banner  featured                                                     Sleep". Once the verified label is available, link
+customer reviews.                                                                       to it from the existing banner.
+
+0.html · L1999, 4628, 4634, 8474
+
+Hangover pills                                The public article says "The product      Replace "Where Does SereniQ Fit?" with
+                                              page should be the primary                guidance on checking a supplement label and
+Article text / Under "Where Does              commercial destination" and               study evidence. Remove conditional trial
+SereniQ Fit?" before "Choosing                discusses how to position SereniQ.        references, disclose that Geminos sells
+Responsible Recovery Support".                                                          SereniQ and link to the FDA and NIAAA
+                                                                                        sources.
+15.html · L3725, 3726, 3756, 3757
+
+Electrolytes and hydration                    The guide cites independent               Remove the product pitch before the FAQs.
+                                              evidence, then promotes SereniQ as        Keep the opening answer and its source
+Article text and link / Product paragraph     "backed by our clinical trial results"    together. Put urgent safety information before
+immediately before "Frequently Asked          without linking to a report.              promotions and link to the recovery guide.
+Questions". The link goes to the Geminos
+research page.                                                                          Replace the brand instructions with a checklist
+                                                                                        for evaluating product claims. Source the trend
+13.html · L3422, 3423                                                                   or revise the headline, opening and summary
+                                                                                        together. Keep the two related guides linked.
+Next-day recovery trends                      "SereniQ can be presented as" reads
+                                              like an instruction to the writer. The
+Article text and link / Under "Where          article cites trial results and claims a
+Does SereniQ Fit?" before "For further        growing trend without an external
+reading".                                     source.
+
+14.html · L3395, 3396, 3399
+
+The capsule counts above document the conflicting wording. Only the verified product label and qualified review should determine
+customer instructions.
+
+Geminos.store / Proposed changes                                                                            02 / 04
+GEMINOS                                                                            Storefront review / 1 January 2027
+
+02 / SHOPIFY DEVELOPER AND EDITOR
+
+Customer experience and sources
+
+Check the subscription experience before editing shared templates. Then improve sourcing and make it easier for
+readers to report errors.
+
+  PAGE AND SOURCE                           WHAT WE FOUND                          RECOMMENDED CHANGE
+
+Manage subscription                         The subscription and research pages    Test the page signed out and with an
+                                            returned the same heading, body text   authorised customer account. Check the
+Crawled HTML / Compare the browser          and section IDs. A subscription app    assigned template and app block. If the wrong
+title with the main heading in the initial  may change this after loading.         content persists, separate the templates before
+HTML. An app may replace this content                                              editing either page.
+after loading.
+4.html · L20, 4542, 5432                    The emergency symptoms section         Move the warning above routine advice and
+                                            has no direct external source link in  product mentions. Have a qualified reviewer
+Recovery after drinking                     the article body.                      check its wording and link the NIAAA
+                                                                                   emergency resource beside it.
+Article text and link audit / See "When
+Should You Get Medical Help?" and           The article names research and         Link the Gardiner review to PubMed. Verify and
+check the links in the article body.        further reading, but the captured      link the remaining references and the related
+12.html · L3372                             article body contains no external      recovery and hydration guides. Keep sleep
+                                            links.                                 research separate from product claims.
+Alcohol and sleep 
+                                            About says "Crux Pharmaceuticals".     Confirm the legal name and correct the spelling
+Article text and link audit / Near the      Research says "Crux                    across both pages. Check the certificate,
+end, under "Sources and Further             Pharmacueticals". The facility         facility, scope and dates. Remove unsupported
+Reading". The citations appear as plain     certification claim has no supporting  claims and explain the roles of staff and
+text.                                       record linked on the page.             reviewers.
+16.html · L3428, 3434
+                                            The form accepts general enquiries     Add a prompt for the page address and
+About Geminos                               but gives readers no specific          disputed wording. Ask readers to omit private
+                                            instructions for reporting a factual   health details. Assign a corrections owner and
+Page text / See "Quality Assured" and       error.                                 test the inbox.
+the formulation partner credit. Compare
+the spelling on the research page.          Across eight articles, the author      Show verified author names and relevant bios.
+2.html · L4320, 4338, 4954                  named in the page code was absent      Identify reviewers only after actual review. Add
+                                            from the main article text. The blog   a publisher disclosure and short custom
+Contact                                     and homepage also contain long         excerpts, then check the homepage and blog
+                                            article extracts.                      cards.
+Page text / Directly above the contact
+form. The correction prompt is a
+suggestion.
+3.html · L3274
+
+Blog and article template 
+
+Crawled HTML / Blog cards and the
+eight article bodies. The HTML contains
+long excerpts that may be shortened on
+screen.
+8.html · L3165, 3857
+
+The subscription issue is a template check. The captured HTML alone cannot confirm what an authenticated customer sees.
+
+Geminos.store / Proposed changes                                                                                         03 / 04
+GEMINOS                                                                         Storefront review / 1 January 2027
+
+03 / EDITORIAL LEAD AND SEO LEAD
+
+Authorship and search access
+
+Verify the writers of these three articles from original records. Check search access for the two collections separately.
+
+PAGE AND SOURCE                          WHAT WE FOUND                          RECOMMENDED CHANGE
+
+Daily nutrition                          The article code identifies "Dropship  Verify the original writer. Align the Shopify
+                                         Australia" as a person. The main       author, visible byline and structured data.
+Page code · JSON-LD / View page          article has no matching byline.        Obtain qualified review and sources for the
+source  search for "Dropship Australia"                                         nutrition claims.
+ Article  author.name. This is a code
+field, not a visible byline.                                                    Correct the attribution from records. Add
+                                                                                relevant sources and distinguish this guide from
+9.html · L3432                                                                  the daily nutrition article before considering any
+                                                                                consolidation.
+Balanced wellness                        The same "Dropship Australia"
+                                         attribution appears here. No external  Verify the writer and update the page, its code
+Page code · JSON-LD / View page          evidence link was found in the main    and related cards. Support specific health
+source  search for "Dropship Australia"  text.                                  benefits with evidence or remove them.
+ Article  author.name. This is a code
+field, not a visible byline.                                                    Confirm that the collection should be public.
+                                                                                Use Search Console's URL Inspection and live
+10.html · L3424                                                                 test to check access, indexing and the
+                                                                                canonical URL.
+Small habits                             The article also names "Dropship
+                                         Australia" as a person and lacks a     Check product links in a browser and compare
+Page code · JSON-LD / View page          matching byline.                       them with Google's live test. Investigate
+source  search for "Dropship Australia"                                         repeated failures with Shopify before changing
+ Article  author.name. This is a code                                           the URL or indexing settings.
+field, not a visible byline.
+
+11.html · L3433
+
+Frontpage collection                     The audit request returned HTTP
+                                         429, meaning the client was rate
+Crawl response / HTTP response           limited. The page content could not
+header from the collection request. No   be reviewed.
+page text was available.
+
+6.headers · L1
+
+Best sellers collection                  This collection also returned HTTP
+                                         429. That response alone does not
+Crawl response / HTTP response           establish that Google was blocked.
+header from the collection request. No
+page text was available.
+
+7.headers · L1
+
+How to measure the changes
+
+Record publication dates and check the live pages on mobile and desktop. After one week, review indexing and
+selected canonicals in Google Search Console. Compare 28 complete days before and after each release, excluding
+release day. Separate brand searches from other queries.
+
+Scope · 17 storefront URLs checked on 1 January 2027. Fifteen returned HTTP 200 with matching canonicals. The two rate-limited
+collections remain unverified. The review did not include private Shopify settings, study documentation or a new Search Console export.
+
+Reference material
+
+Google search quality guidance FTC health product claims FDA supplement information NIAAA hangovers
+NIAAA emergency guidance Sleep research
+
+Geminos.store / Proposed changes                                                04 / 04
+

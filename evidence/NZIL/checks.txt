@@ -1,0 +1,18 @@
+Pre-launch|SEO lead|Inventory|Join Webflow export, full crawl, GSC, GA4, sitemap and backlink targets. Resolve every unmatched URL with an owner. Check campaign hosts separately.
+Pre-launch|NZIL lead|Destination decisions|Approve recovered paths, 18 proposed moves, Webinars, Details Form, Recruitment Services, Customer Success Stories and partner directory scope.
+Pre-launch|Editor and lawyer|Content sign-off|Record a destination for each important answer, guide, author, credential, source and contact link. Update time-sensitive information. Confirm client consent for case stories.
+Pre-launch|GHL developer|Preview access|Restrict staging access. Check public pages on authenticated preview and deployed domain. Confirm preview URLs never become canonicals, sitemap entries or menu destinations.
+Pre-launch|SEO lead|Rendered metadata|Check title, description, descriptive H1, supporting H2s, HTTPS www self-canonical, robots headers and intended indexability. Review workflow pages separately.
+Pre-launch|Video editor|Accessible video|Test keyboard play, pause, close, focus return, mobile playback, captions, transcript and meaningful visual descriptions. Provide text even on player failure.
+Pre-launch|GHL developer|Video discovery|For eligible watch pages verify rendered player and crawlable stable thumbnail. Test accurate VideoObject only where applicable. Inspect structured data and mobile loading performance.
+Pre-launch|GHL developer|Rewrite internal links|Test all six old and new visa anchors, in-page tabs and mobile menus. Update internal links to final URLs and check the partnership contact destination.
+Pre-launch|Analytics lead|Attribution|Test a consented journey across landing, booking host and confirmation in test mode. Verify page_view, source, referral handling and exactly one intended event per completion. Check both consent states.
+Pre-launch|QA owner|Customer journey|Test phone and email links, form labels, validation, appointment selection, terms, time zone, confirmation and CRM delivery. Use authorised test data.
+Pre-launch|Project lead|Release decision|Archive Webflow content, DNS settings, redirects and analytics configuration. Assign rollback owner. Hold release for unapproved critical routes, broken forms, indexing blocks or missing legal sign-off.
+Launch|GHL developer|Domain and routes|Check TLS, HTTPS and www. Test each old route for direct 301 to final 200 where moved. Unchanged routes return 200. Check loops, query strings, links and genuine 404s.
+Launch|SEO lead|Robots and discovery|Remove staging-only blocks on intended public pages. Test metadata, sitemap and robots. Submit canonical URL sitemap and inspect priority pages in Search Console.
+Launch|QA owner|Smoke test|Repeat mobile and desktop booking, form and event tests. Escalate failures immediately. Restore known working route or previous release if unresolved.
+Day 1|Analytics lead|Measurement|Verify recorded events, traffic sources and hostnames. Compare form records to analytics. Investigate unassigned or self-referral spikes.
+Day 7|SEO lead|Crawl and index|Recrawl entire route set. Review redirect failures, excluded pages, selected canonicals, thumbnails and important query losses. Log remediation and retest.
+Day 28|SEO lead|Outcome|Compare 28 complete days before and after deployment by URL group, combining old and new URLs for moved pages. Split name and service queries. Explain data lag.
+Day 90|Project lead|Follow-up|Review losses, backlink updates, conversion quality and unresolved crawl issues. Maintain permanent redirects for at least a year and preferably longer.

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://geminos.store/collections/frontpage</loc>
+    <lastmod>2026-12-16T12:39:05-05:00</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://geminos.store/collections/best-sellers</loc>
+    <lastmod>2026-12-16T12:39:05-05:00</lastmod>
+    <changefreq>daily</changefreq>
+    <image:image>
+      <image:loc>https://cdn.shopify.com/s/files/1/0732/4722/8103/collections/photo-collage_png.png?v=1760296229</image:loc>
+      <image:title>Best Sellers</image:title>
+    </image:image>
+  </url>
+</urlset>

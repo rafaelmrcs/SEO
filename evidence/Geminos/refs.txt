@@ -1,0 +1,12 @@
+﻿Google Search Central|How trust, accurate authorship and YMYL affect quality evaluation. E-E-A-T is not one ranking factor.|https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+NIAAA • Hangovers|Hydration and electrolyte evidence. Use beside the specific claim. This does not validate SereniQ.|https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers
+NIAAA • Alcohol overdose|Review emergency language and warning signs with a qualified professional.|https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose
+FDA • Supplements|Consumer label and safety information. Verify against the actual product label.|https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements
+FDA • Hangover marketing|US regulatory context for claims about hangovers. This is general guidance, not a finding against Geminos.|https://www.fda.gov/food/hfp-constituent-updates/fda-sends-warning-letters-seven-companies-illegally-selling-hangover-products
+FTC • Health products|Evaluate express and implied health claims, evidence and testimonials before publication.|https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance
+Gardiner et al. • Sleep Medicine Reviews|Systematic review named in the sleep article. Link the actual paper rather than leaving plain text.|https://pubmed.ncbi.nlm.nih.gov/39631226/
+Shopify â€¢ Blog posts|Edit a post, set the author and write an excerpt.|https://help.shopify.com/en/manual/online-store/blogs/writing-blogs/working-with-blog-posts
+Shopify â€¢ Sections and blocks|Locate, hide and preview theme sections.|https://help.shopify.com/en/manual/online-store/themes/theme-structure/sections-and-blocks
+Shopify â€¢ Menus|Edit a menu label and destination.|https://help.shopify.com/en/manual/online-store/menus-and-links/editing-menus
+Shopify â€¢ Theme templates|Check template assignments and create separate layouts.|https://help.shopify.com/en/manual/online-store/themes/theme-structure/templates
+Google â€¢ URL Inspection|Check indexing and test live access.|https://support.google.com/webmasters/answer/9012289

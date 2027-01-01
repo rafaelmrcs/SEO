@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>1123,92|1123,46|1123,29|1123,103</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{background:#e6edef;color:#183344;font:10.7pt/1.45 "Segoe UI",Arial,sans-serif;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}article{width:210mm;min-height:297mm;padding:15mm 16mm 19mm;position:relative;margin:20px auto;background:white;break-after:page}article:last-child{break-after:auto}header,footer{display:flex;justify-content:space-between;align-items:center;font-size:9pt;font-weight:600;color:#486673;border-bottom:1px solid #adc1cb;padding-bottom:10px}header b{letter-spacing:2px;color:#006957}footer{position:absolute;bottom:10mm;left:16mm;right:16mm;border-top:1px solid #adc1cb;border-bottom:none;padding-top:7px}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1;margin:20px 0 12px}h1{font-size:29pt}h2{font-size:18pt}h3{font-size:11pt;margin:16px 0 4px;color:#006957}p{margin:6px 0 11px}aside{background:#e2f4ed;border-left:4px solid #08725d;padding:13px 16px;margin:16px 0}aside.warn{background:#fff0df;border-color:#b56429}table{border-collapse:collapse;width:100%;font-size:10pt}th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid #dce5e7}th{background:#173849;color:white;font-weight:600}td:first-child{font-weight:600}tr:nth-child(odd) td{background:#f4f7f8}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.tiles div{background:#113949;color:white;border-radius:5px;padding:13px;font-size:9.5pt}.tiles b{display:block;font:22pt Georgia,serif;color:#a8ebd6;margin-bottom:4px}small,.note{display:block;font-size:9.4pt;color:#48616f}a{color:#006457}b{font-weight:650}.k{font-size:10pt;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#006957;margin-top:21px}code{font:9pt Consolas,monospace} @media print{article{margin:0}}@media screen and (max-width:800px){article{width:100%;min-height:auto;padding:18px;overflow:auto}footer{position:static;margin-top:30px}.tiles{grid-template-columns:1fr 1fr}h1{font-size:23pt}}
+</style>
+</head><body><article><header><b>NZIL &nbsp; / &nbsp; SEARCH</b><span>Migration review &nbsp; · &nbsp; 31 December 2026</span></header>
+<div class="k">01 &nbsp; Project overview</div><h1>SEO migration &amp;<br>content preservation</h1>
+<p>New Zealand Immigration Law is moving from Webflow to GoHighLevel (GHL). The new design leads with video. Visitors should still be able to find the right visa, assess the team’s experience and book a consultation without playing a video.</p>
+<aside><b>Recommendation &nbsp;·&nbsp; Hold launch approval.</b> First confirm the missing destinations, review critical written content and test the booking journey through to analytics. Design completion alone cannot establish readiness.</aside>
+<h2>02 &nbsp; Migration status</h2>
+<table><tbody><tr><th>Measure</th><th>Reported</th><th>Evidence available for review</th></tr>
+<tr><td>Page records</td><td>89</td><td>89 rows in the saved migration tracker.</td></tr>
+<tr><td>Design completed</td><td>88</td><td>87 flags in the saved copy. Confirmation and Details Form are unchecked. A confirmation file exists.</td></tr>
+<tr><td>SEO configured</td><td>88</td><td>0 marked “SEO migrated” locally. Draft metadata matched 67 records. Confirm status definitions and the latest sheet.</td></tr>
+<tr><td>URL changes</td><td>18</td><td>All 18 match the separate story redirect list. Deployment remains unverified.</td></tr>
+<tr><td>Missing old URLs</td><td>5</td><td>Five existing paths recovered from Webflow. Confirm retention before updating the master.</td></tr>
+<tr><td>Content audits pending</td><td>89</td><td>86 local GHL files matched. All 89 need editorial sign-off.</td></tr></tbody></table>
+<h2>What to decide first</h2>
+<p><b>Webinars and Consultation Details Form</b> have no matched preview. Confirm the final destinations and test entry from existing links. <b>Recruitment Services</b> currently redirects to the homepage. Decide whether a relevant replacement exists.</p>
+<p>The Customer Success Stories preview has no matching page ID. Confirm whether to add this hub and the local Our Partners directory to the inventory.</p>
+<footer><span>NZIL &nbsp; / &nbsp; Webflow → GoHighLevel</span><span>01 &nbsp; / &nbsp; 04</span></footer></article>
+<article><header><b>NZIL &nbsp; / &nbsp; SEARCH</b><span>Evidence and measurement</span></header>
+<div class="k">03 &nbsp; Data collected</div><h1>What the baseline covers</h1>
+<table><tbody><tr><th>Source</th><th>Coverage and limits</th></tr>
+<tr><td>Screaming Frog</td><td>Reported totals available. Obtain the row-level export to check exclusions, status, links, canonicals and indexability.</td></tr>
+<tr><td>Search Console</td><td>91 daily rows, 131 URL rows and 1,000 exported queries. Daily totals verified. URL and query reports use different groupings.</td></tr>
+<tr><td>Google Analytics 4</td><td>226 landing paths per segment. Verified all-user and organic totals. Confirm hostnames before treating paths as migration routes.</td></tr>
+<tr><td>Migration files</td><td>Saved tracker, GHL source files and 87 preview links. The homepage preview returned an access challenge. Rendered staging QA remains open.</td></tr>
+<tr><td>Backlinks</td><td>Pending. Reconcile externally linked URLs before retiring any path.</td></tr></tbody></table>
+<h2>04 &nbsp; Existing SEO baseline</h2>
+<p class="note">30 September–29 December 2026 inclusive &nbsp; · &nbsp; 91 days</p>
+<div class="tiles"><div><b>1,379</b>Google Search clicks</div><div><b>584,642</b>Search impressions</div><div><b>0.24%</b>Search click-through rate</div><div><b>34,796</b>All sessions</div><div><b>2,876</b>Organic sessions</div><div><b>8.27%</b>Organic share</div></div>
+<p><b>Reported technical baseline</b> &nbsp; 119 HTML URLs discovered, 105 indexable, 118 returning HTTP 200 and 1,086 average words per indexable page. The 88 sitemap URLs and 89 tracker records cover different sets of pages.</p>
+<aside class="warn"><b>Check attribution before launch.</b> GA4 recorded 152 key events across all users and zero in the organic segment. Of the 152 events, 22 were assigned to an unspecified landing page. This does not establish that organic search generated no enquiries.</aside>
+<p>Follow a consented test booking from the landing page through the scheduling host and confirmation. Check session source, referral handling and duplicate events. Compare completed bookings with CRM records.</p>
+<footer><span>Source totals verified against GSC and GA4 exports</span><span>02 &nbsp; / &nbsp; 04</span></footer></article>
+<article><header><b>NZIL &nbsp; / &nbsp; SEARCH</b><span>Editorial review</span></header>
+<div class="k">05 &nbsp; Identified migration risks</div><h1>Protect the pages visitors use</h1>
+<p>Start with the 23 critical records. The next 60 are high priority, with six standard reviews. These working priorities reflect search visibility, organic visits, conversion routes, content sensitivity and missing destinations.</p>
+<table><tbody><tr><th>Page</th><th>Clicks</th><th>Organic<br>sessions</th><th>What to check in the new design</th></tr>
+<tr><td>Homepage</td><td>286</td><td>703</td><td>Firm name, credentials, service pathways, FAQs and consultation links.</td></tr>
+<tr><td>Introductory Call</td><td>0</td><td>682</td><td>Check hostname and referral scope. Complete the calendar and confirmation flow.</td></tr>
+<tr><td>General Visitor Visa</td><td>139</td><td>175</td><td>Application steps, supporting evidence, common questions and links to current guidance.</td></tr>
+<tr><td>Aaron Martin</td><td>135</td><td>160</td><td>Role, credentials, experience and a direct route to book with the right person.</td></tr>
+<tr><td>Proof of Relationship</td><td>91</td><td>144</td><td>Examples of evidence, timelines, periods apart and routes to related advice.</td></tr>
+<tr><td>Visas directory</td><td>85</td><td>33</td><td>Keep the subject explicit in the H1. Test every category link and mobile menu.</td></tr></tbody></table>
+<small>Clicks use exact www URLs. GA4 uses landing paths across the exported property. The non-www homepage had an additional 92 GSC clicks. These measures should be interpreted separately.</small>
+<h2>06 &nbsp; Content and video strategy</h2>
+<p>In 66 of 86 comparisons, local GHL text was less than half the estimated Webflow text. Templates and dynamic content differ. Use this as a prompt to check topic coverage, never as a word-count target.</p>
+<aside><b>Example &nbsp;·&nbsp; General Visitor Visa.</b> The old page includes questions about study, work, extensions and length of stay. The local draft focuses on travel plans and supporting evidence. Locate each answer on the rendered page or add a reviewed written answer and source beside the video.</aside>
+<p>Give each guide a plain-language summary, descriptive heading, readable steps and a next action. Preserve named reviewers, professional credentials and review dates. A qualified NZIL reviewer should verify current immigration claims before release.</p>
+<p>For the 51 files with video markers, check captions, keyboard controls, poster images and transcripts. No literal transcript reference was found in those files. Verify player settings separately. Use accurate structured data where eligible.</p>
+<footer><span>Review the Content review, Questions and Video checks tabs</span><span>03 &nbsp; / &nbsp; 04</span></footer></article>
+<article><header><b>NZIL &nbsp; / &nbsp; SEARCH</b><span>Release and monitoring</span></header>
+<div class="k">07 &nbsp; Next steps</div><h1>Release plan and ownership</h1>
+<h3>1 &nbsp; SEO lead and NZIL owner &nbsp; / &nbsp; Reconcile the inventory</h3>
+<p>Confirm the five recovered paths below. Review the additional GSC and GA4 rows for older hostnames, parameters, campaign pages and booking routes. Obtain the full crawl and backlink destinations before approving removals.</p>
+<table><tbody><tr><th>Tracker ID</th><th>Existing path to retain if approved</th></tr>
+<tr><td>TEAM-004</td><td>/team/elsa-bi</td></tr><tr><td>TEAM-005</td><td>/team/gayatri-kansara</td></tr><tr><td>TEAM-006</td><td>/team/sanchi-atwal</td></tr><tr><td>VIS-003</td><td>/visas/post-study-work-visa</td></tr><tr><td>VIS-012</td><td>/visas/entrepreneur-visas</td></tr></tbody></table>
+<h3>2 &nbsp; GHL developer &nbsp; / &nbsp; Preserve URLs and navigation</h3>
+<p>Keep paths where possible. For the 18 proposed redirects, confirm each move from <code>/resources-case-studies/</code> to <code>/customer-success-stories/</code>. Implement approved changes as direct 301 redirects to matching 200 pages. Update internal links and maintain redirects for at least a year.</p>
+<p>All six visa fragment IDs changed locally. For example, <code>#visitor-visas</code> becomes <code>#nzil-category-visitor</code>. Preserve old fragments with working aliases and test bookmarked links. A server redirect alone cannot select a section from a fragment.</p>
+<h3>3 &nbsp; QA and analytics leads &nbsp; / &nbsp; Release checks</h3>
+<p>Confirm content approval, contact forms, accessibility, mobile navigation, canonical URLs, indexing rules and analytics. Archive the current site and prepare rollback. At launch, crawl old and new URLs, remove unintended public indexing blocks and submit the production sitemap.</p>
+<h3>4 &nbsp; SEO lead &nbsp; / &nbsp; Monitor and respond</h3>
+<p>Check forms and tracking on day 1. Inspect index coverage and redirect errors on day 7. On day 28 compare equal, complete pre- and post-launch windows, combining old and new URLs for each move. Separate brand and lawyer searches from service terms. Reassess unresolved losses on day 90.</p>
+<small>Rankings can fluctuate during migration. Document defects, owners and retest dates. Guidance from <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes">Google on site moves</a>, <a href="https://developers.google.com/search/docs/appearance/video">Google on video SEO</a> and <a href="https://www.w3.org/WAI/media/av/">W3C on media accessibility</a>.</small>
+<footer><span>Approval remains pending &nbsp; · &nbsp; No redirects deployed</span><span>04 &nbsp; / &nbsp; 04</span></footer></article><script>document.title=Array.from(document.querySelectorAll("article")).map(a=>[a.offsetHeight,Math.round(a.lastElementChild.getBoundingClientRect().top-a.lastElementChild.previousElementSibling.getBoundingClientRect().bottom)]).join("|")</script>
+
+</body></html>

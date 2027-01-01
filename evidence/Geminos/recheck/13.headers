@@ -1,0 +1,37 @@
+HTTP/1.1 200 OK
+Date: Fri, 01 Jan 2027 09:53:48 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+link: <https://cdn.shopify.com>; rel="preconnect", <https://cdn.shopify.com>; rel="preconnect"; crossorigin, <https://storefront-agent-server.shopify.ai>; rel="preconnect", <//geminos.store/cdn/shop/t/7/assets/theme.css?v=20794272232861930411786936186>; as="style"; rel="preload", <//geminos.store/cdn/shop/t/7/assets/toc.css?v=25563967807892957461786936186>; as="style"; rel="preload", <https://geminos.store/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css>; as="style"; rel="preload"; crossorigin, </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+X-Permitted-Cross-Domain-Policies: none
+etag: W/"sfr:computation:v2:118d2fa7c2c83ddf8d251a69d3fa697365b5340183e188f84ad01cc44fb5f67d:c5501a5e1eaaec02f5be43de62c4161d"
+X-XSS-Protection: 1; mode=block
+Set-Cookie: _shopify_essential=:AaLQq3iDAAEAB95pE8_ZxhfnCZz7JxoqU1LpHEjGzpOmTPzrICWkos9ej_NkRUWJAq6I4JIwlqNmD62cub-bXEeUNRI:; Max-Age=31536000; Path=/; HttpOnly; Secure; Priority=High; SameSite=Lax
+Set-Cookie: _shopify_analytics=:AaLQq3ieAAEA_7i60KFOm-cIMoqAF5XNFX0DBjnXUm1Z_Gi_3AuJknmUZZa_m2Wklk4mvHvwclJeb779UhIkwzIfXGA:; Max-Age=31536000; Path=/; HttpOnly; Secure; Priority=High; SameSite=Lax
+Set-Cookie: _shopify_marketing=:AaLQq3ieAAEAt1QjpegE3gIQtYM8kZ3-yBxKCaluWK02P23HaqbJKOXrc88xk1EKqweMiBrpVzoU7UlCU-whvOTslbU:; Max-Age=31536000; Path=/; HttpOnly; Secure; Priority=High; SameSite=Lax
+Set-Cookie: localization=US; path=/; expires=Sat, 01 Jan 2028 09:53:48 GMT; SameSite=Lax
+Set-Cookie: cart_currency=USD; path=/; expires=Fri, 15 Jan 2027 09:53:48 GMT; SameSite=Lax
+Set-Cookie: _shopify_cmp=3.AMPS_PH11_f_f_Ch9e5rl3SEm81VzbzB02nA%23d6e1f3c8-752a-41ac-a4b4-03bb1b9e3759-1798797228; domain=geminos.store; path=/; expires=Sat, 01 Jan 2028 15:53:48 GMT; secure; SameSite=Lax
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 1290
+shopify-complexity-score-v2: 129
+content-language: en-US
+powered-by: Shopify
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+Cache-Control: private, max-age=0, must-revalidate
+X-Download-Options: noopen
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IZ013UIx29E9Me12YNNA8M2iHl4oH5TaEX%2BbsnSg4K3t6htgDA89yI4mYm1bz7UyzD8sR7hrCWhK73rEa17yd7xDxMyA2JzVbEYpb3mk5tQsEMCUeJIR%2FybZUqnZnuE%3D"}]}
+cdn-cache-control: no-cache, no-store
+vary: Accept, Accept-Encoding
+server-timing: processing;dur=130, db;dur=36, render;dur=27, asn;desc="9299", edge;desc="SIN", country;desc="PH", theme;desc="159998148807", pageType;desc="article", servedBy;desc="2d97", requestID;desc="d6e1f3c8-752a-41ac-a4b4-03bb1b9e3759-1798797228", _y;desc="b9214c2b-fae5-43b8-a873-fbcb88a83405", _s;desc="2cfdbfa7-fc55-479a-9b76-222632d0b96b", _cmp;desc="3.AMPS_PH11_f_f_Ch9e5rl3SEm81VzbzB02nA", _ye;desc="1830354828", _se;desc="1798799028", compressionLevel;desc="5", compressionTime;dur=10.911
+x-request-id: d6e1f3c8-752a-41ac-a4b4-03bb1b9e3759-1798797228
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+x-dc: gcp-asia-southeast1,gcp-asia-southeast1,gcp-asia-southeast1
+Server: cloudflare
+CF-RAY: a730a393dedefd3c-SIN
+

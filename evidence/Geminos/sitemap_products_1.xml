@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://geminos.store/</loc>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://geminos.store/products/sereniq</loc>
+    <lastmod>2026-12-31T22:22:42-05:00</lastmod>
+    <changefreq>daily</changefreq>
+    <image:image>
+      <image:loc>https://cdn.shopify.com/s/files/1/0732/4722/8103/files/Water_Drop_Icon_866b624f-6d16-49c4-a180-ac97d9d3c7a9.png?v=1776316648</image:loc>
+      <image:title>SereniQ supplement capsules</image:title>
+      <image:caption>Geminos SereniQ capsules bottle on a white background</image:caption>
+    </image:image>
+  </url>
+</urlset>

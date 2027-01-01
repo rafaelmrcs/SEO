@@ -1,0 +1,407 @@
+{
+ "copy": [
+  [
+   "88",
+   "SereniQ capsules",
+   "SereniQ Supplement Capsules and Ingredients | Geminos",
+   "SereniQ supplement capsules",
+   "Explore the SereniQ formula, review the ingredients and directions, and compare pack sizes before you order.",
+   "Replace the refreshed-morning benefit with “What’s in each capsule”. Link to the verified label and ingredient guide."
+  ],
+  [
+   "89",
+   "SereniQ research",
+   "SereniQ Ingredients and Research | Geminos",
+   "What we know about the SereniQ formula",
+   "Explore the ingredients in SereniQ and learn how research on individual nutrients differs from studies of the finished formula.",
+   "Rename the navigation item Ingredients & Research. Keep the path. Use the evidence checklist before presenting trial findings."
+  ],
+  [
+   "95",
+   "Geminos SereniQ",
+   "Geminos | Meet SereniQ Supplement Capsules",
+   "Meet SereniQ by Geminos",
+   "Get to know SereniQ, a capsule supplement with vitamins, minerals and amino acids. Browse the formula, pack sizes and frequently asked questions.",
+   "Move the campaign line out of the H1. Replace morning outcome language with “Explore the formula” linking to /products/sereniq."
+  ],
+  [
+   "90",
+   "alcohol and electrolytes",
+   "Does Alcohol Deplete Electrolytes? | Geminos",
+   "Does alcohol deplete electrolytes?",
+   "Read about fluid loss after drinking, what research says about electrolytes and hangovers, and how to assess supplement claims.",
+   "Keep existing title, NIAAA link and recovery article link. Label product link “See the SereniQ ingredients” separately from sources."
+  ],
+  [
+   "94",
+   "recovery after drinking",
+   "Recovery After Drinking and When to Seek Help | Geminos",
+   "How to support recovery after drinking",
+   "Explore common questions about rest, food and hydration after drinking, with links to further reading and guidance on when to seek help.",
+   "Keep existing hydration link. Add a reviewed source beside the medical warning and record the real reviewer and date."
+  ],
+  [
+   "91",
+   "shop dog kibble Australia",
+   "Shop Australian Dog Kibble | Fetched Co.",
+   "Choose your dog’s kibble box",
+   "Compare a one-off box of kangaroo and lamb kibble with regular deliveries. Explore pack sizes and choose how you’d like to order.",
+   "Make promotional H1s H2s. Replace /products/one-off-box with /products/fetched-co-one-off-box to skip a redirect."
+  ],
+  [
+   "93",
+   "one-off dog food box",
+   "Kangaroo & Lamb Kibble 7.82 kg – One-Off | Fetched Co.",
+   "Kangaroo & lamb kibble – 7.82 kg one-off box",
+   "Try 46 pre-portioned PawPacks of Australian-made kangaroo and lamb kibble in a 7.82 kg box. Order once without starting a subscription.",
+   "Keep one-off selection and price visible above Add to cart. Link “Prefer regular deliveries?” to the subscription product."
+  ],
+  [
+   "92",
+   "dog food subscription Australia",
+   "Dog Food Subscription Australia | Fetched Co.",
+   "Dog food delivery on your schedule",
+   "Use the feeding calculator to plan regular deliveries of pre-portioned kangaroo and lamb dog food. Compare a subscription with a one-off order.",
+   "Keep calculator anchor and one-off link. Check mobile selection persists through cart."
+  ],
+  [
+   "96",
+   "Australian dog kibble",
+   "Pre-Portioned Australian Dog Kibble | Fetched Co.",
+   "Premium Australian dog kibble, delivered to your door",
+   "Explore Australian-made kangaroo and lamb kibble in pre-portioned PawPacks. Order a single box or plan regular deliveries for your dog.",
+   "Keep H1 wording. Remove duplicate brand suffix in theme or title field, then check final HTML across products."
+  ],
+  [
+   "https://fetchedco.com.au/products/fetched-co-box-subscription",
+   "kibble subscription box",
+   "Kangaroo & Lamb Kibble Subscription | Fetched Co.",
+   "Kangaroo & lamb kibble – 7.82 kg subscription box",
+   "Get pre-portioned kangaroo and lamb kibble delivered regularly. Review the 7.82 kg box, delivery options and recurring price before subscribing.",
+   "Show renewal details next to purchase. Replace generic Image alt only after checking the photo. Keep decorative images empty."
+  ],
+  [
+   "https://storyworldcommerce.com/seo",
+   "SEO services",
+   "SEO Services for Growing Brands | StoryWorld Commerce",
+   "SEO services for growing brands",
+   "Explore keyword research, on-page improvements, technical SEO and content planning. Tell StoryWorld Commerce what you want customers to find.",
+   "Opening copy → We map the searches your customers make to the pages that should answer them. Then we prioritise fixes to content, internal links and technical issues."
+  ],
+  [
+   "https://storyworldcommerce.com/our-worlds",
+   "AI video series examples",
+   "AI Video Series and Brand Projects | StoryWorld Commerce",
+   "AI video series for brands",
+   "Watch brand video examples across ecommerce, immigration law and wellness. Explore how a recurring story can connect products and audiences.",
+   "Keep portfolio intent. Add an intro above examples and a link to /seo labelled “Help customers find your videos in search”. Check for a separate service URL before creating one."
+  ],
+  [
+   "https://storyworldcommerce.com/",
+   "AI video and digital marketing",
+   "AI Video and Digital Marketing | StoryWorld Commerce",
+   "AI video series and digital marketing for brands",
+   "Explore StoryWorld Commerce projects and services, from episodic brand videos to performance marketing, social media management and SEO.",
+   "Change AI Video CTA to “Watch AI video projects” for /our-worlds. Add “Explore SEO services” in the distribution section."
+  ],
+  [
+   "https://darrylmontgomery.com/",
+   "Darryl Montgomery business coach",
+   "Darryl Montgomery | Business Coach for Owners",
+   "Business coaching for owners planning their next move",
+   "Meet Darryl Montgomery and explore coaching for business growth, acquisitions and preparing for sale. Book a 15-minute introductory call.",
+   "Replace unavailable video with a verified embed or a static poster and “Explore the videos”. Keep /coaching and /appointment above the fold."
+  ],
+  [
+   "https://darrylmontgomery.com/coaching",
+   "business growth coaching",
+   "Business Growth and Exit Coaching | Darryl Montgomery",
+   "Business coaching for growth, acquisitions and exit planning",
+   "Work through a growth decision, assess an acquisition or prepare your business for sale. Explore coaching with Darryl and book a 15-minute call.",
+   "Add “What decision are you facing?” followed by three links to matching sections. End each with /appointment."
+  ],
+  [
+   "https://www.dropship.net.au/",
+   "dropshipping Australia",
+   "Dropshipping in Australia | Dropship Australia",
+   "Start a dropshipping business in Australia",
+   "Learn how the Australian dropshipping model works, explore supplier options and compare pre-built Shopify stores with a custom build.",
+   "Candidate only. Link “Compare pre-built Shopify stores” to /pre-built-stores/ from the overview."
+  ],
+  [
+   "https://www.dropship.net.au/pre-built-stores/",
+   "pre-built Shopify stores Australia",
+   "Pre-Built Shopify Stores Australia | Dropship Australia",
+   "Pre-built Shopify stores for Australian businesses",
+   "Browse Shopify stores by niche, compare available packages and see what’s included in a custom build or a store with marketing support.",
+   "Candidate only. Replace instant sales language. Add a comparison with verified fees, handover timing, support and exclusions."
+  ],
+  [
+   "https://www.dropship.net.au/best-dropshipping-suppliers-australia/",
+   "Australian dropshipping suppliers",
+   "15 Dropshipping Suppliers in Australia | Dropship Australia",
+   "Compare 15 dropshipping suppliers in Australia",
+   "Compare Australian dropshipping suppliers by category and narrow your shortlist before choosing products for your online store.",
+   "Candidate only. Replace the “premium market positioning” anchor with “compare pre-built Shopify stores”. Verify the list count before publishing."
+  ]
+ ],
+ "plan": [
+  [
+   "1",
+   "All sites",
+   "4",
+   "Access needed",
+   "Export GSC Web pages and queries, GA4 organic landing pages, hostnames and key events. Use 4–31 Dec vs 6 Nov–3 Dec once final.",
+   "Export dates, property IDs, filters and reporting time zones. Repeat weekly using complete data."
+  ],
+  [
+   "1",
+   "Dropship AU",
+   "6",
+   "Domain pending",
+   "Confirm hostname, AU container and property IDs. Run Tracking tests before editing tags.",
+   "DNS result and three public source checks recorded. Attach DebugView and reporting evidence."
+  ],
+  [
+   "1",
+   "Geminos",
+   "7",
+   "Evidence needed",
+   "Review trial, ingredient and outcome claims using Claims tab. Obtain signed study report and current label.",
+   "Claim list and proposed dispositions ready. Record reviewer and approval."
+  ],
+  [
+   "1",
+   "StoryWorld",
+   "3",
+   "Access needed",
+   "Split losses by page, query, country, device and brand. Compare impressions, position and CTR separately.",
+   "Save affected query-page pairs. Check GSC URL Inspection and canonical before changing titles."
+  ],
+  [
+   "2",
+   "Geminos",
+   "8",
+   "Draft ready",
+   "Apply approved copy and links. Keep research and commercial links separate. Inspect product and article URLs.",
+   "Save published HTML, label comparison and GSC selected canonical."
+  ],
+  [
+   "2",
+   "StoryWorld",
+   "9",
+   "Draft ready",
+   "Apply copy, clarify AI portfolio destination and revise /qualification to offer SEO enquiries. Current intro asks about a TV series.",
+   "Check /seo → /qualification on mobile and desktop. Confirm SEO leads can progress. Save screenshots."
+  ],
+  [
+   "2",
+   "All sites",
+   "3",
+   "Access needed",
+   "Update weekly metrics. Compare 7 days with preceding 7 days on the same filters.",
+   "Annotate deploy dates and tracking gaps."
+  ],
+  [
+   "3",
+   "NZIL",
+   "12",
+   "Inventory ready",
+   "Reconcile 88 URLs with GSC, analytics, backlinks and GHL routes. Complete Migration and Launch checks.",
+   "Approved route list and staging crawl. Keep provisional paths until owner signs off."
+  ],
+  [
+   "3",
+   "Fetched Co",
+   "6",
+   "Draft ready",
+   "Confirm GSC priority, edit product titles, fix shop redirect and check image alternatives. Test subscription and one-off cart separately.",
+   "Compare organic mobile vs desktop engagement, landing mix, view_item and add_to_cart by product. Check consent and tagging changes first."
+  ],
+  [
+   "3",
+   "All sites",
+   "2",
+   "Access needed",
+   "Repeat weekly GSC and GA4 review. Check new landing pages and hostname leaks.",
+   "Attach filtered exports and any anomalies."
+  ],
+  [
+   "4",
+   "Darryl",
+   "6",
+   "Draft ready",
+   "Repair video. Contact and appointment pages opened. Check booking widget loads slots, contact validation, lead delivery and thank-you events in test mode.",
+   "No forms submitted. Test mobile and desktop. Filter GSC for Darryl Montgomery and name variants."
+  ],
+  [
+   "4",
+   "All sites",
+   "6",
+   "Pending",
+   "Retest published URLs, internal links, canonical, robots and structured data. Inspect priority URLs in GSC.",
+   "Log final URL, status, date and screenshot per edit."
+  ],
+  [
+   "4",
+   "All sites",
+   "8",
+   "Access needed",
+   "Repeat weekly review and report January results. Separate shipped, blocked and pending 28-day checks.",
+   "Compare Jan 1–31 with Dec 1–31 when complete. Disclose partial periods and unverified attribution."
+  ]
+ ],
+ "qa": [
+  [
+   "Dropship AU",
+   "Domain",
+   "Google DNS A and NS returned NXDOMAIN for dropshipau.net. Candidate www.dropship.net.au matches all three page topics.",
+   "Confirm the production URL and approved GTM, GA4, Ads and Meta IDs with owner. Keep properties separate."
+  ],
+  [
+   "Dropship AU",
+   "Tag Assistant",
+   "GTM-TDQW2XBV in all three candidate HTML files. No proof of correct destination.",
+   "Preview all three paths with consent states. Check one intended container, no duplicate GA4 configuration and correct destination. Record version before any correction."
+  ],
+  [
+   "Dropship AU",
+   "GA4",
+   "Brief reports page_view fixed. Evidence unavailable.",
+   "Use DebugView on a fresh session. Verify one page_view per normal navigation with correct page_location, referrer and measurement ID. Check ordinary non-debug visits separately after processing."
+  ],
+  [
+   "Dropship AU",
+   "Looker Studio",
+   "No report access.",
+   "Match property, dates and time zone. Break down views by hostname. Compare GA4 and Looker totals, excluding test hosts consistently."
+  ],
+  [
+   "Dropship AU",
+   "Google Ads and Meta",
+   "No conversion evidence.",
+   "Use test mode. Verify intended conversion ID and label, Meta pixel and event, consent, value and AUD where applicable. Confirm deduplication and no repeat on reload."
+  ],
+  [
+   "NZIL",
+   "Inventory",
+   "88 sitemap URLs returned final 200. All have title, description and matching canonical after normalising trailing slashes.",
+   "Add URLs from GSC, analytics, backlinks and historical redirects. Check inlinks outside navigation. Mark each keep, merge or retire."
+  ],
+  [
+   "NZIL",
+   "Booking flow",
+   "Details form lacks an H1. Confirmation appears in sitemap.",
+   "If public, add “Enter your consultation details”. Review noindex and sitemap exclusion for private workflow pages. Verify form and confirmation access independently."
+  ],
+  [
+   "NZIL",
+   "Staging",
+   "GHL paths and staging URL unavailable.",
+   "Restrict staging access. Confirm no staging URLs in production links or canonicals. Compare H1, H2, copy, structured data and media. Save rollback snapshot."
+  ],
+  [
+   "NZIL",
+   "Launch",
+   "Proposed paths preserve existing URLs.",
+   "For changed URLs set a direct 301 to the closest equivalent 200. Avoid chains and blanket homepage redirects. Update links, canonical, sitemap and preferred www host."
+  ],
+  [
+   "NZIL",
+   "After launch",
+   "Pending deployment.",
+   "Remove staging restrictions from public pages. Crawl old and new URLs, verify robots, status, canonicals and conversion events. Submit sitemap in GSC. Check errors and traffic on days 1, 7 and 28."
+  ],
+  [
+   "Fetched Co",
+   "Product discovery",
+   "Shop links to a redirect. Subscription product and one-off box both use duplicate brand suffixes. Generic Image alt observed.",
+   "Inspect each photo. For the matching image use “Kangaroo and lamb kibble bag beside a bowl of kibble”. Leave decorative alt empty. Check /collections/all and product discovery from shop."
+  ],
+  [
+   "StoryWorld",
+   "Service discovery",
+   "AI Video Series opens /our-worlds. SEO strategy CTA opens /qualification with a TV-series prompt.",
+   "Add “Which service are you interested in?” with SEO, AI video, paid media and social options. Check qualification routing before publishing."
+  ],
+  [
+   "Darryl",
+   "Video and lead path",
+   "Homepage text reports unavailable video. /contact and /appointment opened. Appointment links to LeadConnector.",
+   "Check player permissions and playback signed out. Provide accessible fallback. Verify a selectable slot and test contact delivery with owner approval."
+  ]
+ ],
+ "claims": [
+  [
+   "95",
+   "Better mornings campaign and recovery claims",
+   "Outcome may be read as a promise. No finished-product evidence supplied.",
+   "Use the neutral product introduction. Remove implied guarantees across hero, badges, testimonials and FAQ pending review."
+  ],
+  [
+   "88",
+   "Waking refreshed and reliable recovery",
+   "Customer reviews and ingredient references cannot establish typical finished-product effects.",
+   "Use verified composition, pack size and directions from current label. Keep testimonials separate from efficacy evidence."
+  ],
+  [
+   "89",
+   "Trial metadata promises status and methods. Page shows blood ethanol graphs and controlled observations.",
+   "No linked full report or registry located in page anchors. No sample size or placebo text identified. Outcome cannot be verified.",
+   "Request protocol, registration if applicable, sample size, comparator, formulation, dose, endpoints, timing, results, uncertainty, funding, ethics and limitations. Hold graphs and effect claims until reviewed."
+  ],
+  [
+   "90",
+   "Hydration and electrolyte claims",
+   "Existing NIAAA citation supports the caution about electrolyte products. It does not establish SereniQ efficacy.",
+   "Retain citation beside claim. Source → https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers"
+  ],
+  [
+   "94",
+   "Recovery guidance and warning signs",
+   "Internal product and hydration links already present. No external clinical source found in extracted anchors.",
+   "Add a relevant authoritative source beside warning signs. Obtain qualified review before editing medical guidance. Use a verified byline, credentials, review date and corrections contact."
+  ]
+ ],
+ "before": [
+  [
+   "Grain-Free Dry Dog Food Subscription | Fetched Co – Fetched Co.",
+   "Fetched Co Grain-Free Kangaroo & Lamb Dry Dog Food – Subscription Box – 7.82kg",
+   "Subscribe to Fetched Co's Australian-made kangaroo and lamb dog kibble. Enjoy grain-free dry dog food in convenient pre-portioned PawPacks."
+  ],
+  [
+   "SEO Services & Search Visibility | Story World Commerce",
+   "Be Found. Grow Your Sales."
+  ],
+  [
+   "Our Worlds & Creative Projects | Story World Commerce",
+   "Check rendered H1"
+  ],
+  [
+   "StoryWorld Commerce | AI Video & Digital Marketing",
+   "Stories Build [image]"
+  ],
+  [
+   "Darryl Montgomery | Business Coach & Entrepreneur",
+   "Grow with clarity."
+  ],
+  [
+   "Business Coaching & Growth Strategy | Darryl Montgomery",
+   "Business decisions deserve perspective."
+  ],
+  [
+   "Dropship Australia | Pre-Built Shopify Stores",
+   "WE BUILD SUCCESSFUL DROPSHIPPING BRANDS",
+   "Start dropshipping in Australia with pre-built Shopify stores, winning products, and local suppliers. Launch your online business and start selling sooner."
+  ],
+  [
+   "Pre-Built Shopify Stores | Dropship Australia",
+   "Pre-built Stores",
+   "Dropship Australia provides turnkey solutions for your dream business. Our Shopify stores are optimised for instant sales and revenue generation."
+  ],
+  [
+   "15 Best Dropshipping Suppliers in Australia (Categorized)",
+   "15 Best Dropshipping Suppliers in Australia (Categorized)"
+  ]
+ ]
+}

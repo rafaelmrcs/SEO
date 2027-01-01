@@ -1,0 +1,34 @@
+INF-001|Redirect|Retain Akshay and Keertana’s names and how the application was organised. Test the story video and hub return link.
+INF-002|Redirect|Keep Doug’s residence journey and early advice in the opening lines. Check the video and new destination match.
+INF-003|Redirect|The new title focuses on the architect. Keep the medical waiver subject in the search description so the case can be found by issue.
+INF-005|Redirect|Protect the character waiver wording and Wānaka story. Prioritise this redirect because the old URL earned 21 clicks. Link relevant existing wording to the enquiry route.
+INF-006|Redirect|Keep Chris and the accredited employer visa explicit. This recording also appears on the visa page. Check the service link and preserve the case-specific title.
+INF-010|Redirect|Keep Derek’s permanent residence context and verify the video, outcome and new URL.
+INF-011|Redirect|Keep Zealandia’s employer perspective. Link the existing accreditation wording to the employer service page.
+INF-016|Redirect|Keep Erik’s move and partnership background identifiable in the title or description. Test the hub link.
+INF-017|Redirect|Retain the visitor refusal context and Aaron Martin profile link. Confirm the new URL resolves to Sharon’s story.
+INF-019|Redirect|Preserve Edward’s UK and partnership context. Link to the partner of a New Zealander page where relevant.
+INF-022|Redirect|Keep the family reunification issue visible and verify the account and consent for named family members.
+INF-024|Redirect|Check the entire long old slug through to Shamit’s new page. Verify the recording and story title agree.
+INF-026|Redirect|Keep the business travel and longer stay issue identifiable in metadata. Test the exact new slug.
+INF-027|Redirect|Keep the relationship breakdown topic in the opening copy. Review personal details and consent before release.
+INF-028|Redirect|Retain the deportation issue and individual context. Confirm consent and avoid treating the outcome as typical.
+INF-029|Redirect|Keep the father and child context without exposing more identifying details. Test the direct redirect.
+INF-030|Redirect|Keep the transition from student to partnership residence explicit. Link to the relationship evidence guide if appropriate.
+INF-031|Redirect|Distinguish Sofia’s case from the evidence guide. Link the existing timeline wording to the guide and replace any obsolete contact anchor.
+TEAM-001|Protect|Keep Aaron Martin’s exact name, principal lawyer role and verified credentials. Check the introductory call link and direct contact details. Preserve the current URL.
+TEAM-002|Keep|Retain Ganesh Kambli’s immigration lawyer role and qualifications. Test the existing personal booking or contact link.
+TEAM-003|Keep|Keep Simona Buono’s role and verified qualifications. Verify the video and contact details point to Simona.
+TEAM-004|Keep|Keep Elsa Bi’s adviser title and check credentials. Preserve the recovered /team/elsa-bi path.
+TEAM-005|Keep|Keep Gayatri Kansara’s consultant role accurate and verify direct contact details. Preserve the recovered path.
+TEAM-006|Keep|Confirm Sanchi Atwal’s current role and jurisdiction of qualifications. Keep the recovered URL and named article credits.
+TEAM-007|Protect|Keep Darryl Montgomery’s business development role explicit and distinguish this profile from the separate coaching site. Test the contact route.
+TEAM-008|Keep|Preserve Trina Offenbaker’s accountant role. Check that the existing 15-minute call link routes to the intended service.
+PTR-001|Resolve|Keep Baucher’s tax advisory description. Test the external partner site.
+PTR-002|Resolve|Keep the tenancy and real estate context. Confirm the Crockers contact destination.
+PTR-003|Resolve|Retain the commercial law distinction. Confirm Davenports’ onward referral link.
+PTR-004|Resolve|Keep the wealth advisory scope. Confirm the experience statement and destination with Helm.
+PTR-005|Resolve|Keep the employment law distinction and verify Mark Donovan’s profile and referral link.
+PTR-006|Keep|The back link points to /about and the partner section exists. Prefer /about#nzil-partners for consistency. Check the Parker and Marmont contact details.
+PTR-007|Resolve|Keep the mortgage and lending subject. Verify Spratt’s referral URL.
+PTR-008|Resolve|Preserve the accounting focus. Confirm William Buck’s external link and company details.

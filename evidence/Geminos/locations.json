@@ -1,0 +1,293 @@
+[
+ [
+  1,
+  "Collapsed page text",
+  "Open “SereniQ Supplement Benefits”. Look below “Premium Science-Led Formula” and above “Quality You Can Trust”. Compare the next accordion, “How to Take SereniQ?”.",
+  [
+   [
+    4951,
+    "SereniQ Supplement Benefits"
+   ],
+   [
+    4968,
+    "Convenient Before You Drink"
+   ],
+   [
+    4968,
+    "Simply take SereniQ before your night out as part of your routine—no mixing or preparation required."
+   ],
+   [
+    4995,
+    "How to Take SereniQ?"
+   ],
+   [
+    5012,
+    "preferably after socialising or overindulgence"
+   ],
+   [
+    5012,
+    "5 capsules once daily"
+   ],
+   [
+    5368,
+    "One Bottle. Six Better Mornings."
+   ],
+   [
+    7876,
+    "Took 3 capsules before bed"
+   ]
+  ]
+ ],
+ [
+  5,
+  "Menu, page text and chart",
+  "Header menu → research page → “Observed under controlled conditions”. See the chart description and formulation partner credit.",
+  [
+   [
+    2645,
+    "Our Clinical Trial"
+   ],
+   [
+    3285,
+    "Built on Science. Made for the Morning After."
+   ],
+   [
+    5366,
+    "blood ethanol levels"
+   ],
+   [
+    5419,
+    "Observed under controlled conditions"
+   ],
+   [
+    5800,
+    "Crux Pharmacueticals"
+   ]
+  ]
+ ],
+ [
+  0,
+  "Page text",
+  "Announcement bar → scrolling benefits banner → featured customer reviews.",
+  [
+   [
+    1999,
+    "Science-Led Recovery Formula"
+   ],
+   [
+    4628,
+    "Wake Up Ready"
+   ],
+   [
+    4634,
+    "Designed to help you feel refreshed the next morning."
+   ],
+   [
+    8474,
+    "Took 3 capsules before bed"
+   ]
+  ]
+ ],
+ [
+  15,
+  "Article text",
+  "Under “Where Does SereniQ Fit?” before “Choosing Responsible Recovery Support”.",
+  [
+   [
+    3725,
+    "Where Does SereniQ Fit?"
+   ],
+   [
+    3726,
+    "SereniQ can be positioned as"
+   ],
+   [
+    3756,
+    "The product page should be the primary commercial destination"
+   ],
+   [
+    3757,
+    "If applicable, readers can also review the SereniQ Clinical Trial"
+   ]
+  ]
+ ],
+ [
+  13,
+  "Article text and link",
+  "Product paragraph immediately before “Frequently Asked Questions”. The link goes to the Geminos research page.",
+  [
+   [
+    3422,
+    "How to Support Recovery After Drinking"
+   ],
+   [
+    3423,
+    "backed by our clinical trial results"
+   ]
+  ]
+ ],
+ [
+  14,
+  "Article text and link",
+  "Under “Where Does SereniQ Fit?” before “For further reading”.",
+  [
+   [
+    3395,
+    "Where Does SereniQ Fit?"
+   ],
+   [
+    3396,
+    "SereniQ can be presented as"
+   ],
+   [
+    3399,
+    "clinical trial results behind it"
+   ]
+  ]
+ ],
+ [
+  4,
+  "Crawled HTML",
+  "Compare the browser title with the main heading in the initial HTML. An app may replace this content after loading.",
+  [
+   [
+    20,
+    "Manage Subscription"
+   ],
+   [
+    4542,
+    "What we know about the SereniQ"
+   ],
+   [
+    5432,
+    "Observed under controlled conditions"
+   ]
+  ]
+ ],
+ [
+  12,
+  "Article text and link audit",
+  "See “When Should You Get Medical Help?” and check the links in the article body.",
+  [
+   [
+    3372,
+    "When Should You Get Medical Help?"
+   ]
+  ]
+ ],
+ [
+  16,
+  "Article text and link audit",
+  "Near the end, under “Sources and Further Reading”. The citations appear as plain text.",
+  [
+   [
+    3428,
+    "Sources and Further Reading"
+   ],
+   [
+    3434,
+    "Gardiner et al."
+   ]
+  ]
+ ],
+ [
+  2,
+  "Page text",
+  "See “Quality Assured” and the formulation partner credit. Compare the spelling on the research page.",
+  [
+   [
+    4320,
+    "Quality Assured"
+   ],
+   [
+    4338,
+    "Manufactured in a GMP-certified facility to rigorous quality standards."
+   ],
+   [
+    4954,
+    "Crux Pharmaceuticals"
+   ]
+  ]
+ ],
+ [
+  3,
+  "Page text",
+  "Directly above the contact form. The correction prompt is a suggestion.",
+  [
+   [
+    3274,
+    "Complete the form below and our support team will follow up shortly."
+   ]
+  ]
+ ],
+ [
+  8,
+  "Crawled HTML",
+  "Blog cards and the eight article bodies. The HTML contains long excerpts that may be shortened on screen.",
+  [
+   [
+    3165,
+    "Geminos Wellness and Recovery Blog"
+   ],
+   [
+    3857,
+    "The product page should be the primary commercial destination"
+   ]
+  ]
+ ],
+ [
+  9,
+  "Page code · JSON-LD",
+  "View page source → search for “Dropship Australia” → Article → author.name. This is a code field, not a visible byline.",
+  [
+   [
+    3432,
+    "\"name\":\"Dropship Australia\""
+   ]
+  ]
+ ],
+ [
+  10,
+  "Page code · JSON-LD",
+  "View page source → search for “Dropship Australia” → Article → author.name. This is a code field, not a visible byline.",
+  [
+   [
+    3424,
+    "\"name\":\"Dropship Australia\""
+   ]
+  ]
+ ],
+ [
+  11,
+  "Page code · JSON-LD",
+  "View page source → search for “Dropship Australia” → Article → author.name. This is a code field, not a visible byline.",
+  [
+   [
+    3433,
+    "\"name\":\"Dropship Australia\""
+   ]
+  ]
+ ],
+ [
+  6,
+  "Crawl response",
+  "HTTP response header from the collection request. No page text was available.",
+  [
+   [
+    1,
+    "HTTP/1.1 429 Too Many Requests"
+   ]
+  ]
+ ],
+ [
+  7,
+  "Crawl response",
+  "HTTP response header from the collection request. No page text was available.",
+  [
+   [
+    1,
+    "HTTP/1.1 429 Too Many Requests"
+   ]
+  ]
+ ]
+]

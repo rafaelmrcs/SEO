@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PASS 17 pages 44 steps</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#173634;font:16px/1.52 system-ui}header{background:#113b39;color:white}main,header>div{width:min(1160px,94%);margin:auto;padding:26px 0}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1px}h2{line-height:1.22}a{color:#07685c;font-weight:600}header a{color:#d4ffb6;float:right}small,h3{font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:bold}h3{margin:20px 0 5px;color:#536360}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.stats div{border-top:1px solid #70958f;padding-top:10px;font-size:14px}.stats b{display:block;color:#d4ffb6;font-size:26px}.grid{display:grid;grid-template-columns:33% 1fr;gap:20px;margin:18px 0;align-items:start}article,details,aside{background:white;padding:22px;border:1px solid #dce3dd;border-radius:12px;min-width:0;overflow-wrap:anywhere}aside{padding:12px}button,select,input{font:inherit;padding:9px;border:1px solid #ccd7cf;background:white;border-radius:7px;color:inherit;cursor:pointer}input{width:100%;cursor:text}#list{max-height:74vh;overflow:auto}#list button{display:block;text-align:left;width:100%;border:0;border-bottom:1px solid #edf0eb;padding:13px}#list button:hover,#list .chosen{background:#e0f3ea}#list span{display:block;font-size:13px;color:#54635f}#list b{font-size:12px;margin-right:6px}.P0{color:#ad391b}.P1{color:#885412}.bar{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}summary{cursor:pointer;font-weight:700}details{margin:12px 0;padding:15px}details p{margin:10px 0}section{padding:14px;border-left:4px solid #af4927;background:#fff4ed;margin-top:15px}section h3{margin-top:0}section p{margin:6px 0}.draft{background:#e8f6ef;border-color:#16735b}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:14px}footer{font-size:14px;padding:10px 0 30px} @media(max-width:740px){.grid{display:block}aside{margin-bottom:12px}#list{max-height:220px}.stats{grid-template-columns:1fr 1fr}header a{float:none;display:block}article{padding:15px}.pair{grid-template-columns:1fr}}
+.path{border-radius:8px;background:#eff3f2;padding:14px;margin:12px 0;font-size:15px}
+#tasks label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #e2e9e4;cursor:pointer}
+#tasks input{flex:0 0 19px;height:19px;width:19px;accent-color:#116559}
+#tasks label:has(:checked){background:#f0f8f3}
+.draft p{white-space:pre-line}
+#nextPage,[data-start]{background:#105b51;color:white}
+#card{scroll-margin-top:12px}
+#saveMsg{font-size:14px;color:#536360}
+@media(max-width:740px){.grid{grid-template-columns:1fr}#card{margin-top:14px}#list{max-height:190px}#tasks label{font-size:15px}}
+.trace{margin:14px 0;padding:14px 16px;background:#f1f7fa;border-left:4px solid #327285;color:#163f4f;overflow-wrap:anywhere}
+.trace small{display:block;color:#316779;font-size:11px;margin:4px 0}
+.trace p{margin:7px 0 0}
+.trace details{padding:10px;margin:10px 0 0}
+.trace ol{list-style:none;padding:0;margin:0}
+.trace li{border-top:1px solid #dae6e7;padding:7px 0;font-size:14px}
+.trace li span{font-variant-numeric:tabular-nums;display:inline-block;min-width:74px;font-size:12px;color:#416976}
+.trace details p{font-size:12px}
+
+</style></head><body><div style="background:#d4ffb6;padding:12px 4%;text-align:center"><a href="Geminos-management-review.html" target="_blank" rel="noopener" style="color:#123d39">Open management report ↗</a> &nbsp; All 17 pages · Findings and recommended changes</div><header><div><a href="Geminos-December-follow-up.xlsx">Download workbook ↓</a><small>Geminos.store &nbsp; / &nbsp; 1 Jan 2027</small><h1>Shopify SEO action guide</h1>December report · 28 days · Exact dates unavailable
+<div class="stats"><div><b>226</b>Impressions · up 135%</div><div><b>1</b>Click · down from 3</div><div><b>0.44%</b>Click-through rate</div><div><b>37.39</b>Average position</div></div></div></header>
+<main><h2>Start with the six priority pages</h2>
+<p>Rechecked 1 January 2027 Â· All six issues remain in the public HTML. The numbers above come from the earlier December report. Each page below identifies where the wording was found in the 1 January crawl. New rankings are unverified.</p>
+<div class="bar"><button data-start="1">1 Â· Product directions</button><button data-start="5">2 Â· Research</button><button data-start="0">3 Â· Homepage</button><button data-start="15">4 Â· Hangover pills</button><button data-start="13">5 Â· Electrolytes</button><button data-start="14">6 Â· Next-day recovery</button></div>
+<p id="saveMsg">Select a page, follow the numbered steps and check your work. Ticks and status save in this browser only. Copy the full checklist to share it.</p>
+<details><summary>Before you edit Shopify</summary>
+<p>Save the original text and duplicate the current theme before editing sections. Changes to products, articles and menus can affect the live store even while you preview a theme. Prepare copy and approvals before saving those changes.</p>
+<p>Use the theme editorâ€™s page selector to choose the right product or page. Click the relevant block in the preview. Section IDs come from the captured HTML and may differ from the names shown in the editor. Check shared templates, linked metafields and app blocks if a field is missing.</p>
+<p>Do not guess a dose, reviewer identity or study result. Check the actual product label and evidence with a qualified reviewer. Verify desktop and mobile in a signed-out browser after publishing, then save the release date and evidence in the workbook.</p></details>
+<p><strong>More appearances, fewer clicks.</strong> The report shows limited visibility. It cannot establish a YMYL penalty or show how the latest edits performed. Health claims need particular care because readers may act on them.</p>
+<p><b>Keep the title edits.</b> Four of five priority titles changed since the 31 December snapshot. All five main headings and descriptions changed. Start with conflicting product directions, study claims and public editorial notes.</p>
+<details><summary>How to check rankings in Google Search Console</summary>
+<p>Check Manual Actions and Security Issues. Inspect the product, homepage, research, electrolytes, recovery and hangover pills URLs. Record indexing, last crawl and Google-selected canonical in <b>Measure</b>. Investigate exclusions first.</p>
+<p>Under Performance → Search results, filter by the exact query <b>alcohol and dehydration symptoms</b>. Open Pages to identify which URL appeared. The December report showed 7 impressions, zero clicks and average position 8.57. The electrolytes guide had 54 impressions across queries at position 46. Confirm the match before targeting that query.</p>
+<p>Record each release date. After 7 days check recrawling. Compare 28 complete days either side of publication, excluding release day. For 1 January, compare 4–31 December with 2–29 January once data settles. Separate Geminos and SereniQ searches from generic searches. Hold country, device and query constant. Recheck after 56 days if counts remain small.</p></details>
+<div class="grid"><aside><input id="search" placeholder="Search page, issue or URL" aria-label="Search pages"><div class="bar"><select id="filter" aria-label="Priority"><option value="">All priorities</option><option value="P0">P0 · Fix first</option><option value="P1">P1 · This week</option><option value="P2">P2 · Investigate</option></select><small id="count">6 pages</small></div><div id="list"><button class="chosen"><b class="P0">P0</b>SereniQ product<span>Conflicting directions</span></button><button><b class="P0">P0</b>Ingredients and research<span>Evidence behind the graph</span></button><button><b class="P0">P0</b>Homepage<span>Promises remain below the new headline</span></button><button><b class="P0">P0</b>Hangover pills article<span>Editorial instructions are public</span></button><button><b class="P0">P0</b>Electrolytes article<span>Unsupported trial reference in a health guide</span></button><button><b class="P0">P0</b>Next-day recovery article<span>Brand strategy and trial language</span></button></div></aside><article id="card"><div class="bar"><small>P0 · Owner + product reviewer</small><select aria-label="Task status" id="status"><option>Open</option><option>In review</option><option>Published</option><option>Verified</option></select></div><h2>SereniQ product</h2><a target="_blank" rel="noopener" href="https://geminos.store/products/sereniq">Open storefront ↗</a> · HTTP 200<div class="path"><strong>Online Store → Themes → Edit theme → Products → select SereniQ</strong><br>Main product · promotion_banner_3dUTnQ · testimonials_with_card_RkL8mC</div><div class="trace"><b>Where to find it</b> <small>Collapsed page text</small><p>Open “SereniQ Supplement Benefits”. Look below “Premium Science-Led Formula” and above “Quality You Can Trust”. Compare the next accordion, “How to Take SereniQ?”.</p><p>The benefits panel starts closed. Expand it before searching. The heading appears in the storefront accordion and is absent from the public product description feed. Check the theme block or its connected field first.</p><details open=""><summary>Original excerpts · 1.html</summary><ol><li><span>Line 4951</span> <q>SereniQ Supplement Benefits</q></li><li><span>Line 4968</span> <q>Convenient Before You Drink</q></li><li><span>Line 4968</span> <q>Simply take SereniQ before your night out as part of your routine—no mixing or preparation required.</q></li><li><span>Line 4995</span> <q>How to Take SereniQ?</q></li><li><span>Line 5012</span> <q>preferably after socialising or overindulgence</q></li><li><span>Line 5012</span> <q>5 capsules once daily</q></li><li><span>Line 5368</span> <q>One Bottle. Six Better Mornings.</q></li><li><span>Line 7876</span> <q>Took 3 capsules before bed</q></li></ol><p>Source from 1 January 2027. Lines refer to the saved response with line breaks normalised. Formatting and spacing are simplified. Current line numbers may differ.</p></details></div><section><h3>Conflicting directions</h3><b>Find “Convenient Before You Drink”</b><p>One benefit tells buyers to take the product before a night out. Recommended Serving says preferably after socialising. A testimonial describes three capsules while the directions specify five. The later banner promises six better mornings.</p><button id="findCopy">Copy search phrase</button></section><h3>Follow these steps</h3><div id="tasks"><label><input type="checkbox"><span><strong>1. </strong>Hide the entire “Convenient Before You Drink” benefit, including the sentence beginning “Simply take SereniQ”. Select Product information → SereniQ Supplement Benefits. Check the collapsible row and any connected metafield. The public description feed did not contain this wording.</span></label><label><input type="checkbox"><span><strong>2. </strong>Check “How to Take SereniQ?” against the current US package. Preserve warnings. Have the product owner and a qualified reviewer resolve the discrepancy before publishing any directions.</span></label><label><input type="checkbox"><span><strong>3. </strong>Hide the featured “Took 3 capsules” testimonial on the product and homepage. Leave the original customer review intact. Remove “One Bottle. Six Better Mornings.” from the promotion banner.</span></label><label><input type="checkbox"><span><strong>4. </strong>Use the draft only for a label information block once the package panel is readable. Never use it to replace required label directions.</span></label></div><details><summary>Why this change matters</summary><p>Remove the timing card now. Retain safety warnings. Have the product owner and qualified reviewer reconcile all instructions with the current US label before reintroducing directions. Unfeature conflicting testimonials without rewriting reviews. Replace the outcome banner with packaging facts only after checking the pack. Add a legible Supplement Facts panel and accessible text.</p></details><section class="draft"><h3>Suggested wording · Review before use</h3><p>What’s in the bottle?
+
+Check the Supplement Facts label for ingredient amounts and serving information. Follow the directions and warnings on the bottle.</p><button id="copy">Copy draft</button></section><h3>How to verify</h3><p>Label version, reviewer and date recorded. Check desktop, mobile, product images, FAQ, homepage and review widgets for competing directions. Never publish a new dose based on this audit.</p><details><summary>Compare December and January metadata</summary><div class="pair"><div><b>31 Dec</b><p><b>Title</b> SereniQ Recovery &amp; Hydration Supplement | Geminos</p><p><b>H1</b> SereniQ Antioxidant &amp; Hydration Support Supplement</p><p><b>Description</b> Discover SereniQ by Geminos, a dietary supplement formulated to support hydration, electrolyte balance and normal antioxidant defenses.</p></div><div><b>1 Jan</b><p><b>Title</b> SereniQ Supplement Capsules and Ingredients | Geminos</p><p><b>H1</b> SereniQ supplement capsules</p><p><b>Description</b> Explore the SereniQ formula, review the ingredients and directions, and compare pack sizes before you order.</p></div></div></details><div><h3>Sources and instructions</h3><a href="https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements" target="_blank" rel="noopener">FDA • Supplements ↗</a> &nbsp; · &nbsp; <a href="https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance" target="_blank" rel="noopener">FTC • Health products ↗</a> &nbsp; · &nbsp; <a href="https://help.shopify.com/en/manual/online-store/themes/theme-structure/sections-and-blocks" target="_blank" rel="noopener">Shopify â€¢ Sections and blocks ↗</a></div><div class="bar"><button id="workCopy">Copy full checklist</button><button id="nextPage">Next page →</button></div></article></div>
+<details id="sources"><summary>Health and search references</summary><p><a target="_blank" rel="noopener" href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">Google Search Central</a> · How trust, accurate authorship and YMYL affect quality evaluation. E-E-A-T is not one ranking factor.</p><p><a target="_blank" rel="noopener" href="https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers">NIAAA • Hangovers</a> · Hydration and electrolyte evidence. Use beside the specific claim. This does not validate SereniQ.</p><p><a target="_blank" rel="noopener" href="https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose">NIAAA • Alcohol overdose</a> · Review emergency language and warning signs with a qualified professional.</p><p><a target="_blank" rel="noopener" href="https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements">FDA • Supplements</a> · Consumer label and safety information. Verify against the actual product label.</p><p><a target="_blank" rel="noopener" href="https://www.fda.gov/food/hfp-constituent-updates/fda-sends-warning-letters-seven-companies-illegally-selling-hangover-products">FDA • Hangover marketing</a> · US regulatory context for claims about hangovers. This is general guidance, not a finding against Geminos.</p><p><a target="_blank" rel="noopener" href="https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance">FTC • Health products</a> · Evaluate express and implied health claims, evidence and testimonials before publication.</p><p><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/39631226/">Gardiner et al. • Sleep Medicine Reviews</a> · Systematic review named in the sleep article. Link the actual paper rather than leaving plain text.</p><p><a target="_blank" rel="noopener" href="https://help.shopify.com/en/manual/online-store/blogs/writing-blogs/working-with-blog-posts">Shopify â€¢ Blog posts</a> · Edit a post, set the author and write an excerpt.</p><p><a target="_blank" rel="noopener" href="https://help.shopify.com/en/manual/online-store/themes/theme-structure/sections-and-blocks">Shopify â€¢ Sections and blocks</a> · Locate, hide and preview theme sections.</p><p><a target="_blank" rel="noopener" href="https://help.shopify.com/en/manual/online-store/menus-and-links/editing-menus">Shopify â€¢ Menus</a> · Edit a menu label and destination.</p><p><a target="_blank" rel="noopener" href="https://help.shopify.com/en/manual/online-store/themes/theme-structure/templates">Shopify â€¢ Theme templates</a> · Check template assignments and create separate layouts.</p><p><a target="_blank" rel="noopener" href="https://support.google.com/webmasters/answer/9012289">Google â€¢ URL Inspection</a> · Check indexing and test live access.</p></details>
+<footer>15 of 17 sitemap pages returned HTTP 200 with matching canonicals. Two collections returned 429 to this audit client. Google indexing remains unconfirmed. <a href="evidence/Geminos/recheck/crawl.csv">Crawl data</a> · <a href="evidence/geminos-report.txt">December report</a> · <a href="evidence/audit.csv">Earlier snapshot</a><br>Draft recommendations only. No changes published. Status selections are local to this browser and separate from Excel.</footer></main>
+<script>
+const pages=[{"id":1,"level":"P0","page":"SereniQ product","url":"https://geminos.store/products/sereniq","issue":"Conflicting directions","find":"Convenient Before You Drink","evidence":"One benefit tells buyers to take the product before a night out. Recommended Serving says preferably after socialising. A testimonial describes three capsules while the directions specify five. The later banner promises six better mornings.","fix":"Remove the timing card now. Retain safety warnings. Have the product owner and qualified reviewer reconcile all instructions with the current US label before reintroducing directions. Unfeature conflicting testimonials without rewriting reviews. Replace the outcome banner with packaging facts only after checking the pack. Add a legible Supplement Facts panel and accessible text.","copy":"What’s in the bottle? · Check the Supplement Facts label for ingredient amounts and serving information. Follow the directions and warnings on the bottle.","owner":"Owner + product reviewer","test":"Label version, reviewer and date recorded. Check desktop, mobile, product images, FAQ, homepage and review widgets for competing directions. Never publish a new dose based on this audit.","title":"SereniQ Supplement Capsules and Ingredients | Geminos","head":"SereniQ supplement capsules","desc":"Explore the SereniQ formula, review the ingredients and directions, and compare pack sizes before you order.","oldTitle":"SereniQ Recovery \u0026 Hydration Supplement | Geminos","oldHead":"SereniQ Antioxidant \u0026 Hydration Support Supplement","oldDesc":"Discover SereniQ by Geminos, a dietary supplement formulated to support hydration, electrolyte balance and normal antioxidant defenses.","author":"","sources":"","metric":null,"status":"200"},{"id":5,"level":"P0","page":"Ingredients and research","url":"https://geminos.store/pages/our-clinical-trial","issue":"Evidence behind the graph","find":"Observed under controlled conditions","evidence":"The title and H1 now describe ingredients. The menu still promises a clinical trial. Blood ethanol charts, controlled observations and a morning-after headline remain. No public study report or registry link was found in the main content. The formulation partner name is spelled differently here and on About.","fix":"Keep the existing URL. Rename the menu link Ingredients \u0026 Research. Hold the graph, comparison and effect claims pending review. Replace the hero with neutral scope. Clarify whether Dr Nova and Sol are presenters or fictional characters. Confirm partner spelling and relationship. Never imply independent medical review.","copy":"Inside the SereniQ formula · Explore the ingredients in SereniQ. Research on individual nutrients cannot tell us on its own how the complete formula affects people after drinking.","owner":"Research lead + Shopify editor","test":"For any reinstated study claim, link the report and document exact formula, dose, study design, population, comparator, endpoints, sample size, results, limitations, funding and reviewer. Blood ethanol data alone cannot substantiate symptom relief.","title":"SereniQ Ingredients and Research | Geminos","head":"What we know about the SereniQ formula","desc":"Explore the ingredients in SereniQ and learn how research on individual nutrients differs from studies of the finished formula.","oldTitle":"SereniQ Clinical Trial | Geminos","oldHead":"A Smarter Approach to Next-Day Recovery","oldDesc":"Learn about the SereniQ clinical trial, including its purpose, current status, methodology and available study information.","author":"","sources":"https://www.youtube.com/watch?v=AUz8I3UFgRA\u0026list=PLP6-S0l23rRU https://www.youtube.com/watch?v=dnDx4WmiQF0\u0026list=PLP6-S0l23rRU https://www.youtube.com/watch?v=kYUoPQsEeBA\u0026list=PLP6-S0l23rRU","metric":null,"status":"200"},{"id":0,"level":"P0","page":"Homepage","url":"https://geminos.store/","issue":"Promises remain below the new headline","find":"Wake Up Ready","evidence":"The new hero describes the formula, but a lower feature promises a refreshed morning. A testimonial presents an alternative dose. The announcement bar promotes a science-led recovery formula. Article cards include extensive clamped text.","fix":"Keep the current H1 and title. Replace the refreshed-morning feature. Review global banners and testimonials using the same evidence standard. Edit featured article excerpts in Shopify to avoid reusing complete posts. Test the research menu link.","copy":"Read the label · See the ingredients, serving information and warnings for SereniQ before choosing a pack.","owner":"Shopify editor","test":"Publish this line only when the current label is accessible. Inspect campaign blocks, customer reviews and mobile announcement bar. Check that no alternative dosage is promoted.","title":"Geminos | Meet SereniQ Supplement Capsules","head":"Meet SereniQ by Geminos.","desc":"Get to know SereniQ, a capsule supplement with vitamins, minerals and amino acids. Browse the formula, pack sizes and frequently asked questions.","oldTitle":"Geminos | Hangover Recovery \u0026 Hydration Support","oldHead":"6 Nights. 6 Better Mornings.","oldDesc":"Discover SereniQ by Geminos, a science-led wellness supplement designed to support hydration and your body\u0027s natural recovery processes after drinking.","author":"","sources":"https://www.youtube.com/watch?v=sR33glbnSFs\u0026list=PLA8j9nsI_kHY","metric":[72,1,20.67],"status":"200"},{"id":15,"level":"P0","page":"Hangover pills article","url":"https://geminos.store/blogs/news/hangover-pills-what-do-they-actually-support","issue":"Editorial instructions are public","find":"The product page should be the primary commercial destination","evidence":"The body explains how a brand should position SereniQ and tells readers about commercial page strategy. It also suggests that study findings are available. The article contains product and related-reading text without matching article-body anchors.","fix":"Replace the entire Where Does SereniQ Fit? passage up to the next heading. Remove references to an unavailable trial report. Link the evidence discussion to NIAAA and the label checklist to FDA. Keep related education separate from any optional commercial link.","copy":"How to check a supplement claim · Look for the ingredient amounts on the label and ask which outcome a study measured. A study of one ingredient cannot establish that a finished product prevents a hangover. Geminos sells SereniQ.","owner":"Editor + qualified reviewer","test":"Search the saved HTML for commercial destination, can be positioned and If applicable. Check the live article, homepage excerpt and blog index. Confirm references are clickable.","title":"Hangover Pills: What Do They Actually Support? – Geminos","head":"Hangover Pills: What Do They Actually Support?","desc":"Hangover pills are dietary supplements marketed for use around social drinking, typically combining vitamins, minerals, electrolytes, amino acids, antioxidants, or botanical ingredients. The important distinction is that a hangover pill is not a cure for a hangover and should not be treated as protection against the ef","oldTitle":"","oldHead":null,"oldDesc":null,"author":"Rafael Mercado","sources":"","metric":[2,0,22.5],"status":"200"},{"id":13,"level":"P0","page":"Electrolytes article","url":"https://geminos.store/blogs/news/electrolytes-and-hydration-after-alcohol","issue":"Unsupported trial reference in a health guide","find":"backed by our clinical trial results","evidence":"The NIAAA citation is relevant to the caution about electrolytes. A later paragraph still points to unverified product trial results. Product information interrupts the route to the emergency section. This page had 54 impressions at average position 46.","fix":"Remove the trial-results wording and duplicated product prompts. Put the answer first. Keep the NIAAA citation immediately beside it. Place the existing urgent-help guidance before any product link. Cross-link the recovery guide. Retain the current title for this test.","copy":"Alcohol can increase urination and contribute to mild dehydration. That does not mean an electrolyte imbalance explains a hangover. Researchers have not found that added electrolytes reduce hangover severity.","owner":"Health editor + qualified reviewer","test":"Verify the wording against NIAAA Hangovers and the emergency section against its overdose resource. Check the answer, citations and safety information on mobile. No unverified trial link.","title":"Does Alcohol Deplete Electrolytes? | Geminos","head":"Does alcohol deplete electrolytes?","desc":"Read about fluid loss after drinking, what research says about electrolytes and hangovers, and how to assess supplement claims.","oldTitle":"Does Alcohol Deplete Electrolytes? | Geminos","oldHead":"Does Alcohol Deplete Electrolytes? A Guide to Hydration","oldDesc":"Does alcohol deplete electrolytes? Learn how drinking affects hydration, electrolyte balance and what to know about hydration and recovery supplements.","author":"Rafael Mercado","sources":"https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers","metric":[54,0,46],"status":"200"},{"id":14,"level":"P0","page":"Next-day recovery article","url":"https://geminos.store/blogs/news/why-next-day-recovery-support-is-growing","issue":"Brand strategy and trial language","find":"SereniQ can be presented as","evidence":"This paragraph tells the company how to present its supplement and points to trial results. The title makes a trend claim. The article body has no external evidence link supporting growth.","fix":"Replace the promotional section, then support the market trend with dated independent evidence or change the angle to evaluating product claims. Preserve the URL. Consider merging with the hangover pills article only after checking query overlap and backlinks.","copy":"How to evaluate a recovery supplement · Check the serving size, amounts and warnings on the label. When a brand cites a study, check which product was tested, what was measured and who funded the research.","owner":"Editor","test":"Read the whole article for internal instructions. Verify any trend claim or remove it. Keep the existing hydration and recovery links. Do not claim published product results.","title":"Why Next-Day Recovery Support Is Growing | Geminos","head":"Why Next-Day Recovery Support Is Growing","desc":"Learn why next-day recovery products are growing in popularity and how to compare ingredients, evidence, directions and safety information.","oldTitle":"","oldHead":null,"oldDesc":null,"author":"Rafael Mercado","sources":"","metric":null,"status":"200"},{"id":4,"level":"P1","page":"Subscription management","url":"https://geminos.store/pages/joy-subscription","issue":"Unexpected research content","find":"What we know about the SereniQ formula","evidence":"The HTML title says Manage Subscription, yet the main section contains the research page H1 and copy. A client-side subscription widget may replace it after loading.","fix":"Test signed out and with an authorised test account. Check the page template assignment and subscription app block. If this is a private utility page, provide a useful access message and review noindex after confirming the intended workflow.","copy":"Manage your subscription · Use the secure link in your subscription email to view your plan or contact Geminos for help.","owner":"Shopify developer","test":"Verify the actual access method before using the copy. Confirm login, management and cancellation flows. Check public HTML and rendered content separately.","title":"Manage Subscription – Geminos","head":"What we know about the SereniQ formula","desc":"","oldTitle":"","oldHead":null,"oldDesc":null,"author":"","sources":"https://www.youtube.com/watch?v=AUz8I3UFgRA\u0026list=PLP6-S0l23rRU https://www.youtube.com/watch?v=dnDx4WmiQF0\u0026list=PLP6-S0l23rRU https://www.youtube.com/watch?v=kYUoPQsEeBA\u0026list=PLP6-S0l23rRU","metric":null,"status":"200"},{"id":12,"level":"P1","page":"Recovery after drinking","url":"https://geminos.store/blogs/news/how-to-support-recovery-after-drinking","issue":"Urgent advice needs a traceable source","find":"When Should You Get Medical Help?","evidence":"This page provides health guidance and a list of emergency symptoms. No external source link was found in the article body. The existing link to the hydration article is useful.","fix":"Move emergency information high enough to find before general wellness or product copy. Preserve existing safety information pending qualified review. Place a direct NIAAA source beside the warning and identify the author, reviewer and date accurately.","copy":"Further reading · Understanding the Dangers of Alcohol Overdose, National Institute on Alcohol Abuse and Alcoholism.","owner":"Qualified health reviewer","test":"Link the source title directly. Verify that the warning is accurate, available without a click and reviewed for the target audience. Never make an emergency instruction conditional on reading another page.","title":"Recovery After Drinking and When to Seek Help | Geminos","head":"How to support recovery after drinking","desc":"Explore common questions about rest, food and hydration after drinking, with links to further reading and guidance on when to seek help.","oldTitle":"How to Support Recovery After Drinking | Geminos","oldHead":"How to Support Recovery After Drinking","oldDesc":"Learn how hydration, balanced food, rest and time can support next-day wellbeing after drinking, plus when to seek medical help.","author":"Rafael Mercado","sources":"","metric":[7,0,21],"status":"200"},{"id":16,"level":"P1","page":"Alcohol and sleep","url":"https://geminos.store/blogs/news/why-alcohol-affects-sleep-quality","issue":"References are plain text","find":"Sources and Further Reading","evidence":"The article lists a sleep review and other sources. No external article-body links were extracted. References to the recovery and hydration guides are also unlinked in the captured body.","fix":"Link Gardiner and colleagues to PubMed. Verify the other two references and make them direct links. Convert existing hydration and recovery titles into contextual links. Keep the page focused on sleep.","copy":"Read the research · Gardiner and colleagues reviewed how alcohol affects sleep in healthy adults. The review concerns sleep outcomes and does not test SereniQ.","owner":"Editor + reviewer","test":"Confirm the article wording reflects the paper, check each link and verify the byline. Avoid implying the review validates the product.","title":"Why Alcohol Affects Sleep Quality – Geminos","head":"Why Alcohol Affects Sleep Quality","desc":"Ever had a few drinks, fallen asleep quickly, and still woken up feeling like you barely rested? It\u0027s a common experience. Alcohol can make you feel drowsy, but falling asleep easily doesn\u0027t necessarily mean you\u0027re getting good-quality sleep. In fact, alcohol can change how your body moves through different sleep stage","oldTitle":"","oldHead":null,"oldDesc":null,"author":"Rafael Mercado","sources":"","metric":null,"status":"200"},{"id":2,"level":"P1","page":"About Geminos","url":"https://geminos.store/pages/about-us","issue":"Accountability and manufacturing claims","find":"Manufactured in a GMP-certified facility","evidence":"The About page names people and a formulation partner. It repeats science-informed language and promises a better morning. The certification is stated without a linked verification record.","fix":"Verify the facility, certificate scope, dates and permitted wording. Remove the claim if support is unavailable. Explain the actual roles of the founder, manufacturer and reviewers. Publish a correction channel and distinguish brand staff from independent experts.","copy":"Questions about a claim? Send us the page address and the statement you would like us to check through our contact form.","owner":"Business owner","test":"Check the legal company name and credentials with the partner. Link to the working contact page. Add accurate editorial standards only when the process is in place.","title":"About Geminos | Our Story and SereniQ","head":"Our Journey to Better Recovery.","desc":"Learn about Geminos, why SereniQ was created, our product philosophy, mission and the people building the brand.","oldTitle":"","oldHead":null,"oldDesc":null,"author":"","sources":"","metric":null,"status":"200"},{"id":3,"level":"P1","page":"Contact","url":"https://geminos.store/pages/contact","issue":"Make corrections easy to submit","find":"Contact Geminos","evidence":"The page has a contact heading. A short prompt can make it easier for readers to flag an inaccurate statement.","fix":"Add a corrections prompt within the existing form introduction and route these messages to a named internal owner. Test delivery without including private health data.","copy":"To report a possible error, include the page address and the wording you want us to review. Please leave personal medical details out of this form.","owner":"Support lead","test":"Verify receipt and response ownership using a test message. Do not imply medical advice is available.","title":"Contact Geminos | SereniQ Customer Support USA","head":"Contact Geminos","desc":"Contact Geminos for SereniQ product questions, order assistance, subscription inquiries, shipping information and customer support in the USA.","oldTitle":"","oldHead":null,"oldDesc":null,"author":"","sources":"","metric":null,"status":"200"},{"id":8,"level":"P1","page":"Blog index and shared template","url":"https://geminos.store/blogs/news","issue":"Authorship and excerpts","find":"Geminos Wellness and Recovery Blog","evidence":"All eight article URLs are linked from the index. Author names appear on related cards, but the JSON-LD author name was not found in the primary article text on any of the eight. The index includes long article extracts.","fix":"In the article template display verified author names and link to relevant bios. Add reviewer, scope and date only once a real review occurred. Use short custom excerpts. Separate general education from product material.","copy":"Geminos publishes these guides and sells SereniQ. For questions about a source or a correction, contact our team.","owner":"Editor + Shopify developer","test":"Confirm author and structured data agree on all eight articles. Ensure citations are accessible links. Only update modified dates after substantive edits.","title":"Geminos Wellness and Recovery Blog | Geminos","head":"Geminos Wellness and Recovery Blog","desc":"Explore practical articles about recovery routines, wellness habits, product education and everyday wellbeing from Geminos.","oldTitle":"","oldHead":null,"oldDesc":null,"author":"","sources":"","metric":null,"status":"200"},{"id":9,"level":"P1","page":"Daily nutrition","url":"https://geminos.store/blogs/news/fuel-your-day-the-power-of-daily-nutrition-done-right","issue":"Unrelated structured author","find":"Dropship Australia","evidence":"The Article schema attributes a nutrition article to Dropship Australia using the Person type. Verify the real writer and responsibility for the advice.","fix":"Check the Shopify post author and theme JSON-LD. Correct the attribution based on records. If genuinely authored by an organisation use the correct type. Add qualified review for health claims and cite relevant sources.","copy":"","owner":"Editor","test":"Check the public byline and JSON-LD after publishing. Do not assign fictitious credentials.","title":"Daily Nutrition Habits for General Wellness | Geminos","head":"Daily Nutrition Habits for Energy and General Wellness","desc":"Explore practical nutrition habits that can support steady energy, consistency and general wellbeing as part of a balanced daily routine.","oldTitle":"","oldHead":null,"oldDesc":null,"author":"Dropship Australia","sources":"","metric":null,"status":"200"},{"id":10,"level":"P1","page":"Balanced wellness","url":"https://geminos.store/blogs/news/why-balance-matters-a-smarter-approach-to-wellness","issue":"Unrelated structured author","find":"Dropship Australia","evidence":"The Article schema names Dropship Australia. No author name or linked external source was found in the primary article text.","fix":"Confirm who wrote the article and update the post author, visible byline and JSON-LD together. Check whether it adds distinct value compared with Daily Nutrition and Small Habits.","copy":"","owner":"Editor","test":"Verify source attribution and actual authorship. Avoid removing the URL without search and link history.","title":"How to Build a Balanced Wellness Routine | Geminos","head":"Why Balance Matters in a Sustainable Wellness Routine","desc":"Learn how consistency, nutrition, rest and realistic habits can help support a balanced and sustainable approach to everyday wellness.","oldTitle":"","oldHead":null,"oldDesc":null,"author":"Dropship Australia","sources":"","metric":null,"status":"200"},{"id":11,"level":"P1","page":"Small habits","url":"https://geminos.store/blogs/news/small-habits-big-results-how-to-build-a-health-routine-that-lasts","issue":"Unrelated structured author","find":"Dropship Australia","evidence":"The Article schema names Dropship Australia as a Person. The body lacks a matching byline.","fix":"Verify the author, then update the byline and schema. Edit vague health benefits into concrete, sourced statements or remove them.","copy":"","owner":"Editor","test":"Check related cards and article structured data. Confirm that this page serves a distinct reader need.","title":"Small Habits That Support a Consistent Wellness Routine – Geminos","head":"Small Habits That Support a Consistent Wellness Routine","desc":"Explore simple daily habits that may help you build a more consistent, realistic and sustainable approach to everyday wellness.","oldTitle":"","oldHead":null,"oldDesc":null,"author":"Dropship Australia","sources":"","metric":null,"status":"200"},{"id":6,"level":"P2","page":"Frontpage collection","url":"https://geminos.store/collections/frontpage","issue":"Crawl response unresolved","find":"HTTP 429","evidence":"Repeated requests returned Too Many Requests. This does not establish how Googlebot is treated.","fix":"Inspect in Search Console and check Shopify collection visibility, intended indexability, canonical and product links. Review server logs or crawl statistics if available.","copy":"","owner":"SEO lead","test":"Record actual Googlebot access and final status. Avoid treating rate limiting in this audit as a confirmed indexing defect.","title":"","head":"","desc":"","oldTitle":"","oldHead":null,"oldDesc":null,"author":"","sources":"","metric":null,"status":"429"},{"id":7,"level":"P2","page":"Best sellers collection","url":"https://geminos.store/collections/best-sellers","issue":"Crawl response unresolved","find":"HTTP 429","evidence":"Repeated requests returned Too Many Requests. This does not establish how Googlebot is treated.","fix":"Confirm whether the collection is a useful destination with unique content and working product links. Inspect live URL and selected canonical in Search Console.","copy":"","owner":"SEO lead","test":"Record Googlebot response and indexing status. Do not remove or redirect solely because an automated check was rate limited.","title":"","head":"","desc":"","oldTitle":"","oldHead":null,"oldDesc":null,"author":"","sources":"","metric":null,"status":"429"}],refs=[["Google Search Central","How trust, accurate authorship and YMYL affect quality evaluation. E-E-A-T is not one ranking factor.","https://developers.google.com/search/docs/fundamentals/creating-helpful-content"],["NIAAA • Hangovers","Hydration and electrolyte evidence. Use beside the specific claim. This does not validate SereniQ.","https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers"],["NIAAA • Alcohol overdose","Review emergency language and warning signs with a qualified professional.","https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"],["FDA • Supplements","Consumer label and safety information. Verify against the actual product label.","https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements"],["FDA • Hangover marketing","US regulatory context for claims about hangovers. This is general guidance, not a finding against Geminos.","https://www.fda.gov/food/hfp-constituent-updates/fda-sends-warning-letters-seven-companies-illegally-selling-hangover-products"],["FTC • Health products","Evaluate express and implied health claims, evidence and testimonials before publication.","https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance"],["Gardiner et al. • Sleep Medicine Reviews","Systematic review named in the sleep article. Link the actual paper rather than leaving plain text.","https://pubmed.ncbi.nlm.nih.gov/39631226/"],["Shopify â€¢ Blog posts","Edit a post, set the author and write an excerpt.","https://help.shopify.com/en/manual/online-store/blogs/writing-blogs/working-with-blog-posts"],["Shopify â€¢ Sections and blocks","Locate, hide and preview theme sections.","https://help.shopify.com/en/manual/online-store/themes/theme-structure/sections-and-blocks"],["Shopify â€¢ Menus","Edit a menu label and destination.","https://help.shopify.com/en/manual/online-store/menus-and-links/editing-menus"],["Shopify â€¢ Theme templates","Check template assignments and create separate layouts.","https://help.shopify.com/en/manual/online-store/themes/theme-structure/templates"],["Google â€¢ URL Inspection","Check indexing and test live access.","https://support.google.com/webmasters/answer/9012289"]],el=id=>document.getElementById(id),esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+let active=pages[0],state={}
+try{state=JSON.parse(localStorage.getItem('geminosJan27')||'{}')}catch{}
+function draw(){
+let matches=pages.filter(p=>(!el('filter').value||p.level===el('filter').value)&&[p.page,p.url,p.find,p.issue].join(' ').toLowerCase().includes(el('search').value.trim().toLowerCase()))
+el('list').replaceChildren();el('count').textContent=matches.length+' pages'
+if(!matches.includes(active))active=matches[0]
+for(let p of matches){let b=document.createElement('button');b.innerHTML='<b class="'+p.level+'">'+p.level+'</b>'+esc(p.page)+'<span>'+esc(p.issue)+(state[p.id]?' · '+esc(state[p.id]):'')+'</span>';if(p===active)b.className='chosen';b.onclick=()=>{active=p;draw();if(innerWidth<=740)el('card').scrollIntoView()};el('list').append(b)}
+let p=active,c=el('card')
+if(!p){c.textContent='No matches. Clear the search or change priority.';return}
+let meta=(a,b,d)=>'<p><b>Title</b> '+esc(a)+'</p><p><b>H1</b> '+esc(b)+'</p><p><b>Description</b> '+esc(d)+'</p>'
+c.innerHTML='<div class="bar"><small>'+p.level+' · '+esc(p.owner)+'</small><select aria-label="Task status" id="status"><option>Open</option><option>In review</option><option>Published</option><option>Verified</option></select></div><h2>'+esc(p.page)+'</h2><a target="_blank" rel="noopener" href="'+esc(p.url)+'">Open storefront ↗</a> · HTTP '+esc(p.status)+(p.metric?'<p>December · '+p.metric[0]+' impressions · '+p.metric[1]+' clicks · position '+p.metric[2]+'</p>':'')+
+'<section><h3>'+esc(p.issue)+'</h3><b>Find “'+esc(p.find)+'”</b><p>'+esc(p.evidence)+'</p></section><h3>Change in Shopify</h3>'+esc(p.fix)+
+(p.copy&&p.copy!=='—'?'<section class="draft"><h3>Draft for review</h3><p>'+esc(p.copy)+'</p><button id="copy">Copy draft</button></section>':'')+
+'<h3>How to verify</h3><p>'+esc(p.test)+'</p>'+
+(p.title?'<details><summary>'+(p.oldTitle?'Compare December and January metadata':'Inspect January metadata')+'</summary><div class="'+(p.oldTitle?'pair':'')+'">'+(p.oldTitle?'<div><b>31 Dec</b>'+meta(p.oldTitle,p.oldHead,p.oldDesc)+'</div>':'')+'<div><b>1 Jan</b>'+meta(p.title,p.head,p.desc)+'</div></div></details>':'')
+el('status').value=state[p.id]||'Open';el('status').onchange=e=>{state[p.id]=e.target.value;try{localStorage.setItem('geminosJan27',JSON.stringify(state))}catch{alert('Status is temporary in this browser.')}draw()}
+how(p)
+
+}
+for(let [name,use,url] of refs)el('sources').insertAdjacentHTML('beforeend','<p><a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(name)+'</a> · '+esc(use)+'</p>')
+const guide={"12":["Content → Blog posts → How to support recovery after drinking","Article body · When Should You Get Medical Help?","Move the existing safety section above product mentions. Preserve its warnings until a qualified reviewer checks them against the NIAAA overdose resource.","Add the source link beside the warning. Ensure the warning stays readable on mobile. Record the actual reviewer and review date only after review.","2,7"],"3":["Online Store → Pages → Contact or the assigned contact template","Form introduction","Add the draft immediately above the existing contact form. Leave the form fields and delivery settings intact.","Send a non-sensitive test message through the authorised workflow. Confirm the assigned inbox receives the page URL and correction request.","8"],"5":["Online Store → Themes → Edit theme → Pages → select the research page","promotion_banner_fzw3XC · image_with_text_938kDw · comparison_table_UDMEWf","Check the subscription template first. Both URLs returned the same section IDs. Isolate the research template before making shared changes.","Hide the ethanol chart, outcome comparisons and “Observed under controlled conditions” block pending review of a report on the finished product. Replace the “Built on Science” banner with the draft.","Content → Menus → open the header menu. Rename “Our Clinical Trial” to “Ingredients \u0026 Research” while keeping /pages/our-clinical-trial. Check footer menus too.","Check the partner’s official spelling. The page says “Crux Pharmacueticals” and About says “Crux Pharmaceuticals”. Confirm the correct business name before editing.","5,9,10"],"16":["Content → Blog posts → Why Alcohol Affects Sleep Quality","Sources and Further Reading","Select the existing Gardiner paper title, click Insert link and paste the PubMed address below. Check the paper title and year.","Verify and link the other two sources. Link relevant phrases to the internal recovery and hydration articles. Check each link in preview.","6,7"],"10":["Content → Blog posts → Why Balance Matters","Author field · Article structured data","Verify the writer, then change Author and the visible byline together. Check whether the theme or a separate SEO app supplies the schema.","Compare the post with Daily Nutrition. Keep distinct advice and evidence. Check Search Console before considering any merge.","0,7"],"2":["Online Store → Themes → Edit theme → Pages → About us","Quality Assured · Formulation \u0026 Quality Partner","Find the quality claim in the page sections or Online Store → Pages → About us. Obtain current certification covering the named facility. Hide the claim if it cannot be substantiated.","Confirm the partner name and actual role. Place the corrections prompt near the team information and link to /pages/contact.","5,8"],"8":["Online Store → Themes → Edit theme → Blog posts → assigned template","Article header · Blog index · Featured blog","Show the verified author near the article heading. Confirm all eight posts use the intended template. Add the publisher disclosure where readers can see it.","Content → Blog posts → each article → Excerpt. Write a short summary of what readers will learn. Save and check the cards on the home and blog pages.","Check the article’s JSON-LD against the visible byline. Keep dates and reviewer details factual.","0,7,8"],"0":["Online Store → Themes → Edit theme → Home page","scrolling_banner_r6XXtc · testimonials_with_card_ErTtk4 · featured_blog_N79eNA","In Scrolling banner, remove “Wake Up Ready” and “Designed to help you feel refreshed the next morning.” Review “Recovery While You Sleep” in the same section.","Link the proposed label prompt to the verified label on /products/sereniq. If the label is unavailable, hide the promise and hold the prompt.","Unfeature “Took 3 capsules”. Check the announcement bar. In Content → Blog posts, shorten the excerpts of the featured articles to prevent internal instructions appearing in cards.","4,5,8"],"15":["Content → Blog posts → Hangover Pills","Article body · Where Does SereniQ Fit?","Replace the heading “Where Does SereniQ Fit?” and everything beneath it up to, but excluding, “Choosing Responsible Recovery Support”. Use the proposed heading and paragraph below.","Link the label discussion to FDA Supplements and the hangover evidence to NIAAA Hangovers. Remove the old conditional trial reference anywhere else in the post.","Use a short excerpt about evaluating evidence. Search the saved storefront source for “can be positioned”, “commercial destination” and “If applicable”. Check home and blog cards too.","1,3,7"],"1":["Online Store → Themes → Edit theme → Products → select SereniQ","Main product · promotion_banner_3dUTnQ · testimonials_with_card_RkL8mC","Hide the entire “Convenient Before You Drink” benefit, including the sentence beginning “Simply take SereniQ”. Select Product information → SereniQ Supplement Benefits. Check the collapsible row and any connected metafield. The public description feed did not contain this wording.","Check “How to Take SereniQ?” against the current US package. Preserve warnings. Have the product owner and a qualified reviewer resolve the discrepancy before publishing any directions.","Hide the featured “Took 3 capsules” testimonial on the product and homepage. Leave the original customer review intact. Remove “One Bottle. Six Better Mornings.” from the promotion banner.","Use the draft only for a label information block once the package panel is readable. Never use it to replace required label directions.","3,5,8"],"9":["Content → Blog posts → Daily Nutrition Habits","Author field · Article structured data","Check the original writing record. Choose the verified author in the Author field. If eligibility or records are missing, escalate the attribution internally.","Enable the byline in the article template. Inspect the published article JSON-LD for the same identity. Review nutrition claims and their citations.","0,7"],"14":["Content → Blog posts → Why Next-Day Recovery Support Is Growing","Article body · Where Does SereniQ Fit?","Replace “Where Does SereniQ Fit?” through the sentence ending “clinical trial results behind it.” Keep “For further reading” and the following sections.","Link the two existing guide names to the recovery and electrolyte articles. Remove remaining brand-positioning instructions.","If you cannot substantiate the growth trend, revise the opening, summary and headline together. Consider â€œHow to Evaluate Next-Day Recovery Claimsâ€. Keep the URL stable.","3,5,7"],"7":["Google Search Console → URL inspection → paste the storefront URL","Diagnostic only · No copy edit","Compare Google’s indexed result and live test with a normal browser session. Record the fetch status and canonical.","Products → Collections → Best sellers. Confirm products and internal links load. If Google can fetch it, close the access concern. Investigate repeated failures before changing the URL.","11"],"11":["Content → Blog posts → Small Habits","Author field · Article structured data","Verify the writer and update Author. Check the shared article template and related cards for consistent attribution.","Review health statements individually. Cite credible support or remove unsupported benefits. Confirm the published schema and visible author agree.","0,7"],"6":["Google Search Console → URL inspection → paste the storefront URL","Diagnostic only · No copy edit","Check the indexed result, then Test live URL. Record access, last crawl, indexing reason and selected canonical when available.","In Shopify → Products → Collections, confirm this collection is intended for customers. If Google also encounters repeated access errors, send the response and timestamps to Shopify support.","11"],"4":["Online Store → Pages → Joy subscription → Theme template","Compare assignments with the research page before editing either one","Open the storefront signed out. Then test with an authorised subscriber account. Record whether the app replaces the research content.","If the wrong page remains, create or use a separate subscription template, add the subscription app block and assign the template only to this utility page.","Confirm access, plan management and support work before using the draft. If the app already renders correctly, investigate the HTML fallback with the app provider. Avoid changing indexing until the purpose is confirmed.","10"],"13":["Content → Blog posts → Does alcohol deplete electrolytes?","Article body · opening answer and paragraph before FAQs","Remove the entire product pitch beginning “You can also explore SereniQ” immediately before Frequently Asked Questions. Keep the FAQ heading and content.","Keep the current opening if accurate. Only use the optional rewrite below if it clarifies the evidence after review. Link the answer to NIAAA Hangovers and keep urgent help visible before any product promotion.","Link the existing recovery guide text to /blogs/news/how-to-support-recovery-after-drinking. Keep the current page title and URL for this test.","1,2,7"]}
+const marked=JSON.parse((()=>{try{return localStorage.getItem('geminosTasksV2')||'{}'}catch{return '{}'}})())
+const evidenceRows=[
+ [
+  1,
+  "Collapsed page text",
+  "Open “SereniQ Supplement Benefits”. Look below “Premium Science-Led Formula” and above “Quality You Can Trust”. Compare the next accordion, “How to Take SereniQ?”.",
+  [
+   [
+    4951,
+    "SereniQ Supplement Benefits"
+   ],
+   [
+    4968,
+    "Convenient Before You Drink"
+   ],
+   [
+    4968,
+    "Simply take SereniQ before your night out as part of your routine—no mixing or preparation required."
+   ],
+   [
+    4995,
+    "How to Take SereniQ?"
+   ],
+   [
+    5012,
+    "preferably after socialising or overindulgence"
+   ],
+   [
+    5012,
+    "5 capsules once daily"
+   ],
+   [
+    5368,
+    "One Bottle. Six Better Mornings."
+   ],
+   [
+    7876,
+    "Took 3 capsules before bed"
+   ]
+  ]
+ ],
+ [
+  5,
+  "Menu, page text and chart",
+  "Header menu → research page → “Observed under controlled conditions”. See the chart description and formulation partner credit.",
+  [
+   [
+    2645,
+    "Our Clinical Trial"
+   ],
+   [
+    3285,
+    "Built on Science. Made for the Morning After."
+   ],
+   [
+    5366,
+    "blood ethanol levels"
+   ],
+   [
+    5419,
+    "Observed under controlled conditions"
+   ],
+   [
+    5800,
+    "Crux Pharmacueticals"
+   ]
+  ]
+ ],
+ [
+  0,
+  "Page text",
+  "Announcement bar → scrolling benefits banner → featured customer reviews.",
+  [
+   [
+    1999,
+    "Science-Led Recovery Formula"
+   ],
+   [
+    4628,
+    "Wake Up Ready"
+   ],
+   [
+    4634,
+    "Designed to help you feel refreshed the next morning."
+   ],
+   [
+    8474,
+    "Took 3 capsules before bed"
+   ]
+  ]
+ ],
+ [
+  15,
+  "Article text",
+  "Under “Where Does SereniQ Fit?” before “Choosing Responsible Recovery Support”.",
+  [
+   [
+    3725,
+    "Where Does SereniQ Fit?"
+   ],
+   [
+    3726,
+    "SereniQ can be positioned as"
+   ],
+   [
+    3756,
+    "The product page should be the primary commercial destination"
+   ],
+   [
+    3757,
+    "If applicable, readers can also review the SereniQ Clinical Trial"
+   ]
+  ]
+ ],
+ [
+  13,
+  "Article text and link",
+  "Product paragraph immediately before “Frequently Asked Questions”. The link goes to the Geminos research page.",
+  [
+   [
+    3422,
+    "How to Support Recovery After Drinking"
+   ],
+   [
+    3423,
+    "backed by our clinical trial results"
+   ]
+  ]
+ ],
+ [
+  14,
+  "Article text and link",
+  "Under “Where Does SereniQ Fit?” before “For further reading”.",
+  [
+   [
+    3395,
+    "Where Does SereniQ Fit?"
+   ],
+   [
+    3396,
+    "SereniQ can be presented as"
+   ],
+   [
+    3399,
+    "clinical trial results behind it"
+   ]
+  ]
+ ],
+ [
+  4,
+  "Crawled HTML",
+  "Compare the browser title with the main heading in the initial HTML. An app may replace this content after loading.",
+  [
+   [
+    20,
+    "Manage Subscription"
+   ],
+   [
+    4542,
+    "What we know about the SereniQ"
+   ],
+   [
+    5432,
+    "Observed under controlled conditions"
+   ]
+  ]
+ ],
+ [
+  12,
+  "Article text and link audit",
+  "See “When Should You Get Medical Help?” and check the links in the article body.",
+  [
+   [
+    3372,
+    "When Should You Get Medical Help?"
+   ]
+  ]
+ ],
+ [
+  16,
+  "Article text and link audit",
+  "Near the end, under “Sources and Further Reading”. The citations appear as plain text.",
+  [
+   [
+    3428,
+    "Sources and Further Reading"
+   ],
+   [
+    3434,
+    "Gardiner et al."
+   ]
+  ]
+ ],
+ [
+  2,
+  "Page text",
+  "See “Quality Assured” and the formulation partner credit. Compare the spelling on the research page.",
+  [
+   [
+    4320,
+    "Quality Assured"
+   ],
+   [
+    4338,
+    "Manufactured in a GMP-certified facility to rigorous quality standards."
+   ],
+   [
+    4954,
+    "Crux Pharmaceuticals"
+   ]
+  ]
+ ],
+ [
+  3,
+  "Page text",
+  "Directly above the contact form. The correction prompt is a suggestion.",
+  [
+   [
+    3274,
+    "Complete the form below and our support team will follow up shortly."
+   ]
+  ]
+ ],
+ [
+  8,
+  "Crawled HTML",
+  "Blog cards and the eight article bodies. The HTML contains long excerpts that may be shortened on screen.",
+  [
+   [
+    3165,
+    "Geminos Wellness and Recovery Blog"
+   ],
+   [
+    3857,
+    "The product page should be the primary commercial destination"
+   ]
+  ]
+ ],
+ [
+  9,
+  "Page code · JSON-LD",
+  "View page source → search for “Dropship Australia” → Article → author.name. This is a code field, not a visible byline.",
+  [
+   [
+    3432,
+    "\"name\":\"Dropship Australia\""
+   ]
+  ]
+ ],
+ [
+  10,
+  "Page code · JSON-LD",
+  "View page source → search for “Dropship Australia” → Article → author.name. This is a code field, not a visible byline.",
+  [
+   [
+    3424,
+    "\"name\":\"Dropship Australia\""
+   ]
+  ]
+ ],
+ [
+  11,
+  "Page code · JSON-LD",
+  "View page source → search for “Dropship Australia” → Article → author.name. This is a code field, not a visible byline.",
+  [
+   [
+    3433,
+    "\"name\":\"Dropship Australia\""
+   ]
+  ]
+ ],
+ [
+  6,
+  "Crawl response",
+  "HTTP response header from the collection request. No page text was available.",
+  [
+   [
+    1,
+    "HTTP/1.1 429 Too Many Requests"
+   ]
+  ]
+ ],
+ [
+  7,
+  "Crawl response",
+  "HTTP response header from the collection request. No page text was available.",
+  [
+   [
+    1,
+    "HTTP/1.1 429 Too Many Requests"
+   ]
+  ]
+ ]
+]
+
+function sourcePanel(p,first){
+ const [id,type,where,rows]=evidenceRows.find(r=>r[0]===p.id)
+ const name=id+([6,7].includes(id)?'.headers':'.html')
+ const source=document.createElement('div')
+ source.className='trace'
+ const open=id===1?' open':''
+ const excerpt=rows.map(([line,value])=>'<li><span>Line '+line+'</span> <q>'+esc(value)+'</q></li>').join('')
+ source.innerHTML='<b>Where to find it</b> <small>'+esc(type)+'</small><p>'+esc(where)+'</p>'+
+ (id===1?'<p>The benefits panel starts closed. Expand it before searching. The heading appears in the storefront accordion and is absent from the public product description feed. Check the theme block or its connected field first.</p>':'')+
+ '<details'+open+'><summary>Original excerpts · '+esc(name)+'</summary><ol>'+excerpt+'</ol><p>Source from 1 January 2027. Lines refer to the saved response with line breaks normalised. Formatting and spacing are simplified. Current line numbers may differ.</p></details>'
+ first.before(source)
+}
+
+
+function how(p){
+const a=guide[p.id],c=el('card'),steps=a.slice(2,-1),links=a.at(-1).split(',').map(n=>refs[+n])
+let first=c.querySelector('section')
+first.insertAdjacentHTML('beforebegin','<div class="path"><strong>'+esc(a[0])+'</strong><br>'+esc(a[1])+'</div>')
+sourcePanel(p,first)
+if(p.level==='P2')first.querySelector('b').textContent='Observed response · HTTP 429'
+else first.insertAdjacentHTML('beforeend','<button id="findCopy">Copy search phrase</button>')
+const cp=(b,t)=>{if(b)b.onclick=async()=>{let old=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';setTimeout(()=>b.textContent=old,1300)}catch{window.prompt('Copy this text',t)}}}
+cp(el('findCopy'),p.find)
+let h=first.nextElementSibling,body=h.nextSibling
+body.remove();h.remove()
+first.insertAdjacentHTML('afterend','<h3>Follow these steps</h3><div id="tasks"></div><details><summary>Why this change matters</summary><p>'+esc(p.fix)+'</p></details>')
+steps.forEach((text,i)=>{
+let item=document.createElement('label'),key=p.id+'-'+i
+item.innerHTML='<input type="checkbox"><span><strong>'+(i+1)+'. </strong>'+esc(text)+'</span>'
+let input=item.firstChild
+input.checked=!!marked[key]
+input.onchange=()=>{marked[key]=input.checked;try{localStorage.setItem('geminosTasksV2',JSON.stringify(marked))}catch{el('saveMsg').textContent='Browser storage unavailable. Use the workbook to save progress.'}}
+el('tasks').append(item)
+})
+if(p.copy){
+let draft=c.querySelector('.draft'),str=p.copy.replace(' · ','\n\n')
+draft.querySelector('h3').textContent=p.id===13?'Optional opening · Review before use':'Suggested wording · Review before use'
+draft.querySelector('p').textContent=str;cp(el('copy'),str)
+}else{
+first.parentElement.querySelector('#tasks').nextElementSibling.insertAdjacentHTML('afterend','<p class="path">'+(p.level==='P2'?'Check access first. No copy or URL change recommended.':'Use the verified author’s name. Do not invent a writer, medical reviewer or qualification.')+'</p>')
+}
+const sources=document.createElement('div')
+sources.innerHTML='<h3>Sources and instructions</h3>'+links.map(([name,use,url])=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(name)+' ↗</a>').join(' &nbsp; · &nbsp; ')
+c.append(sources)
+let n=document.createElement('div');n.className='bar'
+n.innerHTML='<button id="workCopy">Copy full checklist</button><button id="nextPage">Next page →</button>'
+c.append(n)
+cp(el('workCopy'),[p.page,p.url,evidenceRows.find(r=>r[0]===p.id).slice(1,3).join(' · '),a[0],a[1],'Find “'+p.find+'”',...steps.map((t,i)=>(i+1)+'. '+t),p.copy?'Draft for review\n'+p.copy.replace(' · ','\n\n'):'','Verify\n'+p.test,...links.map(r=>r[2])].filter(Boolean).join('\n\n'))
+el('nextPage').onclick=()=>{let buttons=Array.from(el('list').children);buttons[(buttons.findIndex(b=>b.classList.contains('chosen'))+1)%buttons.length].click();c.scrollIntoView({block:'start'})}
+}
+document.querySelectorAll('[data-start]').forEach(b=>b.onclick=()=>{el('search').value='';el('filter').value='P0';active=pages.find(p=>p.id===+b.dataset.start);draw();el('card').scrollIntoView()})
+
+el('search').oninput=el('filter').onchange=draw;draw()
+
+try{
+let count=0, copied='';
+function check(v,m){if(!v)throw Error(m)}
+Object.defineProperty(navigator,'clipboard',{value:{writeText:t=>{copied=t;return Promise.resolve()}}})
+for(let p of pages){
+active=p;draw();check(document.querySelectorAll('.trace li').length>0,'sources');document.querySelector('.trace details').open=true
+check(el('tasks').children.length>=2&&el('card').textContent.includes(p.test),p.id)
+check(el('card').querySelectorAll('a').length>=2,'references')
+check(document.body.scrollWidth<=innerWidth+1,'width '+p.id)
+el('workCopy').click();check(copied.includes(p.url)&&copied.includes(p.test),'copy')
+if(p.copy){el('copy').click();check(copied===p.copy.replace(' · ','\n\n'),'draft '+p.id)}
+count+=el('tasks').children.length
+}
+for(let button of document.querySelectorAll('[data-start]')){button.click();check(active.id===+button.dataset.start&&el('list').children.length===6,'start')}
+el('tasks').firstChild.firstChild.click();draw();check(el('tasks').firstChild.firstChild.checked,'checkbox')
+el('nextPage').click();check(active.id===1,'next')
+document.title='PASS '+pages.length+' pages '+count+' steps'
+}catch(e){document.title='FAIL '+e}</script>
+
+
+
+</body></html>

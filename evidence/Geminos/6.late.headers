@@ -1,0 +1,20 @@
+HTTP/1.1 429 Too Many Requests
+Date: Fri, 01 Jan 2027 03:27:05 GMT
+Content-Type: text/plain
+Content-Length: 18
+Connection: keep-alive
+retry-after: 60
+accept-signature: sig1=("@authority" "signature-agent";key="sig1");created;expires;tag="web-bot-auth"
+X-Download-Options: noopen
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+x-dc: gcp-asia-southeast1
+x-request-id: 6f5bf527-3d5e-41c5-8e23-c16f6dda5b4d-1798774025
+Server: cloudflare
+X-Permitted-Cross-Domain-Policies: none
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WrSPB6h1kSqHg76knHaNBUehk1pSNz%2FLmLAbfJ9OqpdGYDGuvHUljbBrvekDv9nx%2FOkzGQ9pn%2BdJViqqKa8atIhod6qlrmU5RrJyEpLCmsP0y%2FF89fJpJaf6qrQxXbk%3D"}]}
+CF-RAY: a72e6d1c197f5f4e-SIN
+

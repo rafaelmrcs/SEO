@@ -1,0 +1,53 @@
+STA-001|Protect|Keep the headline and film. Webflow linked directly to the visa and employer hubs. The two home body sections contain no internal anchors. Check that the separate GHL menu is published on mobile and desktop. Use the existing “visas” and “employer immigration” words as links to /visas and /employer-services.
+STA-002|Protect|The old page received 682 organic sessions. The new copy describes a request while the heading says book. Match the existing button label to what the survey actually does and verify confirmation, referral source and a single recorded lead.
+STA-003|Protect|The new H1 does not identify the firm or contact intent. Keep the campaign line, use “Contact New Zealand Immigration Law” in the search title and check the survey fallback, phone and email in the shared footer.
+STA-004|Resolve|All 21 visa details are linked. Keep the directory. Restore support for the six old fragment IDs and use “New Zealand visas” in the existing title or heading. Test old bookmarks as well as new menu links.
+STA-005|Resolve|Webflow linked to three employer services. The new body has no internal anchors and its FAQ is commented out. Leave the layout alone. Link the existing accreditation, Job Check and work visa phrases to their detail pages. Confirm the temporary brand film.
+STA-006|Resolve|All 37 resource links are represented. Three cards have disabled play controls for Proof of Relationship, How to Migrate and Skilled Migrant changes. Supply recordings or use the existing artwork as a link to the written guide. Preserve the old webinar route.
+STA-007|Protect|The team and partner directories remain linked. Keep the campaign H1. Make the title identify NZIL and its immigration team. Confirm the team and partner section anchors, especially older /about#our-team links.
+STA-009|Keep|The new confirmation is payment-specific. Confirm that only the paid consultation path lands here. Check indexing settings and prevent duplicate conversion events after refresh.
+STA-011|Keep|The long terms are still present. Compare the approved version, fee references, effective date and engagement acceptance journey. No need to shorten legal terms for SEO.
+STA-012|Resolve|New hub. The proposed public address returns 404 before launch. It links to 18 stories. Publish the hub and the destinations together, then test each old URL for a direct 301 and each new story for a 200.
+WEB-001|Keep|The four webinar themes remain. Keep the video layout. Link the existing AEWV wording to /visas/accredited-employer-work-visa and confirm the booking route. Do not copy the old duplicated and empty process steps.
+WEB-002|Keep|Keep the investor recording and topic cards. Link the visa name to /visas/active-investor-plus-visa. Confirm the recording date and distinguish the webinar title from the service page.
+WEB-003|Resolve|The player URL is empty and the draft says recording unavailable. Set the approved recording in the existing player or remove the on-demand promise until it works. Keep the topic cards.
+WEB-004|Keep|The Job Check topic and three related webinars are present. Link the existing labour market testing phrase to /employer-services/job-check-and-labour-market-testing-support.
+WEB-005|Keep|The partnership recording is also used by three service pages. Keep the recording here and point the existing evidence phrase to /resources-case-studies/proof-of-relationship-guide.
+WEB-006|Keep|Keep the international student webinar. Use the existing study wording to link to /visas/international-fee-paying-student-visa. Verify the CTA reaches the webinar recording.
+VIS-001|Protect|The same recording appears in the Chris success story. Check that the player label describes the actual clip. Link the existing AEWV wording to the webinar and keep the employer and applicant steps distinct.
+VIS-002|Keep|The draft keeps the purpose and assignment framing. Use the existing evidence line to explain what the reader should check with their host. Retain the official source.
+VIS-003|Protect|Preserve /visas/post-study-work-visa. The hero is a poster in the local file. Check the text covers qualification, timing and work conditions without requiring a video.
+VIS-004|Protect|The Tier 1 summary survives. Keep the role, registration and pay checks in the current text. Link “Skilled Migrant” if mentioned to the separate route. Verify that the poster is intentionally static.
+VIS-005|Keep|Keep the Skilled Migrant Category phrase in the title. Link to the dated changes article from the existing summary and check that current and future changes are clearly distinguished.
+VIS-006|Protect|The worker, student and New Zealander partner pages share a video. Keep the worker-specific eligibility question in the first lines. Turn an existing relationship evidence phrase into a link to the proof guide.
+VIS-007|Protect|Keep this page centred on the student’s programme and the partner’s options. Link existing evidence wording to the relationship guide. Distinguish the search title from the other two partner pages.
+VIS-008|Protect|Keep the New Zealander relationship and work versus residence distinction in the visible summary. Use an existing phrase to link to the relationship guide. Check shared video labelling.
+VIS-009|Keep|Keep parents and dependent children clearly distinguished in the current comparison. Link existing school-related wording to /visas/domestic-student-visas if relevant.
+VIS-010|Keep|Keep the Growth and Balanced comparison. Confirm the shared webinar is appropriately labelled. Link the existing investor wording to /webinar-pages/active-investor-visa.
+VIS-011|Resolve|Business Investor and Entrepreneur share one gallery preview ID despite different local drafts. Confirm distinct GHL page IDs, live paths, titles and canonicals. This URL has an incoming link.
+VIS-012|Resolve|Obtain the distinct Entrepreneur preview. The draft addresses older applicants. Keep its own plural URL /visas/entrepreneur-visas. Verify the route status with NZIL before release.
+VIS-013|Keep|The new introduction speaks to existing visa holders. Ensure the title and existing summary match that audience. Confirm current route status and the official link.
+VIS-014|Keep|Preserve the international fee-paying distinction. Link the existing study wording to /webinar-pages/student-visa. Keep this page focused on the application rather than the recording.
+VIS-015|Protect|The draft connects domestic fees and dependent children. Retain both terms in the summary and link the parent visa reference to /visas/parent-and-dependent-child-visas.
+VIS-016|Protect|The old FAQs covered study, work, duration and extensions. The draft concentrates on purpose, funds and leaving. Use one existing sentence to point to the official conditions covering those questions. Keep the video layout.
+VIS-017|Protect|Keep the temporary visa refusal distinction and timing prompt. Use the existing text to direct urgent enquiries to /contact-us. Have the reviewer verify timing and source before publication.
+VIS-018|Keep|Keep residence refusals separate from temporary visa reconsideration. Label the existing source link precisely and confirm a clear way to request help.
+VIS-019|Keep|Make the notice and urgency wording easy to find in the existing paragraph. Check the appeal source, direct contact path and the wording of the video control.
+VIS-020|Protect|Keep the Section 61 name and discretionary context explicit. Verify the source and use an existing enquiry phrase to reach /contact-us.
+VIS-021|Resolve|The official guidance link to immigration.govt.nz/opsmanual/30955.htm returned 404. Replace its destination with an NZIL-approved current source, then retest the existing button.
+EMP-001|Protect|The two sibling service links are present. Confirm the temporary brand film is intentional. Link the accreditation phrase to the dedicated webinar only after its recording works.
+EMP-002|Keep|Both sibling services remain linked. Keep Job Check and labour market testing together in the search title. Link the existing Job Check wording to the webinar.
+EMP-004|Keep|Keep the employer audience explicit to distinguish this from an applicant visa page. Verify the two related service links and the enquiry path.
+INF-004|Keep|Keep the Bancorp guest and investor topic in the existing introduction. Check the episode date and playback. Preserve the podcast anchor.
+INF-007|Keep|Preserve the Coversure speakers and migrant audience. Differentiate the title from the Parent Boost episode and check playback.
+INF-008|Keep|Retain Parent Boost and insurance in the title and the guest attribution. Check episode date and link to current information for dated statements.
+INF-009|Keep|Keep Forsyth Barr and the investment topic explicit in metadata. Check the existing podcast link returns to the right section.
+INF-012|Protect|The broad migration guide is now a short starting point. Keep the existing visa directory link. Link any employer or study references to their specific destinations. Its resource card has an empty video source.
+INF-013|Protect|Preserve the full term behind PPI in the introduction and the response timing prompt. Retain the introductory-call link and have NZIL verify any timing statements.
+INF-014|Protect|Keep the authors, agreement name and date. Clarify in the existing introduction what has been announced versus implemented. Verify before launch.
+INF-015|Keep|Retain both guest organisations and the named speaker. Keep the current podcast path and test the recording and return link.
+INF-018|Keep|Keep Motion Capital and climate technology in the existing summary. Check the speaker and playback.
+INF-020|Keep|Keep Private Capital Group and private credit in the title or summary. Verify guest details and the podcast return link.
+INF-021|Protect|Webflow had about 1,030 words. The draft retains a short timeline and examples. Keep those examples and cover inconsistent records or time apart in the existing copy. Replace the generic visa link with a relevant partnership path if appropriate. Fix the disabled play button on Resources.
+INF-023|Keep|Keep the forestry topic and guest attribution. Check the episode date and distinguish recorded discussion from current advice.
+INF-025|Protect|Keep the year and effective dates visible. Review for January 2027 accuracy. Link the existing category name to /visas/skilled-migrant-resident-visa and fix the disabled Resources card.

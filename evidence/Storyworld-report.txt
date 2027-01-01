@@ -1,0 +1,231 @@
+                      SEO REPORT
+
+                      Rafael Mercado
+                      Last 28 days ago
+
+                                         Google Search Engine Performance
+
+Understand your website's presence in search results by analyzing clicks, impressions, and top-performing pages to refine your strategies.
+
+    Glossary
+     Impressions:The number of times a web page from your website appeared in the search results to users.
+     Clicks:The number of times users have clicked on a link to your website from the search result page.
+     CTR (Click-through Rate):The percentage of impressions that led to a click to your website, calculated by dividing clicks by impressions and
+    multiplying by 100.
+     Avg. Position:The average ranking position of your website's pages in the search results.
+
+GSC Performance                                   Clicks                                                        Site CTR                                                             Average Position
+
+      Impressions                        8.0                                                              13.8%                                                                     16.2
+
+58.0                                       -71.4%                                                           -38.4%                                                                    41.9%
+
+   -53.6%
+
+Query Performance                                                                            Page Performance
+
+Query                     Impressions    Clicks          Site CTR             Average        Landing                                                    Impressions            Url Clicks        URL CTR             Average
+                                                                              Position       Page                                                                                                                Position 
+                                                      3          75%                                                                                                                         0              0%
+storyworld                4                           0            0%                     1  https://storyworl                                                         6                     0                              61.83
+commerce                                                                              100    dcommerce.co                                                                                    0
+                                                      0            0%                        m/blog
+                                                      0            0%               24.25                                                                                                    0
+commerce                  2                           0            0%                   27   https://storyworl                                                         2                     8           0%              39.5
+video                                                 0            0%                   81                                                                                                   0
+production                                            0            0%                        dcommerce.co                                                                                    8
+                                                                                    11.29    m/seo
+                                                                                          7
+story world               4                                                                  https://storyworl                                                         13                                0%              14.62
+                                                                                    16.16
+story worldwide           2                                                                  dcommerce.co
+                                                                                             m/our-
+                                                                                             worlds/storyworl
+storytelling              2                                                                  d
+ecommerce
+
+storyworld                7                                                                  https://storyworl                                                         16                                    0%          10.56
+                                                                                             dcommerce.co
+                                                                                             m/about                                                                                                    22.86%            8.31
+
+storyworld ai             1                                                                  https://storyworl                                                         35                                    0%               6
+                                                                                                                                                                                                        10.13%           14.35
+                                                                                             dcommerce.co
+                                                                                             m/
+
+                                                                                             https://storyworl                                                         3
+                                                                                             dcommerce co
+Grand total               58                     8       13.79%                              Grand total                                                               79
+
+Clicks by Country/Territory              1                                                   Clicks by Device
+                                         1
+        Clicks                           1                                    2                                                                                                50%                      DESKTOP
+                                         1                                    2                                                                                                                         MOBILE
+     New
+Zealand                                                                                                     50%
+ Philip...
+
+ Austr...
+   Saudi
+  Arabia
+
+Thaila...
+  United
+  States
+
+Germ... 0
+
+Argen... 0
+
+Bli
+
+GSC Performance (12 Months)                                                                  Site CTR over time
+
+Clicks over time                                                                                     Site CTR
+                                                                                                   100%
+        Clicks
+           4
+
+Clicks                                                                                                                                             80%Site CTR
+                  3
+
+                                                                                                                                                   60%
+                  2
+
+                                                                                                                                                   40%
+
+                  1
+                                                                                                                                                   20%
+
+                  0       Feb 22 Apr 15  Jun 6 Jul 28    Sep 18        Nov 9  Dec 31                      0%                                            Feb 22 Apr 15      Jun 6         Jul 28  Sep 18          Nov 9   Dec 31
+                   Jan 1                        Date                                                        Jan 1
+
+                                                                                                                                                                                  Date
+
+Average Position over time                                                                   Impressions over time
+
+        Average Position                                                                             Impressions
+         80                                                                                           20
+
+                  60                                                                                      15
+
+Average Position  40                                                                         Impressions  10
+
+                  20                                                                                      5
+
+                  0       Feb 22 Apr 15  Jun 6 Jul 28    Sep 18        Nov 9  Dec 31                      0                                                     Apr 3             Jul 4                 Oct 4
+                   Jan 1                        Date                                                       Jan 1                                                                  Date
+
+                                                                                                                                                        Feb 16         May 19                   Aug 19           Nov 19
+                                                                Website Overview
+
+Tracks website traffic and user behavior, including sessions, engagements, and conversion, to help understand how visitors discover and interact with your
+site.
+
+Glossary
+
+ New Users: The number of users who visited the website for the first time during the selected date range.
+· Landing Page: The first page a visitor viewed when starting a session on the website.
+ Sessions: The total number of visits or browsing sessions started by users during the selected period.
+ Sessions per User: The average number of sessions generated by each user.
+ Engaged Sessions: Sessions that lasted longer than 10 seconds, included a key event or conversion, or had at least two page or screen views.
+ Engagement Rate: The percentage of total sessions that were classified as engaged sessions.
+· Total Users: The total number of unique users who visited the website, including both new and returning users.
+ Bounce Rate: The percentage of sessions that were not engaged. It is the inverse of the engagement rate.
+ Average Session Duration: The average amount of time users spent actively engaged with the website during each session.
+· Key Events: Important user actions marked as key events in GA4, such as submitting a form, making a purchase, booking a call, or completing another desired action.
+
+GA4 Performance
+
+      New users                                     Engagement rate                     Sessions                                    Sessions per acti...
+
+   72                                              47.06%                         85                                            1.15
+
+     1.4%                                            5.2%                           -25.4%                                             -27.5%
+
+            Bounce rate                                           Average session duration                                       Engaged sessions
+
+   52.94%                                                       00:00:55                                                    40
+
+     -4.2%                                                        -70.6%                                                      -21.6%
+
+Landing page path performance (New users)
+
+Landing page                      Sessions         Total users  New users         Engaged               Engagement          Average               Key events         Sessions per
+                                                                                  sessions                          rate    session                                     active user
+/qualification                            51            44                    43                                            duration                              0
+                                                                               9             23                     45.1%                                         0                  1.16
+/                                         10            10                     8               8                       80%    00:01:06                            0                      1
+                                                                               3               3                       30%    00:00:33                            0
+/our-worlds                               10            8                      3               2                       50%    00:00:08                            0                  1.25
+                                                                               3               0                        0%    00:02:16                            0                      1
+/performance-m...                         4             4                      1               0                        0%    00:00:00                            0                      1
+                                                                               1               2                              00:00:00                            0                      1
+/about                                    3             3                                      1                     100%     00:00:11                                                   1
+                                                                                                                     100%     00:03:49                                                   1
+/storyworld-prog...                       3             3
+
+/seo                                      2             2
+
+/our-worlds/nzil                          1             1
+
+Grand total                               84            73                71             39                     46.43%      00:00:54                     0                  1.15
+
+GA4 Performance (12 Months)
+
+Users & New Users by month
+
+       Total users                New users
+
+      8
+
+      6
+
+      4
+
+      2
+
+      0                Jan 27     Feb 22      Mar 20    Apr 15  May 11    Jun 6   Jul 2                 Jul 28  Aug 23      Sep 18      Oct 14    Nov 9              Dec 5  Dec 31
+       Jan 1                                                                      Date
+
+New Users & Key Events by First User Source / Medium
+
+         New users                Key events
+
+   100                                                                                                                                                                      1
+
+   75                                                                                                                                                                       0.5
+
+   50                                                                                                                                                                       0
+
+   25                                                                                                                                                                       -0.5
+
+      0                                       (direct)          facebook          (data not available)  facebook.com        googleadservices.com  instagram                 -1
+                          google
+
+Key Events by Region                                                                      Key Events by Device Category
+
+        Key events                                                                                                                  0%
+
+                  0                                                               1
+
+         (not set) 0
+
+         Auckland 0
+
+   Bangsamoro... 0                                                                                                                                desktop
+                                                                                                                                                  mobile
+         Bavaria 0                                                                                                                                tablet
+
+         California 0
+
+Canterbury R... 0
+
+   County Dublin 0
+
+   Davao Region 0
+
+         Dubai 0
+
+                  0               0.2         0.4       0.6     0.8
+
